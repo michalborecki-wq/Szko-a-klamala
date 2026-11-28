@@ -24,6 +24,7 @@ Wypisz każde twierdzenie, które trafi na planszę i do opisu. Dla każdego: ź
 
 - Folder `publikacje/RRRR-MM-DD/pilne_<slug>/`, spec `spec.json` wzorowany na `publikacje/2026-11-28/pegasus/spec.json`: `"tag": "PILNE"` (albo `"NEWS"`), haczyk ≤ 7 słów (znany podmiot + liczba/zaprzeczenie + otwarta pętla), riposta, 1 akapit z liczbami, `bronisz` („Co robisz / Pamiętaj”), `pasek` ≤ 40 znaków, `stopka` ze źródłami.
 - Gramatyka Vox Explainer (decyzja Michała 28.11): przed specem przeczytaj `.claude/skills/vox-explainer/references/vox-collage-layout.md`, `vox-text-overlays.md` i `motion-continuity.md` – kolaż (dokument, wycinek, liczba jako warstwy), marker na kluczowym słowie, płynny szew pętli. Bez logo Vox, paleta marki.
+- Ruch wg Bang Motion: `.claude/skills/bang-motion/references/explainer.md`, `techniques.md`, `anti-ppt.md`, starter `assets/starter-explainer-jurnalisme.html`; GSAP tylko z `.claude/skills/bang-motion/vendor/` (CDN zablokowany).
 - Tło: magazyn `zrodla/ai_higgsfield/REJESTR.md` (pasujące, z etykietą AI) albo zdjęcie CC (`zdjecia.py`); Higgsfield tylko w weekend wg `docs/higgsfield-procedura.md`.
 - Opis `_opis.md`: pełny kontekst, liczby, stanowisko drugiej strony, źródła z linkami i datami, pytanie o ocenę, propozycja dźwięku; opis IG i TikTok w blokach do skopiowania.
 - Render: `python3 VIRAL_REELS_FACTORY/narzedzia/petla7.py <spec> --data RRRR-MM-DD --pora <GGMM> --opis <opis.md>`; kontrola `ffprobe` = 7,0 s i arkusz klatek (łamanie słów, liczby, strefy bezpieczne, szew pętli). Błąd → poprawka i ponowny render.
