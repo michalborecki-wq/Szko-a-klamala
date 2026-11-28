@@ -8,6 +8,11 @@ Stan na 4.11.2026. Właściciel: Michał Borecki. Język pracy: **polski**.
 - Odbiorcy: dorośli, którzy pamiętają polską szkołę. Cel długoterminowy: zasięg, potem sponsoring per przedmiot (oznaczanie reklam zgodnie z rekomendacjami UOKiK).
 - **Michał publikuje wszystko ręcznie** w aplikacjach IG i TikTok. **Nie używamy Metricool** (marka blogId 7581117 istnieje, ale nie tworzymy tam szkiców) ani Google Drive. **Facebook: crosspost z Instagrama jest włączony i daje ponad 90% wyświetleń rolek (statystyki 1.11)** – przy publikacji rolki zawsze zostawiać „Udostępnij na Facebooku”. Osobnych postów na FB nie robimy.
 
+## SESJA GŁÓWNA I AGENCI (od 28.11 wieczorem)
+
+- Stara sesja główna przestała się uruchamiać 28.11 – przekazanie: `docs/przekazanie-sesji-2026-11-28.md`. Przypomnienia dostaw trafiają do nowej sesji głównej.
+- **Każda dostawa idzie wg `docs/agent/PROCEDURA_DOSTAWY.md`** (decyzja Michała 28.11: „Zautomatyzuj wszystko, przejmij kontrolę przy użyciu agentów”): zwiad śledczy → niezależny fact-check osobnym agentem → format i scenariusz → grafika i ruch wszystkimi narzędziami → akceptacja → 5 plików → zapis → zespół.
+
 ## NOWA RUTYNA – ROLKA 7 S (decyzja Michała 22.11, od 23.11 – ma pierwszeństwo przed wcześniejszymi zasadami długości, szablonów i tematów rolek)
 
 - **Format:** każda rolka 9:00 i 18:00 trwa ok. **7 s** i jest pętlą bez szwu (koniec = początek). Obowiązkowo: **animacje, grafika i ruszające się napisy** (kinetyczna typografia: wjazdy, podświetlenia, marker, pulsowanie, pasek przewijający się tekst) na ruchomym tle (Higgsfield w weekendy, Canva, magazyn, zdjęcia CC). **Treści celowo więcej, niż da się przeczytać w 7 s** (ok. 90–120 słów, haczyk ≤ 7 słów czytelny od klatki 0) → widz ogląda kolejny i kolejny raz. Narzędzie: `VIRAL_REELS_FACTORY/narzedzia/petla7.py`. **Korekta Michała 23.11: „Nie za dużo tekstu. Więcej tekstu w opisie, a w rolce sprytne zaznaczenie tematu – zahaczenie w sposób redaktorski, nagłówek budzący kontrowersję”** → w rolce: nagłówek-haczyk + riposta + 1 krótki akapit z liczbami + „Sprawdź sam/Co robisz” (ok. 25–40 słów); **pasek na czerwonym tle maks. 40 znaków i wolny – ok. 1 przejście na 7 s (poprawka Michała 25.11: „przesuwa się zbyt szybko, niemożliwy do odczytu”; silnik pilnuje limitu)**; pełny kontekst, liczby, stanowisko drugiej strony i źródła – w opisie IG.
