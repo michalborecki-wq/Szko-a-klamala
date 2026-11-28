@@ -57,6 +57,10 @@ Po dostawie – agenci wg `docs/zespol/HARMONOGRAM.md` (pora, dzień tygodnia, 1
 
 Nie publikujemy, nie komentujemy, nie wysyłamy maili ani DM, nie płacimy (poza stałą zgodą na kredyty Higgsfield w weekendy), Composio tylko odczyt, bez nowych zadań cyklicznych.
 
-## Ograniczenie czuwania PILNE
+## Agent śledczy PILNE (decyzja Michała 28.11: „Uruchom osobnego agenta śledczego, który będzie weryfikował newsy i na ich podstawie tworzył rolki z napisem PILNE”)
 
-Proces w tle sesji zatrzymuje się kilka minut po zakończeniu odpowiedzi, więc stałe czuwanie co 15 min nie działa. `pilne.py` uruchamia się na początku każdej dostawy (3× dziennie); alarm „PILNE” → osobna rolka od razu, poza slotami.
+- Agent: `.claude/agents/sledczy-pilne.md` (skan → werdykt → weryfikacja adwersaryjna → rolka 7 s z `"tag": "PILNE"`). Sesja główna wysyła jego 5 plików do Michała od razu (każdy osobnym `SendUserFile`) i robi push.
+- **Skany PILNE:** 8:30, 12:30, 16:30, 19:00, 21:30 (między dostawami; dostawy 6:30/10:30/14:30 i tak zaczynają od skanu). Każdy skan na końcu ustawia `send_later` na następną porę z tej listy (po 21:30 → 8:30 następnego dnia). **Każda dostawa w kroku 0 sprawdza `list_triggers`, czy następny skan PILNE jest zaplanowany – jeśli nie, ustawia go.**
+- Brak alarmu → bez wiadomości do Michała (tylko wpis w `pilne_log.md`).
+- W sesji w chmurze RSS z powłoki bywa zablokowany (URLError, 28.11) – agent skanuje wtedy przez WebSearch/WebFetch.
+- Stałe czuwanie co 15 min nie działa (proces w tle zatrzymuje się kilka minut po odpowiedzi) – stąd skany o stałych porach.
