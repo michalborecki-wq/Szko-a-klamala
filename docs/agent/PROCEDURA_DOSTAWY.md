@@ -33,6 +33,7 @@ Każde przypomnienie dostawy (6:30 → rolka 9:00, 10:30 → karuzela 13:00, 14:
 - Każde ujęcie AI obejrzane na klatce przed użyciem.
 - Render: `python3 VIRAL_REELS_FACTORY/narzedzia/petla7.py <spec> --data RRRR-MM-DD --pora 0900|1800 --opis <opis.md>` – kinetyczna typografia, marker, puls, wolny pasek, pętla bez szwu.
 - Kontrola: `ffprobe` = 7,0 s, arkusz klatek z WIDEO (łamanie słów, liczby, zasłonięcia, strefy bezpieczne), szew pętli. Błąd → poprawka i ponowny render.
+- **Vox Explainer w każdej rolce i karuzeli (decyzja Michała 28.11: „Wykorzystuj go do tworzenia rolek”):** przed scenariuszem i grafiką przeczytaj z `.claude/skills/vox-explainer/references/`: `plain-sight-script.md` (najpierw rozpoznanie „to widzisz codziennie”, potem zapłata – mechanizm i przyczyna), `vox-collage-layout.md` (kolaż: wycinki, dokument, liczba jako warstwy), `vox-text-overlays.md` (podświetlenia markerem, podkreślenia, etykiety), `vox-collage-motion.md` i `motion-continuity.md` (ruch kolażu, ciągłość prędkości – w pętli 7 s szczególnie szew koniec → początek). Stosuj tę gramatykę w specu `petla7.py` (tło, dokument, marker, pasek) i w slajdach karuzeli. Format zostaje: pętla 7 s 9:16 i paleta marki; bez logo Vox. Pełny film 60–90 s w HyperFrames – tylko gdy sesja ma dostęp do npm (`npx hyperframes`) i Michał zamówi dłuższą wersję.
 - Karuzela 13:00: `zm-karuzele` – 4 slajdy 9:16 (haczyk → fakt z dokumentu → zwrot → pytanie o ocenę).
 
 ## 5. Akceptacja (agenci `zm-straznik-marki` → `zm-biurko-akceptacji`)
