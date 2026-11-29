@@ -47,3 +47,25 @@ Karuzela 13:00 (TikTok): FAST/TOP/INTERACTIVE na zmianę; co tydzień 1 karuzela
 | 14.11 18:00 | Legitymuje Cię policjant. Najpierw on się przedstawia. | 3 | POV | ciemna (wideo) | 4 ujęcia AI + zdjęcie radiowozu CC0 | cover→foto→dokument→twist→outro, napisy u dołu | 8 | 34 s – za długo; pierwsze zdjęcie prawdziwego radiowozu |
 | 15.11 9:00 | Złota rybka nie zapomina po 3 sekundach | 1 | INTERACTIVE | żółta | – | cover→quiz→twist→outro | 8 | pierwszy quiz; nowy obraz „rybka”; 23 s (w celu) |
 | 15.11 18:00 | Polak pracuje dłużej niż Niemiec | 4 | TOP | ciemna (wideo) | 4 ujęcia AI | cover→bars→twist→outro, napisy u dołu | 8 | pierwszy ranking `bars`; 26 s; viral po analizie konkurencji (`ANALYTICS/KONKURENCJA_2026-11-15.md`) |
+
+## Tydzień 23–29.11 – odtworzone wstecz (raport 29.11; bez kart i ocen przed rolką – luka procesu)
+Wszystkie rolki: pętla 7 s (decyzja Michała 22.11), ten sam układ: haczyk → riposta → akapit → „Co robisz” → pasek; zmieniało się tylko tło.
+| Data | Rolka | Filar | Format | Uwagi |
+|---|---|---|---|---|
+| 23.11 9:00 | Korek za torami? Tracisz prawko. | 3 | NEWS | haczyk-pytanie |
+| 23.11 (poza slotem) | Odpolitycznili spółki. Swoimi. | 2 | NEWS | polityka – najsłabsza (37) |
+| 23.11 18:00 | Policja Cię nagrywa. Ty ją też możesz. (#12) | 3 | MYTH | najlepsza tygodnia (230) |
+| 24.11 PILNE | Zgoda na strzał. Nie strzelili. | 2 | NEWS | |
+| 24.11 9:00 | Dyplom za łapówkę? Najpierw zgoda Sejmu. | 2 | NEWS | |
+| 24.11 18:00 | Szlaban prawie w górze. Prawko zabrane. | 3 | NEWS | |
+| 25.11 9:00 | Broń w domu. Badanie raz w życiu. | 3 | NEWS | najniższe pominięcia (65,8%) |
+| 25.11 18:00 | Zatrzymał zamachowca. Dostał donos. (#13) | 3 | NEWS | |
+| 26.11 9:00 | Zmowa na gazomierzach. Mogłeś dopłacać. | 2 | NEWS | |
+| 26.11 18:00 | 1 km/h za szybko? Mandat. | 3 | NEWS | brak na IG |
+| 27.11 9:00 | Kupiłeś mieszkanie? Dopłać 30%. | 2 | NEWS | 8. NEWS z rzędu |
+| 27.11 18:00 | Nie wykonałeś polecenia? Paralizatora nie wolno. (#14) | 3 | POV | |
+| 28.11 9:00 | Były szef policji. Zarzut za Pegasusa. | 2 | NEWS | |
+| 28.11 18:00 | 3 niedziele handlowe. Pracujesz najwyżej w 2. | 3 | EXPLAINER | |
+| 29.11 9:00 | Projekty były fikcyjne. 19 mln zł – nie. | 2 | NEWS | |
+| 29.11 18:00 | Masz fotowoltaikę? Abonament +50%. | 2 | NEWS | haczyk-pytanie i „+” – wbrew lekcjom |
+Bilans: NEWS 13/16, 4 formaty (wymóg 6), filar 1 w rolkach 0× (karuzele TikTok: wilki, Napoleon, Einstein). Od 30.11: karta + ocena przed każdą rolką; rotacja układów pętli (raport 29.11, pkt 4).

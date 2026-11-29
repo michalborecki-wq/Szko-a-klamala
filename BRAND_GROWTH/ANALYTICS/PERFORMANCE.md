@@ -2,7 +2,13 @@
 
 Źródło: Instagram przez Composio (tylko odczyt). **Facebook (ponad 90% wyświetleń) nie jest widoczny w API** – potrzebny cotygodniowy zrzut „Statystyki rolki” od Michała. Próbki małe: sygnał, nie dowód.
 
-## Stan 11.11 (ostatni pomiar)
+## Stan 29.11 (tydzień 23–29.11, pętla 7 s) – pełny raport: `REPORTS/2026-11-29_raport_tygodnia.md`
+- IG: 13 zmierzonych rolek, 1800 wyśw., mediana 144 (tydz. 16–22.11: 485 wyśw., mediana 21). Mediana 14 dni: 87 → próg REKORD 435; brak REKORDU (maks. 230 – „Policja Cię nagrywa”).
+- Pominięcia: mediana 73,3%; haczyk-stwierdzenie 70,4% vs pytanie 75,75% (9 vs 4 rolki). Śr. czas: mediana 4,0 s, maks. 5,0 s – żadna rolka tygodnia > 7 s (wyjątek poprzedniego tygodnia: „Przeszukanie” 22.11 – 8,1 s, wersja gęsta ok. 110 słów).
+- Najsłabsze: polityka partyjna/immunitety (37, 49). Rolki stają po 24–36 h.
+- Zaangażowanie: 1 komentarz (hejt), 1 wysłanie, 0 zapisów. FB i TikTok – brak danych.
+
+## Stan 11.11
 | Rolka | Format | Wyśw. IG | Pominięcia 3 s | Śr. czas |
 |---|---|---|---|---|
 | ZUS daruje 315 mln zł. Jest haczyk. | NEWS | 109 | 66% | 3,8 s |
