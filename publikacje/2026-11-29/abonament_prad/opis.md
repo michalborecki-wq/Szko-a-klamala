@@ -1,8 +1,8 @@
-# 29.11, 18:00 – rolka (pętla 7 s): „Masz fotowoltaikę? Abonament +50%.”
+# 29.11, 18:00 – rolka (pętla 7 s): „Panele na dachu. Abonament o 50% wyższy.”
 
 **Instagram:**
 ```
-Masz fotowoltaikę? Abonament +50%. ⚡
+Panele na dachu. Abonament o 50% wyższy. ⚡
 
 Od 2 grudnia opłata abonamentowa za prąd przechodzi z części dystrybucyjnej rachunku do sprzedażowej – i rośnie. Prezes URE zatwierdził 17 listopada nowe stawki dla czterech największych sprzedawców (PGE, Tauron, Enea, Energa), dla gospodarstw w taryfach regulowanych:
 • zwykły odbiorca: 4,59–5,32 zł netto miesięcznie (ok. 5,65–6,54 zł brutto, czyli ok. 68–78 zł rocznie),
@@ -23,7 +23,7 @@ To nie jest porada inwestycyjna.
 
 **TikTok:**
 ```
-Masz fotowoltaikę? Abonament +50% ⚡ Od 2 grudnia, w taryfach regulowanych: zwykły dom 4,59–5,32 zł netto miesięcznie, prosument 6,88–7,98 zł. Tak zatwierdził Prezes URE 17.11. Uczciwy koszt obsługi czy kara za własne panele? Źródła: decyzje URE za Polsat News, GazetaPrawna, WNP. #szkolaklamala #fotowoltaika #prąd #rachunki #URE
+Panele na dachu. Abonament o 50% wyższy ⚡ Od 2 grudnia, w taryfach regulowanych: zwykły dom 4,59–5,32 zł netto miesięcznie, prosument 6,88–7,98 zł. Tak zatwierdził Prezes URE 17.11. Uczciwy koszt obsługi czy kara za własne panele? Źródła: decyzje URE za Polsat News, GazetaPrawna, WNP. #szkolaklamala #fotowoltaika #prąd #rachunki #URE
 ```
 
 **Przypięty komentarz:**
