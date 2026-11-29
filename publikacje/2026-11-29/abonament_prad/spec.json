@@ -1,0 +1,19 @@
+{
+ "id": "ABONAMENT_PV",
+ "seria": "PIENIĄDZE BEZ ŚCIEMY",
+ "tag": "OD 2 GRUDNIA",
+ "haczyk": [
+  "Masz fotowoltaikę?",
+  "*Abonament +50%.*"
+ ],
+ "riposta": "Kara za własny prąd?",
+ "akapity": [
+  "URE zatwierdziło nowe stawki: zwykły dom ok. *4,59–5,32 zł* netto miesięcznie, prosument !6,88–7,98 zł!. Od 2.12, w taryfach regulowanych."
+ ],
+ "bronisz": "**Co robisz:** sprawdź fakturę za grudzień – pozycja „opłata abonamentowa” w części sprzedażowej.",
+ "pasek": "PROSUMENCI · ABONAMENT O 50% WYŻSZY",
+ "stopka": "Decyzje Prezesa URE z 17.11.2026 za Polsat News, GazetaPrawna, WNP, Dzień Dobry TVN, WysokieNapiecie.pl.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-10/obrazy/licznik_prad.jpg",
+ "rozmycie": 6,
+ "ai": true
+}
