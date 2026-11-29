@@ -123,3 +123,8 @@ Lista kontrolna przed renderem 4K: [ ] Higgsfield – nowe ujęcia (1 na akt) �
 
 ## 28.11 – haczyk-stwierdzenie > haczyk-pytanie (dane zespołu 26–28.11)
 - „Zmowa na gazomierzach.” 67% pominięć vs „Kupiłeś mieszkanie?” 78% i „Nie wykonałeś polecenia?” 73%. Od następnej rolki: haczyk = stwierdzenie ze znanym podmiotem (pytanie tylko w ripoście/opisie).
+
+## 29.11 – nowa sesja główna: ograniczenia sieci
+- Plików z Higgsfield (cloudfront) nie da się pobrać w tej sesji (403) – **nie generować, dopóki nie ma drogi pobrania** (zmarnowane 10 kr.). Tło: magazyn w repo, Canva (sprawdzić eksport) albo prośba do Michała o włączenie domeny w ustawieniach sieci.
+- RSS z powłoki zablokowany (URLError) – zwiad przez WebSearch; WebFetch wymaga zgody Michała, więc dokument pierwotny bywa nieosiągalny – wtedy min. 4 redakcje powołujące się na komunikat i uczciwa adnotacja.
+- Fact-check osobnym agentem złapał 2 nieścisłości w opisie (podział „badawczy/gospodarczy”, „ok.” zamiast „ponad” 920 tys.) i datę zatrzymań – zostaje w każdej dostawie.
