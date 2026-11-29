@@ -1,0 +1,43 @@
+{
+ "handle": "@szkola_klamala",
+ "posts": [
+  {
+   "id": "medale_jubilaci",
+   "format": "vertical",
+   "subject": "WŁADZA",
+   "ton": "SKANDAL",
+   "slides": [
+    {
+     "type": "cover",
+     "title": "50 lat razem.",
+     "accent": "Medalu brak.",
+     "sub": "Według premiera na podpis prezydenta czeka ponad 144 tys. seniorów."
+    },
+    {
+     "type": "number",
+     "tag": "LICZBA",
+     "big": "ponad 144 tys.",
+     "title": "seniorów",
+     "accent": "czeka na Medal za Długoletnie Pożycie Małżeńskie",
+     "body": "Nadaje go **prezydent RP**. Gmina pisze do jubilatów: procedura może trwać **ok. 1,5 roku**.",
+     "source": "premier D. Tusk (X) za RMF24, GazetaPrawna; pismo gminy za Wprost"
+    },
+    {
+     "type": "text",
+     "tag": "TWIST",
+     "title": "Ponad 800",
+     "accent": "nie doczekało – według premiera.",
+     "body": "Kancelaria Prezydenta: medali przybywa z tygodnia na tydzień. Opóźnienia zaczęły się już **za poprzedniego prezydenta**.",
+     "source": "TVN24 „Polska i Świat”, naTemat, Głos Wielkopolski"
+    },
+    {
+     "type": "outro",
+     "question": "Jeden podpis po 50 latach razem – zaniedbanie czy polityczna burza?",
+     "sub": "Wyślij komuś, kto czeka na medal dla rodziców.",
+     "sources": "Źródła: wpis premiera D. Tuska (X), RMF24, GazetaPrawna.pl, Wprost, TVN24, naTemat, Głos Wielkopolski (26–29.11.2026)",
+     "partner_slot": false
+    }
+   ]
+  }
+ ]
+}

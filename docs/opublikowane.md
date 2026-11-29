@@ -86,3 +86,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 28.11 13:00 (TikTok, karuzela): 12,4 mln „cichych kontroli” skarbówki.
 - 28.11 18:00: Twoje prawa – 3 niedziele handlowe, praca maks. w 2.
 - 29.11 9:00 NEWS: „Projekty były fikcyjne. 19 mln zł – nie.” (wyłudzenie dotacji UE, CBŚP/PK Gdańsk).
+- 29.11 13:00 karuzela: „50 lat razem. Medalu brak.” (medale za długoletnie pożycie małżeńskie).
