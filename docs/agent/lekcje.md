@@ -128,3 +128,7 @@ Lista kontrolna przed renderem 4K: [ ] Higgsfield – nowe ujęcia (1 na akt) �
 - Plików z Higgsfield (cloudfront) nie da się pobrać w tej sesji (403) – **nie generować, dopóki nie ma drogi pobrania** (zmarnowane 10 kr.). Tło: magazyn w repo, Canva (sprawdzić eksport) albo prośba do Michała o włączenie domeny w ustawieniach sieci.
 - RSS z powłoki zablokowany (URLError) – zwiad przez WebSearch; WebFetch wymaga zgody Michała, więc dokument pierwotny bywa nieosiągalny – wtedy min. 4 redakcje powołujące się na komunikat i uczciwa adnotacja.
 - Fact-check osobnym agentem złapał 2 nieścisłości w opisie (podział „badawczy/gospodarczy”, „ok.” zamiast „ponad” 920 tys.) i datę zatrzymań – zostaje w każdej dostawie.
+
+## 30.11 – „Od dziś obowiązuje” = sprawdź, co naprawdę nowe
+- Fact-check rozp. 1431: z 3 przesłanek odwołania karetki 1 (pilniejsze zdarzenie) obowiązuje od 2019. Haczyk „od dziś mogą odwołać” byłby mylący. Przy serii „Od dziś” zawsze porównać z poprzednim brzmieniem (było → jest) i w rolce nazwać nowość wprost („od dziś – gdy inna jest bliżej”).
+- dziennikustaw.gov.pl i api.sejm.gov.pl zablokowane (403) – tekst z projektu MZ + media zgodne co do słowa; zaznaczyć w opisie.

@@ -110,3 +110,6 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - 9:00 – GOTOWE: NEWS „Projekty były fikcyjne. 19 mln zł – nie.” (CBŚP + PK Gdańsk, komunikat 23.11; Polsat News, WP, Radio PiK, TVP Info, Dziennik Bałtycki, GazetaPrawna; bez nazwisk; domniemanie niewinności), tło magazyn biurko_pieczatka, wysłane ok. 7:00. Fact-check: osobny agent.
 - 13:00 – GOTOWE: karuzela TikTok „50 lat razem. Medalu brak.” (medale za długoletnie pożycie; liczby przypisane premierowi, stanowisko KPRP; RMF24, GazetaPrawna, Wprost, TVN24, naTemat, Głos Wielkopolski), wysłane ok. 11:00.
 - 18:00 – GOTOWE: „Masz fotowoltaikę? Abonament +50- 18:00 – GOTOWE: „Panele na dachu. Abonament o 50% wyższy.” (haczyk poprawiony przed publikacją – lekcja: stwierdzenie, nie pytanie) (decyzje URE 17.11; Polsat News, GazetaPrawna, WNP, DD TVN; fact-check: usunięte niepotwierdzone nr biuletynów i stare widełki), tło magazyn licznik_prad, wysłane ok. 15:00.
+
+## pon. 30.11
+- 9:00 – GOTOWE: Od dziś obowiązuje #1 „Karetka już jedzie. Mogą ją zawrócić.” (rozp. MZ Dz.U. 2026 poz. 1431, zm. Dz.U. 2019 poz. 1703; WP, News4Media, Rynek Zdrowia, TVP; fact-check osobnym agentem: przesłanka „pilniejsze zdarzenie” od 2019 – nowe tylko 2 z 3, rama poprawiona), tło magazyn noc_niebieskie_swiatla, wysłane ok. 7:00.

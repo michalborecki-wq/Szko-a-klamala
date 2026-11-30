@@ -1,0 +1,19 @@
+{
+ "id": "KARETKA_ODWOLANIE",
+ "seria": "OD DZIŚ OBOWIĄZUJE #1",
+ "tag": "OD DZIŚ",
+ "haczyk": [
+  "Karetka już jedzie.",
+  "*Mogą ją zawrócić.*"
+ ],
+ "riposta": "Od dziś – gdy inna jest bliżej.",
+ "akapity": [
+  "Od 30.11 dyspozytor odwoła wyjazd, gdy *szybszy zespół* przejmie wezwanie albo odwoła je wzywający. Do pilniejszego zdarzenia – mógł !od 2019!."
+ ],
+ "bronisz": "**Co robisz:** na końcu rozmowy dyspozytor potwierdzi adres – sprawdź, czy zapisał go dobrze.",
+ "pasek": "OD DZIŚ · KARETKĘ MOŻNA ZAWRÓCIĆ",
+ "stopka": "Rozp. MZ, Dz.U. 2026 poz. 1431 (zmienia Dz.U. 2019 poz. 1703) za WP, News4Media, Rynek Zdrowia, TVP.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-14/wideo/noc_niebieskie_swiatla.mp4",
+ "rozmycie": 6,
+ "ai": true
+}
