@@ -132,3 +132,6 @@ Lista kontrolna przed renderem 4K: [ ] Higgsfield – nowe ujęcia (1 na akt) �
 ## 30.11 – „Od dziś obowiązuje” = sprawdź, co naprawdę nowe
 - Fact-check rozp. 1431: z 3 przesłanek odwołania karetki 1 (pilniejsze zdarzenie) obowiązuje od 2019. Haczyk „od dziś mogą odwołać” byłby mylący. Przy serii „Od dziś” zawsze porównać z poprzednim brzmieniem (było → jest) i w rolce nazwać nowość wprost („od dziś – gdy inna jest bliżej”).
 - dziennikustaw.gov.pl i api.sejm.gov.pl zablokowane (403) – tekst z projektu MZ + media zgodne co do słowa; zaznaczyć w opisie.
+
+## 30.11 – PILNE z samych tytułów = ryzyko paniki
+- Agent PILNE zbudował rolkę „Nadal go szuka … dzwoń 112 … do 8 lat” z tytułów; treść komunikatów (widoczna w wynikach WebSearch) mówiła: granatnik nieuzbrojony, zamknięty poligon, zguba z października, MON – brak zagrożenia. Przed wysyłką PILNE sesja główna zawsze robi własny WebSearch z treścią komunikatu; temat bezpieczeństwa – ton bez paniki, „PILNE” tylko dla zdarzeń z ostatnich godzin (tu: NEWS).

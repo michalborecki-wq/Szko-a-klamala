@@ -1,19 +1,19 @@
 {
-"id": "PILNE_GRANATNIK",
-"seria": "BEZPIECZEŃSTWO",
-"tag": "PILNE",
-"haczyk": [
-"Wojsko zgubiło granatnik.",
-"*Nadal go szuka.*"
-],
-"riposta": "Zostaje apel.",
-"akapity": [
-"Żołnierz zgubił *granatnik* podczas ćwiczeń na Mazowszu. Żandarmeria Wojskowa bada sprawę i apeluje do mieszkańców. Zabierzesz znalezisko do domu? Posiadanie broni bez zezwolenia: !do 8 lat! (art. 263 § 2 k.k.)."
-],
-"bronisz": "**Co robisz:** nie dotykaj, nie zabieraj, zapamiętaj miejsce, dzwoń *112*.",
-"pasek": "ŻOŁNIERZ ZGUBIŁ GRANATNIK · DZWOŃ 112",
-"stopka": "Żandarmeria Wojskowa i MON za RMF24, rp.pl, Interią, WP, defence24 (30.11.2026).",
-"tlo": "zrodla/ai_higgsfield/2026-11-10/wideo/lupa.mp4",
-"rozmycie": 6,
-"ai": true
+ "id": "NEWS_GRANATNIK",
+ "seria": "BEZPIECZEŃSTWO",
+ "tag": "NEWS",
+ "haczyk": [
+  "Wojsko zgubiło granatnik.",
+  "*W październiku.*"
+ ],
+ "riposta": "Komunikat – dopiero 30.11.",
+ "akapity": [
+  "Granatnik podwieszany do broni długiej zginął w nocy na *zamkniętym poligonie* na Mazowszu. MON: !nieuzbrojony!, bez amunicji, bez zagrożenia. Sprawę bada Żandarmeria pod nadzorem prokuratury."
+ ],
+ "bronisz": "**Co robisz:** znalazłeś sprzęt wojskowy? Nie dotykaj, nie przenoś – zgłoś na *112*.",
+ "pasek": "GRANATNIK ZGUBIONY W PAŹDZIERNIKU",
+ "stopka": "Komunikaty MON i Żandarmerii Wojskowej (30.11.2026) za rp.pl/RMF FM, WP, Interią, Radiem ESKA, Super Expressem.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-10/wideo/lupa.mp4",
+ "rozmycie": 6,
+ "ai": true
 }

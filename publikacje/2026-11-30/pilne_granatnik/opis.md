@@ -1,48 +1,43 @@
-# 30.11, PILNE (ok. 21:30) – rolka (pętla 7 s): „Wojsko zgubiło granatnik. Nadal go szuka.”
+# 30.11, NEWS (ok. 22:00) – rolka (pętla 7 s): „Wojsko zgubiło granatnik. W październiku.”
 
 **Instagram:**
 ```
-PILNE: wojsko zgubiło granatnik. Nadal go szuka. 🚨
+Wojsko zgubiło granatnik. W październiku. 🎯
 
-Co wiadomo (30.11.2026):
-• żołnierz zgubił granatnik podczas ćwiczeń na Mazowszu,
-• Żandarmeria Wojskowa bada sprawę i wydała komunikat z apelem do mieszkańców; komunikat wydało też MON,
-• według doniesień broni wciąż nie odnaleziono.
-Miejsca ćwiczeń, typu granatnika ani jednostki w tej rolce nie podajemy – podajemy tylko to, co potwierdzają oficjalne komunikaty i kilka redakcji.
+Co wiadomo z komunikatów MON i Żandarmerii Wojskowej (podanych 30.11.2026):
+• na początku października, podczas nocnych ćwiczeń, żołnierz jednej z jednostek na Mazowszu zgubił granatnik podwieszany do broni długiej,
+• stało się to na zamkniętym poligonie, niedostępnym dla osób postronnych,
+• MON: granatnik był nieuzbrojony, nie zawiera amunicji ani ładunku wybuchowego i nie stwarza zagrożenia dla życia ani zdrowia,
+• postępowanie prowadzi Mazowiecki Oddział Żandarmerii Wojskowej pod nadzorem Prokuratury Rejonowej Warszawa-Ursynów (dział ds. wojskowych); według WP mimo poszukiwań granatnika nie odnaleziono.
 
-Druga strona: Żandarmeria prowadzi czynności i sama zwróciła się do mieszkańców o pomoc. Nikogo nie wskazano z nazwiska, o zarzutach nic nie wiadomo. Przyczyny i odpowiedzialność ustali Żandarmeria.
+Pytanie, które zostaje: zguba z początku października, a informacja publiczna – 30 listopada.
 
-Prawo, które dotyczy każdego z nas: kto bez wymaganego zezwolenia posiada broń palną lub amunicję – podlega karze od 6 miesięcy do 8 lat więzienia (art. 263 § 2 Kodeksu karnego). Znalezienie i zabranie broni „na pamiątkę” to nie jest dobry pomysł.
+Druga strona: wojsko podkreśla, że sprzęt jest bezpieczny, a poligon zamknięty. Nikogo nie wskazano z nazwiska, o zarzutach nic nie wiadomo – sprawa w toku.
 
-Co robisz, gdy znajdziesz broń, amunicję albo coś, co je przypomina:
-• nie dotykaj, nie podnoś, nie przenoś, nie rozkręcaj,
-• odsuń się i nie pozwól podejść innym (dzieci!),
-• zapamiętaj albo oznacz miejsce (bez ruszania znaleziska),
-• dzwoń 112 albo na policję – służby powiadomią wojsko.
+Co robisz, gdy znajdziesz sprzęt wojskowy albo coś, co go przypomina: nie dotykaj i nie przenoś (apel Żandarmerii), odsuń się, zapamiętaj miejsce i zgłoś na 112 albo policji.
 
-Jedno pytanie: zgubiona broń z ćwiczeń – wypadek, który się zdarza, czy skandal, za który ktoś powinien odpowiedzieć?
+Jedno pytanie: prawie dwa miesiące od zguby do komunikatu – rozsądna ostrożność czy za długie milczenie?
 Wyślij komuś, kto mieszka na Mazowszu.
 
-Sprawa w toku. To nie jest porada prawna.
-Źródła: komunikaty Żandarmerii Wojskowej i MON (30.11.2026) za: RMF24 „Żołnierz zgubił granatnik podczas ćwiczeń. Wojsko apeluje do mieszkańców Mazowsza”; rp.pl „Na Mazowszu wojsko zgubiło granatnik. Żandarmeria wydała komunikat”; Interia „Incydent na poligonie, chodzi o granatnik. MON z apelem, żandarmeria tłumaczy”; WP „Żołnierz zgubił granatnik. Wciąż nie udało się go odnaleźć”; defence24 „Żandarmeria bada sprawę granatnika zgubionego przez żołnierza podczas ćwiczeń”; Super Express, Radio ESKA Warszawa (30.11.2026). Prawo: art. 263 § 2 ustawy z 6.06.1997 r. – Kodeks karny. Zasady postępowania ze znaleziskiem: RCB (gov.pl/web/rcb/zagrozenie-eksplozja), Sztab Generalny WP.
+Źródła: komunikaty MON i Żandarmerii Wojskowej (rzecznik KG ŻW, 30.11.2026) za: rp.pl (za RMF FM), Wirtualna Polska, Interia, Radio ESKA Warszawa, Super Express, lublin112.pl (30.11.2026). Zasady postępowania ze znaleziskiem: RCB (gov.pl/web/rcb/zagrozenie-eksplozja).
 
-#szkolaklamala #pilne #bezpieczenstwo #wojsko #mazowsze
+#szkolaklamala #wojsko #bezpieczenstwo #mazowsze #news
 ```
 
 **TikTok:**
 ```
-PILNE: wojsko zgubiło granatnik. Nadal go szuka 🚨 Żołnierz zgubił granatnik podczas ćwiczeń na Mazowszu, Żandarmeria Wojskowa bada sprawę i apeluje do mieszkańców. Znalazłeś? Nie dotykaj, nie zabieraj, zapamiętaj miejsce, dzwoń 112. Zabranie broni do domu to posiadanie bez zezwolenia – do 8 lat (art. 263 § 2 k.k.). Wypadek czy skandal? Źródła: ŻW i MON za RMF24, rp.pl, Interią, WP, defence24. Sprawa w toku. #szkolaklamala #pilne #wojsko #bezpieczenstwo #news
+Wojsko zgubiło granatnik. W październiku 🎯 Na zamkniętym poligonie na Mazowszu, podczas nocnych ćwiczeń, żołnierz zgubił granatnik podwieszany do broni długiej. MON: nieuzbrojony, bez amunicji, bez zagrożenia. Sprawę bada Żandarmeria pod nadzorem prokuratury. Komunikat – dopiero 30.11. Znalazłeś sprzęt wojskowy? Nie dotykaj, nie przenoś, dzwoń 112. Dwa miesiące do komunikatu – ostrożność czy milczenie? Źródła: MON i ŻW za rp.pl/RMF FM, WP, Interią, ESKA. #szkolaklamala #wojsko #bezpieczenstwo #mazowsze #news
 ```
 
 **Przypięty komentarz:**
 ```
-Zgubiona broń z ćwiczeń: wypadek, który się zdarza, czy ktoś powinien za to odpowiedzieć?
+Zguba w październiku, komunikat pod koniec listopada. Za długo czy w sam raz?
 ```
 
-**Dźwięk (propozycja):** napięty, pulsujący beat „breaking news / alert” z trendów, oryginał ok. 30%.
+**Dźwięk (propozycja):** spokojny, napięty beat z trendów, bez syren (bez paniki), oryginał ok. 30%.
 
-**TikTok Shop:** bez koszyka (temat bezpieczeństwa, gadżety „militarne/policyjne” zakazane).
+**TikTok Shop:** bez koszyka.
 
-**Tło:** ilustracja AI z magazynu (lupa – motyw poszukiwań) – etykieta „Ilustracja AI – nie jest zdjęciem wydarzenia”.
+**Tło:** ilustracja AI z magazynu (lupa) – etykieta „Ilustracja – nie jest zdjęciem wydarzenia”.
 
-**Uwaga do weryfikacji przed publikacją (Michał, 1 min):** treść komunikatu ŻW znamy tylko z tytułów 7 redakcji (WebFetch w tej sesji wyłączony). Jeśli ŻW w komunikacie podaje inne zalecenia niż „nie dotykać – 112” albo broń się znalazła – nie publikować bez poprawki.
+**Fact-check (sesja główna, 30.11 ok. 22:00):** pierwsza wersja agenta („PILNE”, „Nadal go szuka”, „do 8 lat”) poprawiona po odczycie treści komunikatu w wynikach: granatnik nieuzbrojony, zgubiony na początku października na zamkniętym poligonie, MON – brak zagrożenia. Etykieta zmieniona na NEWS, usunięta groźba karna (kwalifikacja granatnika bez amunicji niepewna), ton bez paniki.
