@@ -112,4 +112,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - 18:00 – GOTOWE: „Masz fotowoltaikę? Abonament +50- 18:00 – GOTOWE: „Panele na dachu. Abonament o 50% wyższy.” (haczyk poprawiony przed publikacją – lekcja: stwierdzenie, nie pytanie) (decyzje URE 17.11; Polsat News, GazetaPrawna, WNP, DD TVN; fact-check: usunięte niepotwierdzone nr biuletynów i stare widełki), tło magazyn licznik_prad, wysłane ok. 15:00.
 
 ## pon. 30.11
+- 13:00 – GOTOWE: karuzela TikTok „Etat już płacony. Do tego umowa – od siebie.” (CBA nr 5356 – Ogród Botaniczny PAN, art. 296 k.k., ponad 500 tys. zł wg prokuratury; TVN24, Interia, Zero.pl, Przegląd Piaseczyński; bez nazwisk; domniemanie niewinności; fact-check osobnym agentem), wysłana ok. 10:50.
 - 9:00 – GOTOWE: Od dziś obowiązuje #1 „Karetka już jedzie. Mogą ją zawrócić.” (rozp. MZ Dz.U. 2026 poz. 1431, zm. Dz.U. 2019 poz. 1703; WP, News4Media, Rynek Zdrowia, TVP; fact-check osobnym agentem: przesłanka „pilniejsze zdarzenie” od 2019 – nowe tylko 2 z 3, rama poprawiona), tło magazyn noc_niebieskie_swiatla, wysłane ok. 7:00.

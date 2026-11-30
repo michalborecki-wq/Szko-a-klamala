@@ -89,3 +89,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 29.11 13:00 karuzela: „50 lat razem. Medalu brak.” (medale za długoletnie pożycie małżeńskie).
 - 29.11 18:00: „Panele na dachu. Abonament o 50% wyższy.” (haczyk poprawiony przed publikacją – lekcja: stwierdzenie, nie pytanie) (abonament za prąd od grudnia, URE).
 - 30.11 9:00 – Od dziś obowiązuje #1: karetka – odwołanie wyjazdu przez dyspozytora (Dz.U. 2026 poz. 1431) – pętla 7 s.
+- 30.11 13:00 – karuzela TikTok: CBA / Ogród Botaniczny PAN w Powsinie – dodatkowe umowy, art. 296 k.k.

@@ -1,0 +1,43 @@
+{
+ "handle": "@szkola_klamala",
+ "posts": [
+  {
+   "id": "powsin_umowy",
+   "format": "vertical",
+   "subject": "PIENIĄDZE",
+   "ton": "SKANDAL",
+   "slides": [
+    {
+     "type": "cover",
+     "title": "Etat już płacony.",
+     "accent": "Do tego umowa – od siebie.",
+     "sub": "Tak prokuratura opisuje mechanizm w Ogrodzie Botanicznym PAN w Powsinie."
+    },
+    {
+     "type": "number",
+     "tag": "ZARZUTY",
+     "big": "ponad 500 tys. zł",
+     "title": "szkody w majątku PAN",
+     "accent": "– wg prokuratury",
+     "body": "**5 osób** z byłego kierownictwa, kadr i księgowości z zarzutem niegospodarności (**art. 296 k.k.**).",
+     "source": "komunikat CBA nr 5356 (26.11.2026); TVN24, Interia, Zero.pl"
+    },
+    {
+     "type": "text",
+     "tag": "TWIST",
+     "title": "66 tys. → 760 tys. zł",
+     "accent": "na dodatkowe umowy (2022 → 2024).",
+     "body": "Śledczy: za pracę opłaconą z etatu. Były dyrektor: praca wykonana. **Sprawa w toku – domniemanie niewinności.**",
+     "source": "audyt PAN za Zero.pl, Przegląd Piaseczyński"
+    },
+    {
+     "type": "outro",
+     "question": "Dodatkowa umowa od własnego szefa za tę samą pracę – normalne czy niegospodarność?",
+     "sub": "Wyślij komuś, kto pracuje w instytucji publicznej.",
+     "sources": "Źródła: komunikat CBA nr 5356; TVN24, Interia, Zero.pl, Przegląd Piaseczyński (24–27.11.2026)",
+     "partner_slot": false
+    }
+   ]
+  }
+ ]
+}
