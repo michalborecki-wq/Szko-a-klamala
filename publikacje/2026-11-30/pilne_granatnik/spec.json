@@ -1,0 +1,19 @@
+{
+"id": "PILNE_GRANATNIK",
+"seria": "BEZPIECZEŃSTWO",
+"tag": "PILNE",
+"haczyk": [
+"Wojsko zgubiło granatnik.",
+"*Nadal go szuka.*"
+],
+"riposta": "Zostaje apel.",
+"akapity": [
+"Żołnierz zgubił *granatnik* podczas ćwiczeń na Mazowszu. Żandarmeria Wojskowa bada sprawę i apeluje do mieszkańców. Zabierzesz znalezisko do domu? Posiadanie broni bez zezwolenia: !do 8 lat! (art. 263 § 2 k.k.)."
+],
+"bronisz": "**Co robisz:** nie dotykaj, nie zabieraj, zapamiętaj miejsce, dzwoń *112*.",
+"pasek": "ŻOŁNIERZ ZGUBIŁ GRANATNIK · DZWOŃ 112",
+"stopka": "Żandarmeria Wojskowa i MON za RMF24, rp.pl, Interią, WP, defence24 (30.11.2026).",
+"tlo": "zrodla/ai_higgsfield/2026-11-10/wideo/lupa.mp4",
+"rozmycie": 6,
+"ai": true
+}
