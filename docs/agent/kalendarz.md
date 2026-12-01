@@ -116,3 +116,6 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - 9:00 – GOTOWE: Od dziś obowiązuje #1 „Karetka już jedzie. Mogą ją zawrócić.” (rozp. MZ Dz.U. 2026 poz. 1431, zm. Dz.U. 2019 poz. 1703; WP, News4Media, Rynek Zdrowia, TVP; fact-check osobnym agentem: przesłanka „pilniejsze zdarzenie” od 2019 – nowe tylko 2 z 3, rama poprawiona), tło magazyn noc_niebieskie_swiatla, wysłane ok. 7:00.
 - 18:00 – GOTOWE: Co może policja #15 „Policjant oskarżony. Zawieszenie z ustawy: 3 miesiące.” (art. 39 uoP; Kłodzko – PO Świdnica 24.08.2026 za TVN24, RMF24/PAP, o2, tvklodzka; bez nazwiska; domniemanie niewinności; „wrócił do służby” tylko w opisie, przypisane KWP/TVN24 – 1 źródło), tło magazyn sala_sadowa, wysłane ok. 15:00.
 - NEWS (ok. 22:00): „Wojsko zgubiło granatnik. W październiku.” (komunikaty MON i ŻW 30.11 za rp.pl/RMF FM, WP, Interią, ESKA, SE; wersja agenta „PILNE / Nadal go szuka / do 8 lat” poprawiona w sesji głównej: granatnik nieuzbrojony, zamknięty poligon, zguba z początku października – bez paniki), tło magazyn lupa, wysłane ok. 22:00.
+
+## wt. 1.12
+- 9:00 – GOTOWE: mit z lekcji „Kopernik nie był pierwszy. Grek – 1800 lat wcześniej.” (Arystarch z Samos; skreślenie w rękopisie – Britannica, Linda Hall Library, DSB/MacTutor; bez wątku Kościoła), tło magazyn ziemia, wysłane ok. 7:15.
