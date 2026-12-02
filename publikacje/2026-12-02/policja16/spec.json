@@ -1,0 +1,19 @@
+{
+ "id": "POLICJA16_ALKOMAT",
+ "seria": "CO MOŻE POLICJA #16",
+ "tag": "TWOJE PRAWA",
+ "haczyk": [
+  "Nie dmuchniesz – pobiorą krew.",
+  "*Bez Twojej zgody.*"
+ ],
+ "riposta": "Bez podejrzeń też mogą badać.",
+ "akapity": [
+  "Kierowcę mogą zbadać !bez podejrzeń!. Odmowa alkomatu = *badanie krwi* – także bez zgody, po uprzedzeniu (art. 129i PoRD)."
+ ],
+ "bronisz": "**Co robisz:** wypadek z rannymi? Możesz żądać badania krwi (art. 129k ust. 3).",
+ "pasek": "ART. 129I PORD · KREW TAKŻE BEZ ZGODY",
+ "stopka": "Prawo o ruchu drogowym (t.j. Dz.U. 2024 poz. 1251), art. 129, 129i, 129k; KSP; Auto Świat; Otomoto.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-14/wideo/szyba_deszcz.mp4",
+ "rozmycie": 6,
+ "ai": true
+}

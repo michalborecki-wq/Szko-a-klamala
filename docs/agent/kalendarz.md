@@ -119,3 +119,8 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 
 ## wt. 1.12
 - 9:00 – GOTOWE: mit z lekcji „Kopernik nie był pierwszy. Grek – 1800 lat wcześniej.” (Arystarch z Samos; skreślenie w rękopisie – Britannica, Linda Hall Library, DSB/MacTutor; bez wątku Kościoła), tło magazyn ziemia, wysłane ok. 7:15.
+- 1.12 13:00 i 18:00 – NIE DOSTARCZONE (wyczerpany tygodniowy limit sesji od ok. 10:30 1.12 do 12:00 2.12). KOWR – odrzucony (brak dokumentu, mechanizm „ziemia za długi”, nie darowizna).
+
+## śr. 2.12
+- 9:00 i 13:00 – NIE DOSTARCZONE (limit sesji).
+- 18:00 – GOTOWE: Co może policja #16 „Nie dmuchniesz – pobiorą krew. Bez Twojej zgody.” (PoRD art. 129 ust. 2 pkt 3, 129i ust. 2–3, 129k ust. 3 – tekst t.j. Dz.U. 2024 poz. 1251; KSP, Auto Świat, Otomoto), tło magazyn szyba_deszcz, wysłane ok. 15:00. Rozp. MS 1508 (koszty karne) wstrzymane – 1 źródło, data wejścia niepotwierdzona (ISAP zablokowany).

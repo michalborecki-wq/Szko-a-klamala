@@ -135,3 +135,6 @@ Lista kontrolna przed renderem 4K: [ ] Higgsfield – nowe ujęcia (1 na akt) �
 
 ## 30.11 – PILNE z samych tytułów = ryzyko paniki
 - Agent PILNE zbudował rolkę „Nadal go szuka … dzwoń 112 … do 8 lat” z tytułów; treść komunikatów (widoczna w wynikach WebSearch) mówiła: granatnik nieuzbrojony, zamknięty poligon, zguba z października, MON – brak zagrożenia. Przed wysyłką PILNE sesja główna zawsze robi własny WebSearch z treścią komunikatu; temat bezpieczeństwa – ton bez paniki, „PILNE” tylko dla zdarzeń z ostatnich godzin (tu: NEWS).
+
+## 1–2.12 – limit tygodniowy sesji
+- Sesja stanęła ok. 10:30 1.12 (limit tygodniowy, reset 2.12 12:00) – przepadły 4 dostawy i skany. Oszczędzać: fact-check i zwiad krótsze, mniej równoległych agentów; zespół (promocja, konkurencja) tylko gdy dostawy dnia są już wysłane.
