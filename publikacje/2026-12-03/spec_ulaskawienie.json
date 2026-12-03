@@ -1,0 +1,43 @@
+{
+ "handle": "@szkola_klamala",
+ "posts": [
+  {
+   "id": "ulaskawienie_90tys",
+   "format": "vertical",
+   "subject": "PRAWO",
+   "ton": "SKANDAL",
+   "slides": [
+    {
+     "type": "cover",
+     "title": "Ułaskawienie za 90 tys. zł.",
+     "accent": "Jako zaliczka.",
+     "sub": "Tak opisuje to Prokuratura Krajowa w akcie oskarżenia z 30.11.2026."
+    },
+    {
+     "type": "number",
+     "tag": "AKT OSKARŻENIA",
+     "big": "90 tys. zł",
+     "title": "zaliczki za „pośrednictwo”",
+     "accent": "w uzyskaniu aktu łaski",
+     "body": "Wg prokuratury mężczyzna powoływał się na **wpływy w Kancelarii Prezydenta**. Pieniądze przekazano w Wiśle w styczniu 2018 r.",
+     "source": "Prokuratura Krajowa za TVN24, TVP3 Kraków, WP"
+    },
+    {
+     "type": "text",
+     "tag": "TWIST",
+     "title": "Oskarżona jest też",
+     "accent": "osoba, która zapłaciła.",
+     "body": "Zarzut wręczenia 90 tys. zł. Łącznej umówionej kwoty prokuratura nie podała. **Sprawa w toku – domniemanie niewinności.**",
+     "source": "Prokuratura Krajowa za LoveKraków, Wprost"
+    },
+    {
+     "type": "outro",
+     "question": "Płacisz za „załatwienie” sprawy – jesteś ofiarą czy współwinnym?",
+     "sub": "Wyślij komuś, kto zna „kogoś, kto załatwi”.",
+     "sources": "Źródła: komunikat Prokuratury Krajowej (30.11.2026) za TVN24, TVP3 Kraków, WP, Interia, LoveKraków",
+     "partner_slot": false
+    }
+   ]
+  }
+ ]
+}

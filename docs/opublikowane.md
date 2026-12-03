@@ -94,3 +94,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 1.12 9:00 – mit z lekcji: Kopernik nie był pierwszy (Arystarch z Samos, skreślony z rękopisu) – pętla 7 s.
 - 2.12 18:00 – Co może policja #16: odmowa alkomatu → badanie krwi bez zgody (art. 129i PoRD) – pętla 7 s.
 - 3.12 9:00 – Od dziś obowiązuje #2: reklama aptek (Dz.U. 2026 poz. 1518) – pętla 7 s.
+- 3.12 13:00 – karuzela TikTok: 90 tys. zł za obiecane ułaskawienie (akt oskarżenia PK).
