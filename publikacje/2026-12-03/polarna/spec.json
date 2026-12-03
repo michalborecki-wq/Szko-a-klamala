@@ -1,0 +1,19 @@
+{
+ "id": "POLARNA_48",
+ "seria": "KOSMOS",
+ "tag": "MIT Z LEKCJI",
+ "haczyk": [
+  "Gwiazda Polarna nie świeci najjaśniej.",
+  "*Jest dopiero ok. 48.*"
+ ],
+ "riposta": "Królem nocy jest Syriusz.",
+ "akapity": [
+  "Syriusz świeci ok. !25 razy! jaśniej. Polarna wskazuje północ, bo leży prawie nad biegunem – a nie dlatego, że *błyszczy*."
+ ],
+ "bronisz": "**Sprawdź sam:** przedłuż tylną krawędź Wielkiego Wozu ok. 5 razy – trafisz na Polarną.",
+ "pasek": "GWIAZDA POLARNA · OK. 48. NA NIEBIE",
+ "stopka": "NASA Science; EarthSky; Constellation Guide.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-10/wideo/saturn.mp4",
+ "rozmycie": 8,
+ "ai": true
+}
