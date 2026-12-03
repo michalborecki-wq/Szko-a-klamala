@@ -1,0 +1,19 @@
+{
+ "id": "APTEKI_REKLAMA",
+ "seria": "OD DZIŚ OBOWIĄZUJE #2",
+ "tag": "OD DZIŚ",
+ "haczyk": [
+  "Apteka bez celebryty.",
+  "*Kara: do 1 mln zł.*"
+ ],
+ "riposta": "A stare sprawy? Umorzone.",
+ "akapity": [
+  "Od 3.12 apteki mogą się reklamować – zakaz z !2012! upadł po wyroku TSUE. Zakazani: znani i „lekarze” – także *wygenerowani przez AI*."
+ ],
+ "bronisz": "**Co robisz:** widzisz aptekę z gwiazdą lub „lekarzem” z AI? Od dziś to nielegalne.",
+ "pasek": "OD 3.12 · REKLAMA APTEK LEGALNA",
+ "stopka": "Dz.U. 2026 poz. 1518 (Prawo farmaceutyczne, art. 94a) za GazetąPrawną, MedExpress, NIA.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-19/wideo/metka_kolysze.mp4",
+ "rozmycie": 6,
+ "ai": true
+}
