@@ -147,3 +147,6 @@ Pętla 7 s działa lepiej niż 20+ s (pominięcia 71,8% vs 85,7%, śr. czas 4,3 
 4. Koniec pętli: ostatni element (Co robisz / Sprawdź sam) kończy się pytaniem lub urwanym zdaniem, na które odpowiada haczyk z klatki 0 – cel ≥ 1 pętla.
 5. 18:00 = policja / władza wobec obywatela; 9:00 = „od dziś” albo PILNE ze stawką dla widza. Bez NEWS-ów bez stawki dla widza.
 Przykład złamanej reguły 2: „Apteka bez celebryty. / Kara: do 1 mln zł.” i „Gwiazda Polarna nie świeci najjaśniej. / Jest dopiero ok. 48.” (3.12) – od 4.12 nie powtarzać.
+
+## 3.12 – PODRĘCZNIK ZASIĘGÓW obowiązuje od 4.12
+- Każda rolka i karuzela wg `BRAND_GROWTH/STRATEGY/PODRECZNIK_ZASIEGOW.md` (10 zasad: pętla przez treść, plansza „pokaż to komuś” z „Po ludzku”, numer rubryki od klatki 0 + „Poprzedni: #N” w opisie, wysłanie do konkretnej osoby, miara nr 1 = (udostępnienia+zapisy)/zasięg). Haczyki na 4–6.12: `BRAND_GROWTH/CONTENT/haczyki_2026-12-04_06.md` (fakty do weryfikacji w dostawie).
