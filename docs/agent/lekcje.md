@@ -138,3 +138,12 @@ Lista kontrolna przed renderem 4K: [ ] Higgsfield – nowe ujęcia (1 na akt) �
 
 ## 1–2.12 – limit tygodniowy sesji
 - Sesja stanęła ok. 10:30 1.12 (limit tygodniowy, reset 2.12 12:00) – przepadły 4 dostawy i skany. Oszczędzać: fact-check i zwiad krótsze, mniej równoległych agentów; zespół (promocja, konkurencja) tylko gdy dostawy dnia są już wysłane.
+
+## 3.12 – AUDYT VIRALOWY (26 rolek IG 16.11–3.12, `docs/zespol/petla/2026-12-03_audyt_viral.md`) – REGUŁY OBOWIĄZUJĄ OD 4.12
+Pętla 7 s działa lepiej niż 20+ s (pominięcia 71,8% vs 85,7%, śr. czas 4,3 s vs 2,9 s), ale mediana widza nie kończy 1 obrotu (0,62 pętli). TOP: Broń w domu / Policja przeszuka mieszkanie bez sądu / Policja Cię nagrywa. BOTTOM: abonament prosumentów (93% pominięć), odpolitycznione spółki, niedziele handlowe.
+1. Haczyk: 2 linie, ≤ 7 słów, 1. linia ≤ 4 słowa; stwierdzenie; pierwsze słowo = znany podmiot (Policja, Sąd, MON, Państwo…) albo „Ty/Cię/Twój”.
+2. 2. linia = osobista stawka widza, BEZ liczb (liczby → akapit i pasek). Haczyk z liczbą: 78% pominięć vs 70% bez.
+3. Tło zawsze wideo w ruchu od klatki 0 (statyczne zdjęcie: 84% pominięć). Tematy wąskie (prosumenci, branże) → karuzela 13:00, nie rolka.
+4. Koniec pętli: ostatni element (Co robisz / Sprawdź sam) kończy się pytaniem lub urwanym zdaniem, na które odpowiada haczyk z klatki 0 – cel ≥ 1 pętla.
+5. 18:00 = policja / władza wobec obywatela; 9:00 = „od dziś” albo PILNE ze stawką dla widza. Bez NEWS-ów bez stawki dla widza.
+Przykład złamanej reguły 2: „Apteka bez celebryty. / Kara: do 1 mln zł.” i „Gwiazda Polarna nie świeci najjaśniej. / Jest dopiero ok. 48.” (3.12) – od 4.12 nie powtarzać.
