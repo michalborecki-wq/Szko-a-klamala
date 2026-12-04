@@ -1,0 +1,43 @@
+{
+ "handle": "@szkola_klamala",
+ "posts": [
+  {
+   "id": "tarcza_15mln",
+   "format": "vertical",
+   "subject": "PIENIĄDZE",
+   "ton": "SKANDAL",
+   "slides": [
+    {
+     "type": "cover",
+     "title": "Tarcza miała ratować firmy.",
+     "accent": "Kilkadziesiąt spółek. Ojciec i syn.",
+     "sub": "Wg CBA – prezesi zarządów lub pełnomocnicy kilkudziesięciu spółek."
+    },
+    {
+     "type": "number",
+     "tag": "ZARZUTY",
+     "big": "blisko 15 mln zł",
+     "title": "wyłudzone lub próba wyłudzenia",
+     "accent": "– wg śledczych",
+     "body": "Nierzetelne dokumenty o **finansach spółek i liczbie pracowników**. Pieniądze z urzędów pracy i PFR, lata 2020–2021.",
+     "source": "komunikat CBA nr 5358 (30.11.2026)"
+    },
+    {
+     "type": "text",
+     "tag": "TWIST",
+     "title": "Zatrzymani –",
+     "accent": "ale na wolności.",
+     "body": "Dozór policji, zakaz opuszczania kraju, poręczenia majątkowe. Śledztwo rozwojowe – 4 podejrzanych. **Sprawa w toku – domniemanie niewinności.**",
+     "source": "PulsHR, Interia, Portal Samorządowy"
+    },
+    {
+     "type": "outro",
+     "question": "Szybka pomoc bez kontroli czy kontrola i wolniejsza pomoc – co wybierasz?",
+     "sub": "Wyślij komuś, kto prowadził firmę w pandemii.",
+     "sources": "Źródła: komunikat CBA nr 5358; Prokuratura Regionalna w Gdańsku; Interia, PulsHR, Portal Samorządowy (30.11–1.12.2026)",
+     "partner_slot": false
+    }
+   ]
+  }
+ ]
+}
