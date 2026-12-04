@@ -129,3 +129,6 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - 9:00 – GOTOWE: Od dziś obowiązuje #2 „Apteka bez celebryty. Kara: do 1 mln zł.” (Dz.U. 2026 poz. 1518; GazetaPrawna, MedExpress, NIA, prawodlabiznesu), tło magazyn metka_kolysze, wysłane ok. 6:50.
 - 13:00 – GOTOWE: karuzela TikTok „Ułaskawienie za 90 tys. zł. Jako zaliczka.” (komunikat PK 30.11 za TVN24, TVP3 Kraków, WP, Interia, LoveKraków; bez nazwisk, bez wątku „znajomy b. prezydenta”, bez wymiaru kary), wysłana ok. 10:40.
 - 18:00 – GOTOWE: mit z lekcji „Gwiazda Polarna nie świeci najjaśniej. Jest dopiero ok. 48.” (NASA, EarthSky, Constellation Guide, Space Daily, KVNF), tło magazyn saturn, wysłane ok. 14:45.
+
+## pt. 4.12
+- 9:00 – GOTOWE: mit z lekcji „Szkoła: prąd z węgla. Pół roku – już nie.” (Forum Energii za WNP, WysokieNapiecie, Interia, Globenergia, elektro.info; pierwsza rolka wg podręcznika zasięgów – haczyk bez liczby, pętla przez treść), tło magazyn biurowiec_noc, wysłane ok. 7:05.
