@@ -1,0 +1,19 @@
+{
+ "id": "POLICJA17_WYDARZENIE",
+ "seria": "POLICJA #17",
+ "tag": "NOWE PRAWO OD 3.12",
+ "haczyk": [
+  "Policja może Cię prześwietlić.",
+  "*Bez Twojej zgody.*"
+ ],
+ "riposta": "Wystarczy, że się zapiszesz.",
+ "akapity": [
+  "Art. 26l: dane uczestników *wydarzenia specjalnego* – „także !bez wiedzy i zgody!”. Po ludzku: zapisujesz się – służby sprawdzają."
+ ],
+ "bronisz": "**Co robisz:** czytaj regulamin – organizator musi uprzedzić o sprawdzeniu. A Twoja zgoda…?",
+ "pasek": "OD 3.12 WYDARZENIE SPECJALNE · ART. 26L",
+ "stopka": "Ustawa o działaniach antyterrorystycznych, Dz.U. 2026 poz. 1517 (rozdz. 5b) za Prawo.pl, rp.pl, infosecurity24.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-22/wideo/drzwi_noc.mp4",
+ "rozmycie": 6,
+ "ai": true
+}

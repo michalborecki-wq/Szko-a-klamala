@@ -132,3 +132,4 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 
 ## pt. 4.12
 - 9:00 – GOTOWE: mit z lekcji „Szkoła: prąd z węgla. Pół roku – już nie.” (Forum Energii za WNP, WysokieNapiecie, Interia, Globenergia, elektro.info; pierwsza rolka wg podręcznika zasięgów – haczyk bez liczby, pętla przez treść), tło magazyn biurowiec_noc, wysłane ok. 7:05.
+- 18:00 – GOTOWE (wysłane rano ok. 7:30): POLICJA #17 „Policja może Cię prześwietlić. Bez Twojej zgody.” (Dz.U. 2026 poz. 1517, art. 26l–26n, w mocy od 3.12; Prawo.pl, rp.pl, infosecurity24, cyberdefence24/UODO), pełne reguły podręcznika zasięgów, tło magazyn drzwi_noc.

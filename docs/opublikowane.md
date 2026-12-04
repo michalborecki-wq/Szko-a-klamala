@@ -97,3 +97,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 3.12 13:00 – karuzela TikTok: 90 tys. zł za obiecane ułaskawienie (akt oskarżenia PK).
 - 3.12 18:00 – mit z lekcji: Gwiazda Polarna nie jest najjaśniejsza (ok. 48.) – pętla 7 s.
 - 4.12 9:00 – mit z lekcji: prąd z węgla – ok. 52% w 2025, 6 mies. < 50% – pętla 7 s.
+- 4.12 18:00 – POLICJA #17: wydarzenie specjalne – dane uczestników bez wiedzy i zgody (Dz.U. 2026 poz. 1517) – pętla 7 s.
