@@ -12,6 +12,8 @@ Każde przypomnienie dostawy (6:30 → rolka 9:00, 10:30 → karuzela 13:00, 14:
 
 ## 1. Zwiad – dziennikarz śledczy (agent `zm-zwiadowca-trendow`)
 
+**Priorytet tematów (decyzja Michała 4.12):** najpierw Poznań i Wielkopolska, potem służby mundurowe (Policja, SM, PSP, wojsko/ŻW, SG, SW, SOP, ABW/CBA), dopiero potem reszta kraju – źródła i zasady w `.claude/agents/sledczy-pilne.md`, sekcja 0.
+
 - `python3 VIRAL_REELS_FACTORY/narzedzia/pilne.py` + `sledczy.py --godziny 48 --top 15` → 3 kandydaci z pierwszych stron (TV, radio, agencje). Link od Michała ma pierwszeństwo.
 - Odrzuć tematy zakazane i już opublikowane (`docs/opublikowane.md`), tematy rolek tego dnia (karuzela 13:00 musi być inna).
 - Test kontrowersji z `lekcje.md` (min. 2 z 4). Policja: pon./śr./pt. 18:00; „Twoje prawa” poza policją: sob. 18:00.
