@@ -101,3 +101,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 4.12 13:00 – karuzela TikTok: tarcza antycovidowa – blisko 15 mln zł (CBA 5358).
 - 5.12 9:00 – Twoje prawa: rabat od najniższej ceny z 30 dni (Omnibus, TSUE Aldi Süd) – pętla 7 s
 - 5.12 13:00 – karuzela TikTok: prokurator z Jędrzejowa, immunitet a jazda po alkoholu
+- 5.12 18:00 – Twoje prawa: SPP Ogrody w Poznaniu od 1.12 (identyfikator mieszkańca)
