@@ -136,4 +136,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - 13:00 – GOTOWE: karuzela TikTok „Tarcza miała ratować firmy. Kilkadziesiąt spółek. Ojciec i syn.” (komunikat CBA nr 5358 + Interia, PulsHR, Portal Samorządowy; bez nazwisk, domniemanie niewinności), wysłana ok. 10:45.
 
 ## sob. 5.12
+- 13:00 – GOTOWE: karuzela TikTok „Prokurator po alkoholu. Zarzut? Najpierw zgoda sądu.” (rzecznik PO Kielce dla PAP; WP, RMF24, Dziennik.pl, TVP3 Kielce, zero.pl; art. 135 Prawa o prokuraturze; bez nazwiska, domniemanie niewinności; adwersaryjnie: PO Kielce nie podaje promili także zwykłym kierowcom – kąt przesunięty na immunitet), wysłana ok. 10:50.
 - 9:00 – GOTOWE: Twoje prawa „Twój rabat może kłamać. Sprawdź metkę przy kasie.” (art. 4 ust. 2 i art. 6 ust. 1 ustawy o informowaniu o cenach; TSUE C-330/23, komunikat 152/24; decyzje Prezesa UOKiK 2024; Money.pl/DGP, Bezprawnik, Super Biznes), tło magazyn wozek_alejka, wysłane ok. 6:45. Temat z planu 18:00 przesunięty na 9:00 (stawka dla widza w sezonie zakupów).

@@ -1,0 +1,42 @@
+{
+ "handle": "@szkola_klamala",
+ "posts": [
+  {
+   "id": "prokurator_immunitet",
+   "format": "vertical",
+   "subject": "PRAWO",
+   "ton": "SKANDAL",
+   "slides": [
+    {
+     "type": "cover",
+     "title": "Prokurator po alkoholu.",
+     "accent": "Zarzut? Najpierw zgoda sądu.",
+     "sub": "Kolizja w Jędrzejowie, 3.12. Sprawa w toku – domniemanie niewinności."
+    },
+    {
+     "type": "text",
+     "tag": "FAKTY",
+     "title": "Alkomat:",
+     "accent": "stan nietrzeźwości.",
+     "body": "Kolizja z dostawczakiem, prokurator z **PR w Jędrzejowie**. Prawo jazdy zatrzymane, śledztwo w sprawie. Sprawa trafi do **Wydziału Spraw Wewnętrznych PK**.",
+     "source": "rzecznik PO Kielce dla PAP; WP, RMF24, Dziennik.pl"
+    },
+    {
+     "type": "text",
+     "tag": "TWIST",
+     "title": "Zwykły kierowca:",
+     "accent": "zarzut bez pytania sądu.",
+     "body": "Prokurator ma **immunitet**: zarzut dopiero po zgodzie sądu dyscyplinarnego (art. 135 Prawa o prokuraturze). **Sprawa w toku – domniemanie niewinności.**",
+     "source": "Prawo o prokuraturze; zero.pl, TVP3 Kielce"
+    },
+    {
+     "type": "outro",
+     "question": "Immunitet przy jeździe po alkoholu: potrzebna ochrona czy przywilej?",
+     "sub": "Wyślij komuś, kto mówi, że prawo jest równe dla wszystkich.",
+     "sources": "Źródła: rzecznik PO Kielce dla PAP; WP, RMF24, Dziennik.pl, TVP3 Kielce; Prawo o prokuraturze",
+     "partner_slot": false
+    }
+   ]
+  }
+ ]
+}
