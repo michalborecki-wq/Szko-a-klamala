@@ -99,3 +99,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 4.12 9:00 – mit z lekcji: prąd z węgla – ok. 52% w 2025, 6 mies. < 50% – pętla 7 s.
 - 4.12 18:00 – POLICJA #17: wydarzenie specjalne – dane uczestników bez wiedzy i zgody (Dz.U. 2026 poz. 1517) – pętla 7 s.
 - 4.12 13:00 – karuzela TikTok: tarcza antycovidowa – blisko 15 mln zł (CBA 5358).
+- 5.12 9:00 – Twoje prawa: rabat od najniższej ceny z 30 dni (Omnibus, TSUE Aldi Süd) – pętla 7 s

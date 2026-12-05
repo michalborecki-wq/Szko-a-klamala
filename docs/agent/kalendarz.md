@@ -134,3 +134,6 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - 9:00 – GOTOWE: mit z lekcji „Szkoła: prąd z węgla. Pół roku – już nie.” (Forum Energii za WNP, WysokieNapiecie, Interia, Globenergia, elektro.info; pierwsza rolka wg podręcznika zasięgów – haczyk bez liczby, pętla przez treść), tło magazyn biurowiec_noc, wysłane ok. 7:05.
 - 18:00 – GOTOWE (wysłane rano ok. 7:30): POLICJA #17 „Policja może Cię prześwietlić. Bez Twojej zgody.” (Dz.U. 2026 poz. 1517, art. 26l–26n, w mocy od 3.12; Prawo.pl, rp.pl, infosecurity24, cyberdefence24/UODO), pełne reguły podręcznika zasięgów, tło magazyn drzwi_noc.
 - 13:00 – GOTOWE: karuzela TikTok „Tarcza miała ratować firmy. Kilkadziesiąt spółek. Ojciec i syn.” (komunikat CBA nr 5358 + Interia, PulsHR, Portal Samorządowy; bez nazwisk, domniemanie niewinności), wysłana ok. 10:45.
+
+## sob. 5.12
+- 9:00 – GOTOWE: Twoje prawa „Twój rabat może kłamać. Sprawdź metkę przy kasie.” (art. 4 ust. 2 i art. 6 ust. 1 ustawy o informowaniu o cenach; TSUE C-330/23, komunikat 152/24; decyzje Prezesa UOKiK 2024; Money.pl/DGP, Bezprawnik, Super Biznes), tło magazyn wozek_alejka, wysłane ok. 6:45. Temat z planu 18:00 przesunięty na 9:00 (stawka dla widza w sezonie zakupów).
