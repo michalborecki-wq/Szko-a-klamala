@@ -141,4 +141,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - 9:00 – GOTOWE: Twoje prawa „Twój rabat może kłamać. Sprawdź metkę przy kasie.” (art. 4 ust. 2 i art. 6 ust. 1 ustawy o informowaniu o cenach; TSUE C-330/23, komunikat 152/24; decyzje Prezesa UOKiK 2024; Money.pl/DGP, Bezprawnik, Super Biznes), tło magazyn wozek_alejka, wysłane ok. 6:45. Temat z planu 18:00 przesunięty na 9:00 (stawka dla widza w sezonie zakupów).
 
 ## nd. 6.12
+- 13:00 – GOTOWE: karuzela TikTok „Rozbiórka kina Olimpia. Pracownik nie wrócił do domu.” (rzecznik PO Poznań dla RMF24 2.12; WP, Codzienny Poznań 3.12; art. 210 KP; bez nazwisk i firmy, domniemanie niewinności), wysłana ok. 10:45.
 - 9:00 – GOTOWE: mit z lekcji (Mikołajki) „Twój renifer z rogami to raczej samica.” (FDA, Smithsonian’s National Zoo, Penn State, Britannica, UAF Reindeer Research Program za Snopes; zastrzeżenie: kastrowane samce), tło magazyn kalendarz_kartki, wysłane ok. 6:45.

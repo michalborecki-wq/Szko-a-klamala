@@ -1,0 +1,17 @@
+{
+ "handle": "@szkola_klamala",
+ "posts": [
+  {
+   "id": "olimpia_bhp",
+   "format": "vertical",
+   "subject": "PRAWO",
+   "ton": "SKANDAL",
+   "slides": [
+    {"type": "cover", "title": "Rozbiórka kina Olimpia.", "accent": "Pracownik nie wrócił do domu.", "sub": "Poznań, 26.11. Porażenie prądem, 30 lat. Prokuratura bada BHP."},
+    {"type": "text", "tag": "FAKTY", "title": "Prokuratura:", "accent": "czy zawiodło BHP?", "body": "Śledztwo w sprawie zaniedbań w zakresie BHP. **Nikt nie ma zarzutów.** Sprawa w toku – domniemanie niewinności.", "source": "rzecznik PO w Poznaniu dla RMF24; WP, Codzienny Poznań"},
+    {"type": "text", "tag": "TWOJE PRAWO", "title": "Możesz przerwać pracę", "accent": "i zachować pensję.", "body": "Gdy warunki łamią BHP i grozi **bezpośrednie niebezpieczeństwo**. Zawiadom przełożonego, potem PIP.", "source": "Kodeks pracy, art. 210 § 1 i 3"},
+    {"type": "outro", "question": "Przerwałbyś pracę przy prądzie, gdyby szef kazał robić dalej?", "sub": "Wyślij komuś, kto pracuje na budowie.", "sources": "Źródła: rzecznik PO w Poznaniu dla RMF24 (2.12); WP, Codzienny Poznań (3.12); Kodeks pracy art. 210", "partner_slot": false}
+   ]
+  }
+ ]
+}

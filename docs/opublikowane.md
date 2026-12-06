@@ -103,3 +103,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 5.12 13:00 – karuzela TikTok: prokurator z Jędrzejowa, immunitet a jazda po alkoholu
 - 5.12 18:00 – Twoje prawa: SPP Ogrody w Poznaniu od 1.12 (identyfikator mieszkańca)
 - 6.12 9:00 – mit z lekcji: renifery z porożem w grudniu to raczej samice
+- 6.12 13:00 – karuzela TikTok: śmierć przy rozbiórce kina Olimpia, art. 210 KP
