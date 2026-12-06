@@ -142,4 +142,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 
 ## nd. 6.12
 - 13:00 – GOTOWE: karuzela TikTok „Rozbiórka kina Olimpia. Pracownik nie wrócił do domu.” (rzecznik PO Poznań dla RMF24 2.12; WP, Codzienny Poznań 3.12; art. 210 KP; bez nazwisk i firmy, domniemanie niewinności), wysłana ok. 10:45.
+- 18:00 – GOTOWE: POLICJA #18 „Policja: syn zaginiony. Szpital: pacjent NN.” (Warszawa, 27 dni; ESKA 30.11, WP 6.12, SE, o2, Miejski Reporter; ITAKA/PAP – brak przepisu o 24 h; bez nazwisk; wątek odmowy przyjęcia zgłoszenia pominięty – 1 redakcja), tło magazyn zegar_korytarz, wysłane ok. 14:45. Uwaga: uniewinniony policjant z Poznania przechodzi na pn. 7.12 jako POLICJA #19.
 - 9:00 – GOTOWE: mit z lekcji (Mikołajki) „Twój renifer z rogami to raczej samica.” (FDA, Smithsonian’s National Zoo, Penn State, Britannica, UAF Reindeer Research Program za Snopes; zastrzeżenie: kastrowane samce), tło magazyn kalendarz_kartki, wysłane ok. 6:45.
