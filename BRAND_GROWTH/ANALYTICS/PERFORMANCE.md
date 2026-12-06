@@ -2,6 +2,12 @@
 
 Źródło: Instagram przez Composio (tylko odczyt). **Facebook (ponad 90% wyświetleń) nie jest widoczny w API** – potrzebny cotygodniowy zrzut „Statystyki rolki” od Michała. Próbki małe: sygnał, nie dowód.
 
+## Stan 6.12 (tydzień 30.11–6.12, pętla 7 s) – pełny raport: `REPORTS/2026-12-06_raport_tygodnia.md`
+- IG: 7 rolek z opisem i odczytem – 397 wyśw., mediana 53 (tydz. 23–29.11: 1800, mediana 144). Mediana 14 dni 81,5 → próg REKORD 407,5; brak REKORDU (maks. 135 – „Ogrody w SPP”, Poznań, po 11 h).
+- Pominięcia (zasięg ≥ 19): mediana 66,75% (poprzednio 73,3%); śr. czas mediana 4,05 s. Śr. czas > 7 s tylko przy zasięgu 2–9 (Policja #16, Gwiazda Polarna) – bez znaczenia.
+- Najsłabsza: „Twój rabat może kłamać” – 20 wyśw., 89,5% (haczyk bez podmiotu i miejsca). Mity z lekcji: dobra retencja, słaba dystrybucja (zasięg 2–38).
+- Miara nr 1: 0 / 342 zasięgu = 0%. Na IG brak Policji #15 i granatnika; 2. rolka bez opisu (3.12 12:12). FB i TikTok – brak danych.
+
 ## Stan 29.11 (tydzień 23–29.11, pętla 7 s) – pełny raport: `REPORTS/2026-11-29_raport_tygodnia.md`
 - IG: 13 zmierzonych rolek, 1800 wyśw., mediana 144 (tydz. 16–22.11: 485 wyśw., mediana 21). Mediana 14 dni: 87 → próg REKORD 435; brak REKORDU (maks. 230 – „Policja Cię nagrywa”).
 - Pominięcia: mediana 73,3%; haczyk-stwierdzenie 70,4% vs pytanie 75,75% (9 vs 4 rolki). Śr. czas: mediana 4,0 s, maks. 5,0 s – żadna rolka tygodnia > 7 s (wyjątek poprzedniego tygodnia: „Przeszukanie” 22.11 – 8,1 s, wersja gęsta ok. 110 słów).

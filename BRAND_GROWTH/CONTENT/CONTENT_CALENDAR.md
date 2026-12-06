@@ -69,3 +69,22 @@ Wszystkie rolki: pętla 7 s (decyzja Michała 22.11), ten sam układ: haczyk →
 | 29.11 9:00 | Projekty były fikcyjne. 19 mln zł – nie. | 2 | NEWS | |
 | 29.11 18:00 | Masz fotowoltaikę? Abonament +50%. | 2 | NEWS | haczyk-pytanie i „+” – wbrew lekcjom |
 Bilans: NEWS 13/16, 4 formaty (wymóg 6), filar 1 w rolkach 0× (karuzele TikTok: wilki, Napoleon, Einstein). Od 30.11: karta + ocena przed każdą rolką; rotacja układów pętli (raport 29.11, pkt 4).
+
+## Tydzień 30.11–6.12 – odtworzone wstecz (raport 6.12; kart i ocen przed rolką znów brak)
+Układ pętli bez zmian we wszystkich rolkach; formaty różnią się treścią, nie kadrem.
+| Data | Rolka | Filar | Format | Uwagi |
+|---|---|---|---|---|
+| 30.11 9:00 | Karetka już jedzie. Mogą ją zawrócić. (Od dziś #1) | 3 | BA | 67,5% pominięć |
+| 30.11 18:00 | Policjant oskarżony. Zawieszenie: 3 miesiące. (#15) | 3 | NEWS | brak na IG |
+| 30.11 22:00 | Wojsko zgubiło granatnik. | 2 | NEWS | brak na IG |
+| 1.12 9:00 | Kopernik nie był pierwszy. | 1 | SVR | zasięg 3 |
+| 2.12 18:00 | Nie dmuchniesz – pobiorą krew. (#16) | 3 | POV | zasięg 9 |
+| 3.12 9:00 | Apteka bez celebryty. (Od dziś #2) | 3 | BA | najniższe pominięcia (61,2%) |
+| 3.12 18:00 | Gwiazda Polarna nie świeci najjaśniej. | 1 | MYTH | zasięg 2 |
+| 4.12 9:00 | Szkoła: prąd z węgla. Pół roku – już nie. | 1 | SVR | 65,8% |
+| 4.12 18:00 | Policja może Cię prześwietlić. (#17) | 3 | BA | 73 wyśw. |
+| 5.12 9:00 | Twój rabat może kłamać. | 3 | EXPLAINER | najsłabsza (20, 89,5%) |
+| 5.12 18:00 | Twoje miejsce pod domem. Teraz płacisz. (Poznań, SPP) | 3 | NEWS | najlepsza (135) |
+| 6.12 9:00 | Twój renifer z rogami to raczej samica. | 1 | MYTH | – |
+| 6.12 18:00 | Policja: syn zaginiony. Szpital: pacjent NN. (#18) | 3 | DOC | – |
+Bilans: 7 formatów (wymóg 6 – spełniony), żaden > 2 z rzędu, filar 1 4×; złamane: 3 rolki z rzędu o przepisach (4.12 18:00 – 5.12 18:00), brak kart. Ocena tygodnia 5/10.

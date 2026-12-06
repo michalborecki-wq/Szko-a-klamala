@@ -11,9 +11,13 @@
 | 22.11 | pętla 7 s „Przeszukanie” – ponad 5 tys. na TikToku w 2 h, 8,1 s śr. na IG | pętla 7 s = rutyna (decyzja Michała) | wdrożone 23.11 | mediana IG tygodnia 21 → 144 (29.11) |
 | 23.11 | „za dużo tekstu” (Michał) | w rolce ok. 30–40 słów, reszta w opisie | wdrożone | śr. czas 3,2–5,0 s, brak powtórek > 7 s – do testu E8 |
 | 28.11 | stwierdzenie 67% vs pytanie 73–78% pominięć | haczyk-stwierdzenie | wdrożone | potwierdzone na 13 rolkach (70,4% vs 75,75%) |
-| 29.11 | 13/16 rolek NEWS, brak kart od 15.11, filar 1 tylko w karuzelach | 5 układów pętli przypisanych do formatów, karta przed rolką | propozycja | – |
+| 29.11 | 13/16 rolek NEWS, brak kart od 15.11, filar 1 tylko w karuzelach | 5 układów pętli przypisanych do formatów, karta przed rolką | propozycja | 6.12: formaty 7/13 i filar 1 4× (treść tak), ale układ pętli bez zmian i kart nadal brak |
+| 3.12 | audyt 26 pętli: znany podmiot, bez liczby, tło wideo, koniec wracający do haczyka | 5 reguł haczyka i pętli od 4.12 | wdrożone 4.12 | 6.12: pominięcia 66,75% (z 73,3%), zasięg nadal spada |
+| 6.12 | „Ogrody w SPP” (Poznań) – najlepsza tygodnia (135); „Twój rabat” – 89,5% | 1. linia haczyka = miejsce/podmiot (Poznań, ZDM, KMP), nie samo „Twój” | wdrożone (lekcje 6.12) | pomiar 13.12 |
+| 6.12 | mediana IG 144 → 53; publikacje 18:50–19:33, 2 rolki bez opisu, 2 nieopublikowane | stałe 9:00/18:00 ±15 min, zero rolek bez opisu | propozycja do Michała | pomiar 13.12 |
 
-## Kolejka (od najważniejszego, stan 29.11)
+## Kolejka (od najważniejszego, stan 6.12)
+0. Stałe godziny publikacji i porządek na IG (bez rolek bez opisu i duplikatów) – test hipotezy spadku zasięgów.
 1. Rotacja układów pętli 7 s (NEWS/BA/QUESTION/SVR/DOC) + karta i ocena przed każdą rolką.
 2. Pytanie o ocenę widoczne w samej rolce + przypięty komentarz autora (0 dyskusji na IG).
 3. Zrzut statystyk FB i eksport TikToka co tydzień – bez nich mierzymy ok. 10% widowni.
