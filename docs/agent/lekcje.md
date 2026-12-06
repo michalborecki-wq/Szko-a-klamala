@@ -150,3 +150,6 @@ Przykład złamanej reguły 2: „Apteka bez celebryty. / Kara: do 1 mln zł.”
 
 ## 3.12 – PODRĘCZNIK ZASIĘGÓW obowiązuje od 4.12
 - Każda rolka i karuzela wg `BRAND_GROWTH/STRATEGY/PODRECZNIK_ZASIEGOW.md` (10 zasad: pętla przez treść, plansza „pokaż to komuś” z „Po ludzku”, numer rubryki od klatki 0 + „Poprzedni: #N” w opisie, wysłanie do konkretnej osoby, miara nr 1 = (udostępnienia+zapisy)/zasięg). Haczyki na 4–6.12: `BRAND_GROWTH/CONTENT/haczyki_2026-12-04_06.md` (fakty do weryfikacji w dostawie).
+
+## 6.12 – Poznań działa, „Twój rabat” nie (IG, 48 h)
+- „Ogrody w SPP” (Poznań, konkretna ulica/dzielnica) – 135 wyśw. po 11 h, najlepsza z tygodnia (1,66× mediany). „Twój rabat może kłamać” – 89,5% pominięć: haczyk bez znanego podmiotu i bez miejsca. Od następnej rolki: przy temacie ogólnym dawać w 1. linii konkretny podmiot lub miejsce („Sklep…”, „Poznań…”, „TSUE…”), nie samo „Twój”. Miara nr 1 (udostępnienia+zapisy) nadal 0 – w zakończeniu konkretny adresat „wyślij…”.
