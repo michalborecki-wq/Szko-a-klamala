@@ -1,0 +1,17 @@
+{
+ "handle": "@szkola_klamala",
+ "posts": [
+  {
+   "id": "starlink_dywersja",
+   "format": "vertical",
+   "subject": "BEZPIECZEŃSTWO",
+   "ton": "SKANDAL",
+   "slides": [
+    {"type": "cover", "title": "Stacja Starlink pod Grójcem spłonęła.", "accent": "Prokuratura: na polecenie rosyjskich służb?", "sub": "Wola Krobowska, 23.09. Sprawa w toku – domniemanie niewinności."},
+    {"type": "text", "tag": "FAKTY", "title": "Cel:", "accent": "zakłócić łączność Starlink.", "body": "Śledztwo Prokuratury Krajowej: **akt dywersji**, działanie na rzecz obcego wywiadu. Dwóch podejrzanych wydały Niemcy, są w areszcie.", "source": "PK za TVN24; WP, RMF24, Polsat News"},
+    {"type": "text", "tag": "TWIST", "title": "Trzeci podejrzany", "accent": "wciąż za granicą.", "body": "Polska stara się o jego wydanie. Podpalenia Starlinka były też na Litwie i w Bułgarii. **Sprawa w toku.**", "source": "RMF FM za WP; WP"},
+    {"type": "outro", "question": "Czy infrastruktura w Polsce jest dziś dość chroniona?", "sub": "Widzisz coś podejrzanego przy masztach, stacjach, torach? Dzwoń 112.", "sources": "Źródła: Prokuratura Krajowa (za TVN24); WP, RMF24, Polsat News, Echo Dnia (4–6.12.2026)", "partner_slot": false}
+   ]
+  }
+ ]
+}
