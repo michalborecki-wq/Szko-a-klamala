@@ -144,3 +144,6 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - 13:00 – GOTOWE: karuzela TikTok „Rozbiórka kina Olimpia. Pracownik nie wrócił do domu.” (rzecznik PO Poznań dla RMF24 2.12; WP, Codzienny Poznań 3.12; art. 210 KP; bez nazwisk i firmy, domniemanie niewinności), wysłana ok. 10:45.
 - 18:00 – GOTOWE: POLICJA #18 „Policja: syn zaginiony. Szpital: pacjent NN.” (Warszawa, 27 dni; ESKA 30.11, WP 6.12, SE, o2, Miejski Reporter; ITAKA/PAP – brak przepisu o 24 h; bez nazwisk; wątek odmowy przyjęcia zgłoszenia pominięty – 1 redakcja), tło magazyn zegar_korytarz, wysłane ok. 14:45. Uwaga: uniewinniony policjant z Poznania przechodzi na pn. 7.12 jako POLICJA #19.
 - 9:00 – GOTOWE: mit z lekcji (Mikołajki) „Twój renifer z rogami to raczej samica.” (FDA, Smithsonian’s National Zoo, Penn State, Britannica, UAF Reindeer Research Program za Snopes; zastrzeżenie: kastrowane samce), tło magazyn kalendarz_kartki, wysłane ok. 6:45.
+
+## pn. 7.12
+- 9:00 – GOTOWE: Twoje pieniądze „Rząd zmienił zasady budowy. Panele? Jeszcze nie musisz.” (WT 2026, Dz.U. 2026 poz. 1579 od 1.12; obowiązek solarny: niemieszkalne > 250 m² od 31.12.2026, mieszkalne od 31.12.2029; stare WT do 20.03.2028; Rzeczpospolita, GLOBEnergia, Gramwzielone, Muratordom, Money.pl), tło magazyn biurko_pieczatka, wysłane ok. 6:50.
