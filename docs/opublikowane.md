@@ -107,3 +107,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 6.12 18:00 – POLICJA #18: zaginiony 23-latek leżał jako NN, matka dowiedziała się po 27 dniach
 - 7.12 9:00 – Twoje pieniądze: nowe warunki techniczne, panele w domach dopiero od 31.12.2029
 - 7.12 13:00 – karuzela TikTok: podpalenie stacji Starlink, dywersja, 3. podejrzany za granicą
+- 7.12 18:00 – POLICJA #19: uniewinniony policjant z Poznania bez powrotu (art. 42 ust. 7 pomija pkt 5)
