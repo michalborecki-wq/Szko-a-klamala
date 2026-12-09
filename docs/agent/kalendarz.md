@@ -155,4 +155,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 
 ## śr. 9.12
 - 9:00, 13:00 – nie wysłane (j.w.).
+- NEWS (poza slotami, ok. 17:00) – GOTOWE: „Spalili stację Starlink. Grozi dożywocie.” (zarzuty PK 8.12 – dywersja na rzecz wywiadu FR; RMF24, Polsat News, WP, Interia, TVP Info; ABW 16.10; bez nazwisk i narodowości, domniemanie niewinności, 112), tło magazyn ziemia, `publikacje/2026-12-09/pilne_starlink/`.
 - 18:00 – GOTOWE: POLICJA #20 „Policjant po cywilnemu musi pokazać legitymację.” (rozp. RM z 8.11.2023, Dz.U. 2023 poz. 2535, § 2 ust. 1, 2, 4 – tekst z repo, „zmiany po t.j.: brak”), tło noc_niebieskie_swiatla, wysłane ok. 14:45.
