@@ -108,3 +108,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 7.12 9:00 – Twoje pieniądze: nowe warunki techniczne, panele w domach dopiero od 31.12.2029
 - 7.12 13:00 – karuzela TikTok: podpalenie stacji Starlink, dywersja, 3. podejrzany za granicą
 - 7.12 18:00 – POLICJA #19: uniewinniony policjant z Poznania bez powrotu (art. 42 ust. 7 pomija pkt 5)
+- 9.12 18:00 – POLICJA #20: policjant po cywilnemu – legitymacja do spisania (§ 2 ust. 2 rozp. 2023 poz. 2535)

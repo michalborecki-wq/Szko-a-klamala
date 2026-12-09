@@ -153,3 +153,6 @@ Przykład złamanej reguły 2: „Apteka bez celebryty. / Kara: do 1 mln zł.”
 
 ## 6.12 – Poznań działa, „Twój rabat” nie (IG, 48 h)
 - „Ogrody w SPP” (Poznań, konkretna ulica/dzielnica) – 135 wyśw. po 11 h, najlepsza z tygodnia (1,66× mediany). „Twój rabat może kłamać” – 89,5% pominięć: haczyk bez znanego podmiotu i bez miejsca. Od następnej rolki: przy temacie ogólnym dawać w 1. linii konkretny podmiot lub miejsce („Sklep…”, „Poznań…”, „TSUE…”), nie samo „Twój”. Miara nr 1 (udostępnienia+zapisy) nadal 0 – w zakończeniu konkretny adresat „wyślij…”.
+
+## 9.12 – przestój sesji 8–9.12
+- Przypomnienia z 8.12 6:30 i kolejne nie wywołały pracy – dotarły dopiero 9.12 ok. 14:30 hurtem. Przepadło 5 dostaw. Po powrocie: najpierw komunikat do Michała (co przepadło), przywrócenie łańcucha PILNE, potem najbliższa dostawa; zaległych nie odrabiać (nieaktualne), chyba że Michał poprosi.

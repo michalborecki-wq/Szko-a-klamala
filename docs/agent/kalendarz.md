@@ -149,3 +149,10 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - 13:00 – GOTOWE: karuzela TikTok „Stacja Starlink pod Grójcem spłonęła.” (bezpieczeństwo PL; PK za TVN24 – śledztwo: dywersja, obcy wywiad, „uzasadnione podejrzenie” rosyjskich służb; WP, RMF24, Polsat News, Echo Dnia; bez narodowości i nazwisk, domniemanie niewinności, 112), wysłana ok. 10:40. Po komunikacie PK o zarzutach – zaktualizować opis.
 - 18:00 – GOTOWE: POLICJA #19 „Sąd: niewinny. Policja: i tak zwolniony.” (art. 41 ust. 2 pkt 5, art. 42 ust. 7 ustawy o Policji – t.j. Dz.U. 2025 poz. 636 z repo; NSZZP 3.08 i 26.11.2026, petycja BKSP-153-X-1352/26; infosecurity24, Interia, Rz; bez imienia; kasacja do SN tylko „wg mediów”), tło sala_sadowa, wysłane ok. 14:45.
 - 9:00 – GOTOWE: Twoje pieniądze „Rząd zmienił zasady budowy. Panele? Jeszcze nie musisz.” (WT 2026, Dz.U. 2026 poz. 1579 od 1.12; obowiązek solarny: niemieszkalne > 250 m² od 31.12.2026, mieszkalne od 31.12.2029; stare WT do 20.03.2028; Rzeczpospolita, GLOBEnergia, Gramwzielone, Muratordom, Money.pl), tło magazyn biurko_pieczatka, wysłane ok. 6:50.
+
+## wt. 8.12 – BRAK DOSTAW (sesja stała od 8.12 rano do 9.12 ok. 14:30; przypomnienia doszły hurtem)
+- 9:00, 13:00, 18:00 – nie wysłane. Skany PILNE 8.12 – nie wykonane.
+
+## śr. 9.12
+- 9:00, 13:00 – nie wysłane (j.w.).
+- 18:00 – GOTOWE: POLICJA #20 „Policjant po cywilnemu musi pokazać legitymację.” (rozp. RM z 8.11.2023, Dz.U. 2023 poz. 2535, § 2 ust. 1, 2, 4 – tekst z repo, „zmiany po t.j.: brak”), tło noc_niebieskie_swiatla, wysłane ok. 14:45.
