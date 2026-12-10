@@ -157,3 +157,6 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - 9:00, 13:00 – nie wysłane (j.w.).
 - NEWS (poza slotami, ok. 17:00) – GOTOWE: „Spalili stację Starlink. Grozi dożywocie.” (zarzuty PK 8.12 – dywersja na rzecz wywiadu FR; RMF24, Polsat News, WP, Interia, TVP Info; ABW 16.10; bez nazwisk i narodowości, domniemanie niewinności, 112), tło magazyn ziemia, `publikacje/2026-12-09/pilne_starlink/`.
 - 18:00 – GOTOWE: POLICJA #20 „Policjant po cywilnemu musi pokazać legitymację.” (rozp. RM z 8.11.2023, Dz.U. 2023 poz. 2535, § 2 ust. 1, 2, 4 – tekst z repo, „zmiany po t.j.: brak”), tło noc_niebieskie_swiatla, wysłane ok. 14:45.
+
+## czw. 10.12
+- 9:00 – GOTOWE: OD DZIŚ „Ustawa weszła dziś. Asystenta dostaniesz później.” (ustawa o asystencji osobistej, Dz.U. 2026 poz. 1556 od 10.12; wnioski ≥ 90 pkt od 1.12.2027, asystencja od 1.04.2028; 478 dni – kod; Prawnik.cc, TVP Info, GP, gov.pl), tło budzik_swit, wysłane ok. 6:45.
