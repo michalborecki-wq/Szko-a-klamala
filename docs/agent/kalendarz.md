@@ -159,5 +159,6 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - 18:00 – GOTOWE: POLICJA #20 „Policjant po cywilnemu musi pokazać legitymację.” (rozp. RM z 8.11.2023, Dz.U. 2023 poz. 2535, § 2 ust. 1, 2, 4 – tekst z repo, „zmiany po t.j.: brak”), tło noc_niebieskie_swiatla, wysłane ok. 14:45.
 
 ## czw. 10.12
+- 13:00 – GOTOWE: karuzela TikTok „Koncesja na handel bronią. Ale nie na magazyn.” (Laszki, CBŚP za rzeszow-news 8.12; rp.pl, TVN24 Rzeszów, RMF24; bez nazwisk i nazwy spółki, domniemanie niewinności), wysłana ok. 10:40.
 - 9:00 – GOTOWE: OD DZIŚ „Ustawa weszła dziś. Asystenta dostaniesz później.” (ustawa o asystencji osobistej, Dz.U. 2026 poz. 1556 od 10.12; wnioski ≥ 90 pkt od 1.12.2027, asystencja od 1.04.2028; 478 dni – kod; Prawnik.cc, TVP Info, GP, gov.pl), tło budzik_swit, wysłane ok. 6:45.
 - NEWS (poza slotami, ok. 8:50) – GOTOWE: „Dron z plaży w Krynicy? Polski. Z testów firmy.” (ŻW: skrzydło drona ćwiczebnego prywatnej polskiej firmy zbrojeniowej, bez uzbrojenia; WP, Radio Gdańsk 10.12), `publikacje/2026-12-10/pilne_dron_krynica/`, render `VIRAL_REELS_FACTORY/DOSTAWA/2026-12-10_pilne_0830/`, tło noc_niebieskie_swiatla (magazyn).

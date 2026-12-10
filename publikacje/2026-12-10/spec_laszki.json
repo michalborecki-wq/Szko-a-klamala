@@ -1,0 +1,17 @@
+{
+ "handle": "@szkola_klamala",
+ "posts": [
+  {
+   "id": "laszki_koncesja",
+   "format": "vertical",
+   "subject": "BEZPIECZEŃSTWO",
+   "ton": "SKANDAL",
+   "slides": [
+    {"type": "cover", "title": "Koncesja na handel bronią.", "accent": "Ale nie na magazyn.", "sub": "Laszki (Podkarpacie), CBŚP, grudzień. Sprawa w toku – domniemanie niewinności."},
+    {"type": "text", "tag": "FAKTY", "title": "5 zatrzymanych,", "accent": "4 w areszcie.", "body": "Zarzuty: zorganizowana grupa, **nielegalny handel zagraniczny amunicją** i wyrobami wojskowymi, fałszywe dokumenty, działanie bez koncesji lub z jej naruszeniem.", "source": "CBŚP za rzeszow-news; rp.pl, TVN24 Rzeszów"},
+    {"type": "text", "tag": "TWIST", "title": "Wywóz bez zezwolenia –", "accent": "obok legalnych transportów.", "body": "Na wywóz i tranzyt trzeba zezwolenia **Ministerstwa Rozwoju i Technologii**. Według śledczych go nie było. Sprawa w toku.", "source": "CBŚP; Prokuratura Krajowa, wydział w Rzeszowie"},
+    {"type": "outro", "question": "Firmy z koncesją na broń są kontrolowane wystarczająco?", "sub": "Wyślij komuś, kto myśli, że koncesja oznacza kontrolę.", "sources": "Źródła: komunikat CBŚP (za rzeszow-news, 8.12.2026); rp.pl, TVN24 Rzeszów, RMF24, InfoSecurity24", "partner_slot": false}
+   ]
+  }
+ ]
+}
