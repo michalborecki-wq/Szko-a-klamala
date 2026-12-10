@@ -112,3 +112,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 10.12 9:00 – OD DZIŚ: ustawa o asystencji osobistej obowiązuje, pierwszy asystent dopiero 1.04.2028
 - 10.12 NEWS – dron z plaży w Krynicy Morskiej: wg ŻW polski dron ćwiczebny prywatnej firmy zbrojeniowej – pętla 7 s
 - 10.12 13:00 – karuzela TikTok: Laszki – koncesja na broń bez prawa do magazynowania, wywóz bez zezwolenia
+- 10.12 18:00 – rolka 7 s: SM Kłodzko – komendant z 20 zarzutami (nagrania z interwencji w sieci, UODO) – WŁADZA A TY.
