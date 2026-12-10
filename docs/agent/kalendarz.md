@@ -160,3 +160,4 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 
 ## czw. 10.12
 - 9:00 – GOTOWE: OD DZIŚ „Ustawa weszła dziś. Asystenta dostaniesz później.” (ustawa o asystencji osobistej, Dz.U. 2026 poz. 1556 od 10.12; wnioski ≥ 90 pkt od 1.12.2027, asystencja od 1.04.2028; 478 dni – kod; Prawnik.cc, TVP Info, GP, gov.pl), tło budzik_swit, wysłane ok. 6:45.
+- NEWS (poza slotami, ok. 8:50) – GOTOWE: „Dron z plaży w Krynicy? Polski. Z testów firmy.” (ŻW: skrzydło drona ćwiczebnego prywatnej polskiej firmy zbrojeniowej, bez uzbrojenia; WP, Radio Gdańsk 10.12), `publikacje/2026-12-10/pilne_dron_krynica/`, render `VIRAL_REELS_FACTORY/DOSTAWA/2026-12-10_pilne_0830/`, tło noc_niebieskie_swiatla (magazyn).
