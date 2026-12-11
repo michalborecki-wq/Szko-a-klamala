@@ -165,3 +165,4 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - czw. 10.12 18:00 – gotowe: WŁADZA A TY – „Straż Miejska w Kłodzku: komendant z zarzutami.” (PO Świdnica, 20 zarzutów, nagrania z interwencji; sprawa w toku). Źródła: RMF24, Gazeta Wrocławska (19.11). Pliki: publikacje/2026-12-10/klodzko_sm/.
 - pt. 11.12 9:00 – gotowe: OD DZIŚ OBOWIĄZUJE #6 – „Twój pies bez czipa? Ustawa weszła. Kara – jeszcze nie.” (KROPiK, Dz.U. 2026 poz. 755; obowiązek od 11.06.2028). Pliki: publikacje/2026-12-11/kropik/.
 - pt. 11.12 13:00 – gotowe: karuzela TikTok „Policjant strzela do zamachowca. W kamizelce za swoje pieniądze.” (Kraków + Wielkopolska 8565/5756). Pliki: publikacje/2026-12-11/spec_kamizelki.json, 1300_opis.md.
+- pt. 11.12 18:00 – gotowe: POLICJA #21 – „Zatrzymał Cię policjant? Sąd może Cię wypuścić od ręki.” (art. 246 k.p.k., t.j. Dz.U. 2026 poz. 490). Pliki: publikacje/2026-12-11/policja21/.
