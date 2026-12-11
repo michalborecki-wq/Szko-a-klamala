@@ -166,3 +166,4 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - pt. 11.12 9:00 – gotowe: OD DZIŚ OBOWIĄZUJE #6 – „Twój pies bez czipa? Ustawa weszła. Kara – jeszcze nie.” (KROPiK, Dz.U. 2026 poz. 755; obowiązek od 11.06.2028). Pliki: publikacje/2026-12-11/kropik/.
 - pt. 11.12 13:00 – gotowe: karuzela TikTok „Policjant strzela do zamachowca. W kamizelce za swoje pieniądze.” (Kraków + Wielkopolska 8565/5756). Pliki: publikacje/2026-12-11/spec_kamizelki.json, 1300_opis.md.
 - pt. 11.12 18:00 – gotowe: POLICJA #21 – „Zatrzymał Cię policjant? Sąd może Cię wypuścić od ręki.” (art. 246 k.p.k., t.j. Dz.U. 2026 poz. 490). Pliki: publikacje/2026-12-11/policja21/.
+- pt. 11.12 16:30 – gotowe (NEWS, skan PILNE): „NFZ żąda milionów. Za szkolne zęby dzieci.” – dentysta z Piły, NFZ chce 4,2 mln zł, śledztwo PO Poznań bez zarzutów, zabezpieczenie SO Poznań 9.09. Pliki: publikacje/2026-12-11/pilne_dentysta_pila/, render VIRAL_REELS_FACTORY/DOSTAWA/2026-12-11_pilne_1630/.
