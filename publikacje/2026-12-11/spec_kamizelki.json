@@ -1,0 +1,42 @@
+{
+ "handle": "@szkola_klamala",
+ "posts": [
+  {
+   "id": "kamizelki_prywatne",
+   "format": "vertical",
+   "subject": "POLICJA",
+   "ton": "SKANDAL",
+   "slides": [
+    {
+     "type": "cover",
+     "title": "Policjant strzela do zamachowca.",
+     "accent": "W kamizelce za swoje pieniądze.",
+     "sub": "Kraków, 7.11.2026. Policja to potwierdziła."
+    },
+    {
+     "type": "text",
+     "tag": "FAKT",
+     "title": "Kamizelki były",
+     "accent": "prywatne.",
+     "body": "Rzeczniczka małopolskiej policji potwierdziła: dwaj policjanci, którzy powstrzymali zamachowca, mieli **kamizelki kupione za własne pieniądze**. Policja sprawdza ich atesty.",
+     "source": "KWP Kraków za TVN24, TVP Info, Super Express (19.11.2026)"
+    },
+    {
+     "type": "text",
+     "tag": "TWIST",
+     "title": "Wielkopolska: 8565 policjantów,",
+     "accent": "5756 kamizelek.",
+     "body": "To **2809 mniej** niż funkcjonariuszy. Rzecznik KWP: w większych jednostkach „praktycznie każdy” ma kamizelkę. Wszystkie przejdą kontrolę.",
+     "source": "Dane KWP i KGP za Głosem Wielkopolskim (8.12.2026); rp.pl"
+    },
+    {
+     "type": "outro",
+     "question": "Policjant powinien kupować sprzęt ochronny za swoje?",
+     "sub": "Wyślij komuś, kto służy w mundurze.",
+     "sources": "Źródła: KWP Kraków (rzeczniczka) za TVN24 i TVP Info, 19.11.2026; Super Express; Rzeczpospolita, 26.11.2026; Głos Wielkopolski, 8.12.2026",
+     "partner_slot": false
+    }
+   ]
+  }
+ ]
+}
