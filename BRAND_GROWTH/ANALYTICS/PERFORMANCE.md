@@ -102,3 +102,6 @@ Wnioski:
 2. Rozrzut między „zwykłymi” filmami jest mały (721–836), niezależnie od tematu i okładki – wygląda na stałą pulę testową, której żaden film nie przebija (retencja 13–18%, do końca ok. 2%).
 3. **Dwa filmy mają 6 i 9 wyświetleń** – to nie słabszy wynik, tylko brak dystrybucji. Wspólne: temat „pilny komunikat skarbówki” i „kupione opinie w Google” – oba brzmią jak oszustwo/usługa sztucznych opinii. Hipoteza: moderacja TikToka wstrzymała je przed „Dla Ciebie”. Do sprawdzenia: w analityce filmu komunikat o ograniczeniu / „nie kwalifikuje się do Dla Ciebie”; dla „Opinii” także to, że film ma dopiero kilka godzin.
 4. Żeby przebić pułap ok. 800, trzeba poprawić retencję: krótsze rolki, zwrot w 2.–3. sekundzie, ujęcia zamiast plansz (test: kameleon 13.11).
+
+## IG – pomiar 11.12 (Composio)
+Asystencja osobista (10.12 9:00) 19 wyśw., śr. czas 6,4 s, pominięcia 66,7%; SM Kłodzko (10.12 18:00) 3 wyśw.; POLICJA #20, NEWS Starlink i dron Krynica – BRAK na IG. Mediana 14 dni 66, REKORD: nie. Szczegóły: `docs/zespol/petla/2026-12-11_wyniki.md`.

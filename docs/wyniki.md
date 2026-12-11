@@ -119,3 +119,11 @@ Pełna tabela i wnioski: `docs/analiza-wynikow-2026-11-09.md`. Najniższe pomini
 
 ## 3.12 – audyt viralowy pętli 7 s (Composio, IG)
 Pełny raport: `docs/zespol/petla/2026-12-03_audyt_viral.md`. Pętla 7 s (n = 19, zasięg ≥ 20) vs rolki 20+ s z 16–22.11: pominięcia (mediana) 71,8% vs 85,7%, śr. czas 4,34 s vs 2,86 s, views/reach 1,32 vs 1,09, śr. wyświetlenia IG 127,9 vs 37,9. Mediana 0,62 pętli – widz zwykle nie kończy 1. obrotu (wyjątek: przeszukanie 1,15). TOP: Broń w domu, Przeszukanie bez sądu, Policja Cię nagrywa; BOTTOM: Panele na dachu, Odpolitycznili spółki, 3 niedziele handlowe. Od 29.11 spadek zasięgów IG (3–48) – hipoteza, przyczyna BRAK.
+
+## 11.12 – pomiar IG (Composio, rolki 10.12)
+| Rolka | Wyśw. | Zasięg | Śr. czas | Pominięcia | Udost./Zapisy |
+|---|---|---|---|---|---|
+| OD DZIŚ – asystencja osobista (10.12 8:34) | 19 | 12 | 6,4 s | 66,7% | 0/0 |
+| WŁADZA A TY – SM Kłodzko (10.12 17:55) | 3 | 2 | 7,3 s | 0% (n = 2) | 0/0 |
+
+POLICJA #20 (9.12), NEWS Starlink (9.12), NEWS dron Krynica (10.12) – BRAK na IG. Mediana 14 dni 66 (n = 23), REKORD: nie. Szczegóły: `docs/zespol/petla/2026-12-11_wyniki.md`.
