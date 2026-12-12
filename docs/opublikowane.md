@@ -118,3 +118,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 11.12 18:00 – POLICJA #21: zażalenie na zatrzymanie – natychmiastowe zwolnienie i zawiadomienie przełożonego (art. 246 k.p.k.) – pętla 7 s.
 - 12.12 9:00 – NEWS: „Choczewo, gmina atomowa. Policja w urzędzie.” (przeszukania UG, śledztwo PO Gdańsk, bez zarzutów) – pętla 7 s.
 - 12.12 13:00 – karuzela TikTok: Ławica – były prezes w radzie nadzorczej (z ramienia PPL).
+- 12.12 18:00 – rolka 7 s: nocna prohibicja 22–6 od 1.06.2027 – TWOJE PRAWA.
