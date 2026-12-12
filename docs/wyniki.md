@@ -127,3 +127,11 @@ Pełny raport: `docs/zespol/petla/2026-12-03_audyt_viral.md`. Pętla 7 s (n = 19
 | WŁADZA A TY – SM Kłodzko (10.12 17:55) | 3 | 2 | 7,3 s | 0% (n = 2) | 0/0 |
 
 POLICJA #20 (9.12), NEWS Starlink (9.12), NEWS dron Krynica (10.12) – BRAK na IG. Mediana 14 dni 66 (n = 23), REKORD: nie. Szczegóły: `docs/zespol/petla/2026-12-11_wyniki.md`.
+
+## 12.12 – pomiar IG (Composio, rolki 11.12)
+| Rolka | Wyśw. | Zasięg | Śr. czas | Pominięcia | Udost./Zapisy |
+|---|---|---|---|---|---|
+| OD DZIŚ #6 – KROPiK, pies bez czipa (11.12 8:17) | 14 | 9 | 5,3 s | 77,8% | 0/0 |
+| POLICJA #21 – art. 246 k.p.k. (11.12 14:36) | 11 | 12 | 1,5 s | 100% | 0/0 |
+
+Asystencja (19) i SM Kłodzko (3) bez przyrostu. NEWS dentysta Piła i PILNE Fundusz Sprawiedliwości – BRAK na IG. Mediana 14 dni 51 (n = 23), REKORD: nie (próg 255). Szczegóły: `docs/zespol/petla/2026-12-12_wyniki.md`.
