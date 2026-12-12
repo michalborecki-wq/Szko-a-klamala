@@ -156,3 +156,7 @@ Przykład złamanej reguły 2: „Apteka bez celebryty. / Kara: do 1 mln zł.”
 
 ## 9.12 – przestój sesji 8–9.12
 - Przypomnienia z 8.12 6:30 i kolejne nie wywołały pracy – dotarły dopiero 9.12 ok. 14:30 hurtem. Przepadło 5 dostaw. Po powrocie: najpierw komunikat do Michała (co przepadło), przywrócenie łańcucha PILNE, potem najbliższa dostawa; zaległych nie odrabiać (nieaktualne), chyba że Michał poprosi.
+
+## 12.12 – haczyk-pytanie znowu przegrywa
+- KROPiK („Twój pies bez czipa?”) 77,8% pominięć, POLICJA #21 („Zatrzymał Cię policjant?”) 100% pominięć, śr. 1,5 s. Obie zaczynały się od pytania – wbrew regule „haczyk-stwierdzenie”.
+- Reguła od następnej rolki: pierwsza linia haczyka NIGDY nie kończy się znakiem zapytania. Pytanie tylko na końcu (pytanie o ocenę). Przykład poprawki: „Policjant Cię zatrzymał. / Sąd może Cię wypuścić od ręki.”
