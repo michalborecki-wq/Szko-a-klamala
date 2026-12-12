@@ -1,0 +1,19 @@
+{
+"id": "NEWS_RECEPTY_DPS",
+"seria": "PIENIĄDZE PUBLICZNE",
+"tag": "NEWS",
+"haczyk": [
+"NFZ płacił za recepty.",
+"*Bez badania pacjenta.*"
+],
+"riposta": "Tak zarzuca prokuratura.",
+"akapity": [
+"Wg PK: dane pensjonariuszy DPS, z PESEL-ami, w zamian za darmowe leki dla placówek. 14 osób z zarzutami, 3 w areszcie. Zarzuty: *ponad 27 mln zł*, szacunek całości – !ponad 500 mln zł!. Sprawa w toku – domniemanie niewinności."
+],
+"bronisz": "**Co robisz:** IKP bliskiego → recepty → leki, których nigdy nie dostał. Kto w DPS-ie pilnuje jego PESEL-u?",
+"pasek": "PK: 14 ZARZUTÓW · NFZ PONAD 500 MLN ZŁ",
+"stopka": "PK, CBZC (8.12.2026) za Polsat News, Interia, PulsGdańska · sprawa w toku.",
+"tlo": "zrodla/ai_higgsfield/2026-11-10/wideo/lupa.mp4",
+"rozmycie": 8,
+"ai": true
+}
