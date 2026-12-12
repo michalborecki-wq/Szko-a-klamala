@@ -1,0 +1,17 @@
+{
+ "handle": "@szkola_klamala",
+ "posts": [
+  {
+   "id": "lawica_rada",
+   "format": "vertical",
+   "subject": "POZNAŃ",
+   "ton": "SKANDAL",
+   "slides": [
+    {"type": "cover", "title": "Odwołany prezes Ławicy wraca.", "accent": "Teraz nadzoruje następcę.", "sub": "Poznań, lotnisko Ławica. Grudzień 2026."},
+    {"type": "text", "tag": "FAKT", "title": "Z prezesa", "accent": "do rady nadzorczej.", "body": "Kierował lotniskiem od 2006 r., odwołany przed czterema laty. Od kilku tygodni zasiada w **radzie nadzorczej** – powołany z ramienia Polskich Portów Lotniczych.", "source": "Radio Poznań, wpoznaniu.pl (11.12.2026); tur-info.pl"},
+    {"type": "text", "tag": "TWIST", "title": "Rada nie ma szefa.", "accent": "Nieoficjalnie: może nim zostać.", "body": "PPL to **największy wspólnik** lotniska (ok. 39% kapitału wg KRS). Na pytania o powody powołania **żaden wspólnik nie odpowiedział**.", "source": "Radio Poznań; wpoznaniu.pl; KRS 0000003431 (rejestr.io)"},
+    {"type": "outro", "question": "Były prezes nadzoruje swojego następcę. Normalne czy konflikt interesów?", "sub": "Wyślij komuś, kto lata z Ławicy.", "sources": "Źródła: Radio Poznań, 11.12.2026; wpoznaniu.pl, 11.12.2026; tur-info.pl; KRS 0000003431 (rejestr.io)", "partner_slot": false}
+   ]
+  }
+ ]
+}
