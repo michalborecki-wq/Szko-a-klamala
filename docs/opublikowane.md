@@ -116,3 +116,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 11.12 9:00 – rolka 7 s: KROPiK – od dziś tylko domy tymczasowe, czip obowiązkowy od 11.06.2028 – OD DZIŚ #6.
 - 11.12 13:00 – karuzela TikTok: prywatne kamizelki policjantów (Kraków), Wielkopolska 5756 kamizelek na 8565 policjantów.
 - 11.12 18:00 – POLICJA #21: zażalenie na zatrzymanie – natychmiastowe zwolnienie i zawiadomienie przełożonego (art. 246 k.p.k.) – pętla 7 s.
+- 12.12 9:00 – NEWS: „Choczewo, gmina atomowa. Policja w urzędzie.” (przeszukania UG, śledztwo PO Gdańsk, bez zarzutów) – pętla 7 s.
