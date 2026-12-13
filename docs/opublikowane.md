@@ -121,3 +121,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 12.12 18:00 – rolka 7 s: nocna prohibicja 22–6 od 1.06.2027 – TWOJE PRAWA.
 - 13.12 9:00 – Twoje prawa: stan wojenny – dekrety stosowane wstecz (TK K 35/08), dziś art. 42 i 233 Konstytucji – pętla 7 s.
 - 13.12 13:00 – karuzela TikTok: emerytury pomniejszone (art. 25 ust. 1b) – TK SK 140/20 bez publikacji, uchwała SN III CZP 41/26, projekt UD204 bez wyrównania.
+- 13.12 18:00 – rolka 7 s: SŁUŻBY POD LUPĄ – granatnik zgubiony na poligonie (pocz. 10), ŻW po nieudanych poszukiwaniach, publicznie 30.11 (MON/ŻW; bez jednostki). Kąt inny niż NEWS 30.11 (nieopublikowany na IG).

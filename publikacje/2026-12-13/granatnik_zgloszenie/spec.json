@@ -1,0 +1,19 @@
+{
+ "id": "GRANATNIK_ZGLOSZENIE",
+ "seria": "SŁUŻBY POD LUPĄ",
+ "tag": "WOJSKO",
+ "haczyk": [
+  "Wojsko zgubiło granatnik.",
+  "*Ty usłyszałeś ostatni.*"
+ ],
+ "riposta": "MON: zgłoszone drogą służbową.",
+ "akapity": [
+  "Zguba: *początek października*, nocne ćwiczenia, zamknięty poligon na Mazowszu. Żandarmeria – dopiero po nieudanych poszukiwaniach. Publicznie: !30 listopada!. MON: bez ładunku i amunicji."
+ ],
+ "bronisz": "**Co robisz:** znalazłeś metal z wojska? Nie dotykaj – zgłoś od razu policji albo Żandarmerii. Nie tak jak…",
+ "pasek": "ŚLEDZTWO ŻW · NADZÓR PROKURATURY",
+ "stopka": "Komunikaty MON i ŻW (X, 30.11.2026) za defence24/PAP, WP, TVN24 Warszawa, rp.pl, Faktem · Onet 1.12",
+ "tlo": "zrodla/ai_higgsfield/2026-11-10/wideo/klepsydra.mp4",
+ "rozmycie": 6,
+ "ai": true
+}
