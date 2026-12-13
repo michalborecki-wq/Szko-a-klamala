@@ -1,0 +1,42 @@
+{
+ "handle": "@szkola_klamala",
+ "posts": [
+  {
+   "id": "emerytury_tk",
+   "format": "vertical",
+   "subject": "PIENIĄDZE",
+   "ton": "SKANDAL",
+   "slides": [
+    {
+     "type": "cover",
+     "title": "Emeryci wygrali w Trybunale. ZUS nie przelicza.",
+     "accent": "Od wyroku minęło 2,5 roku.",
+     "sub": "Wyrok TK SK 140/20 z 4.06.2024."
+    },
+    {
+     "type": "text",
+     "tag": "FAKT",
+     "title": "Wyrok jest.",
+     "accent": "W Dzienniku Ustaw – nie.",
+     "body": "TK: ZUS nie mógł obcinać emerytury o pobrane wcześniej świadczenia, gdy wniosek złożono **przed 6.06.2012**. ZUS wskazuje **brak publikacji**.",
+     "source": "TK SK 140/20; Infor, Interia"
+    },
+    {
+     "type": "text",
+     "tag": "TWIST",
+     "title": "SN: wyrok działa bez publikacji.",
+     "accent": "Rząd: bez wyrównania wstecz.",
+     "body": "Uchwała 3 izb SN, 18.11.2026. Minister sprawiedliwości kwestionuje jej skutki. Projekt rządu: podwyżka od **1.05.2027**, bez wyrównania.",
+     "source": "SN III CZP 41/26; Interia, GazetaPrawna"
+    },
+    {
+     "type": "outro",
+     "question": "34 miesiące po wyroku i bez wyrównania. Uczciwe czy skandal?",
+     "sub": "Wyślij komuś na wcześniejszej emeryturze.",
+     "sources": "Źródła: TK SK 140/20; SN III CZP 41/26; projekt UD204; Interia, Infor, GazetaPrawna, Fakt",
+     "partner_slot": false
+    }
+   ]
+  }
+ ]
+}
