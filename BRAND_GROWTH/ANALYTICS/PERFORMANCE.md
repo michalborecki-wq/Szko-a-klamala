@@ -108,3 +108,6 @@ Asystencja osobista (10.12 9:00) 19 wyśw., śr. czas 6,4 s, pominięcia 66,7%; 
 
 ## IG – pomiar 12.12 (Composio)
 KROPiK (11.12 8:17) 14 wyśw., 5,3 s, pominięcia 77,8%; POLICJA #21 (11.12 14:36) 11 wyśw., 1,5 s, pominięcia 100%; NEWS dentysta Piła i PILNE Fundusz Sprawiedliwości – BRAK na IG. Mediana 14 dni 51, REKORD: nie. Szczegóły: `docs/zespol/petla/2026-12-12_wyniki.md`.
+
+## IG – pomiar 13.12 (Composio)
+POLICJA #20 (opublikowana na IG 12.12 10:33) 149 wyśw., zasięg 103, 5,8 s, pominięcia 63,1% (2,95× mediany); POLICJA #21 → 20 wyśw.; KROPiK → 15 wyśw. (80% pominięć). Choczewo, nocna prohibicja, NEWS recepty DPS – BRAK na IG. Mediana 14 dni 50,5, REKORD: nie. Szczegóły: `docs/zespol/petla/2026-12-13_wyniki.md`.

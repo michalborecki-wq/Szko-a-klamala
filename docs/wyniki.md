@@ -135,3 +135,12 @@ POLICJA #20 (9.12), NEWS Starlink (9.12), NEWS dron Krynica (10.12) – BRAK na 
 | POLICJA #21 – art. 246 k.p.k. (11.12 14:36) | 11 | 12 | 1,5 s | 100% | 0/0 |
 
 Asystencja (19) i SM Kłodzko (3) bez przyrostu. NEWS dentysta Piła i PILNE Fundusz Sprawiedliwości – BRAK na IG. Mediana 14 dni 51 (n = 23), REKORD: nie (próg 255). Szczegóły: `docs/zespol/petla/2026-12-12_wyniki.md`.
+
+## 13.12 – pomiar IG (Composio, publikacje 12.12)
+| Rolka | Wyśw. | Zasięg | Śr. czas | Pominięcia | Udost./Zapisy |
+|---|---|---|---|---|---|
+| POLICJA #20 – legitymacja po cywilnemu (12.12 10:33) | 149 | 103 | 5,8 s | 63,1% | 0/0 |
+| POLICJA #21 (aktualizacja) | 20 | 19 | 3,6 s | 77,8% | 0/0 |
+| KROPiK #6 (aktualizacja) | 15 | 10 | 4,9 s | 80,0% | 0/0 |
+
+Choczewo, nocna prohibicja i NEWS recepty DPS – BRAK na IG. Mediana 14 dni 50,5 (n = 22), REKORD: nie (próg 252,5; #20 = 2,95×). Szczegóły: `docs/zespol/petla/2026-12-13_wyniki.md`.
