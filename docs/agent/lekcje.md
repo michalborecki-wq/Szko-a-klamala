@@ -160,3 +160,8 @@ Przykład złamanej reguły 2: „Apteka bez celebryty. / Kara: do 1 mln zł.”
 ## 12.12 – haczyk-pytanie znowu przegrywa
 - KROPiK („Twój pies bez czipa?”) 77,8% pominięć, POLICJA #21 („Zatrzymał Cię policjant?”) 100% pominięć, śr. 1,5 s. Obie zaczynały się od pytania – wbrew regule „haczyk-stwierdzenie”.
 - Reguła od następnej rolki: pierwsza linia haczyka NIGDY nie kończy się znakiem zapytania. Pytanie tylko na końcu (pytanie o ocenę). Przykład poprawki: „Policjant Cię zatrzymał. / Sąd może Cię wypuścić od ręki.”
+
+## 13.12 – lekcja tygodnia 7–13.12
+- Haczyk-stwierdzenie: śr. 64,6% pominięć; haczyk-pytanie: 78,9% (#20 vs #21 w tej samej serii: 63,1% vs 77,8%). Reguła z 12.12 zostaje: pierwsza linia bez „?”.
+- 0 z 5 rolek NEWS/PILNE pojawiło się na IG (oraz Choczewo i prohibicja). Rolka, która nie wychodzi na IG, nie buduje zasięgu – do decyzji Michała, czy NEWS/PILNE robić tylko z gwarancją publikacji.
+- Mit z lekcji: 0 w tygodniu (wymóg 3). Od 14.12 pilnować filaru „szkoła kłamała” w slotach 9:00/18:00.
