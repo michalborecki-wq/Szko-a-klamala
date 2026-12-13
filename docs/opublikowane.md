@@ -119,3 +119,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 12.12 9:00 – NEWS: „Choczewo, gmina atomowa. Policja w urzędzie.” (przeszukania UG, śledztwo PO Gdańsk, bez zarzutów) – pętla 7 s.
 - 12.12 13:00 – karuzela TikTok: Ławica – były prezes w radzie nadzorczej (z ramienia PPL).
 - 12.12 18:00 – rolka 7 s: nocna prohibicja 22–6 od 1.06.2027 – TWOJE PRAWA.
+- 13.12 9:00 – Twoje prawa: stan wojenny – dekrety stosowane wstecz (TK K 35/08), dziś art. 42 i 233 Konstytucji – pętla 7 s.
