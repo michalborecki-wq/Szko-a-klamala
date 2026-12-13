@@ -11,7 +11,7 @@ Państwo karało wstecz. Ciebie dziś nie może – nawet w stanie wojennym.
 
 – dekret o stanie wojennym i dekret o postępowaniach szczególnych są niezgodne z art. 7 Konstytucji RP w zw. z art. 31 ust. 1 Konstytucji PRL oraz z art. 15 ust. 1 Międzynarodowego Paktu Praw Obywatelskich i Politycznych (zakaz karania na podstawie prawa działającego wstecz),
 – Rada Państwa mogła wydawać dekrety tylko między sesjami Sejmu – a sesja trwała (od 30 marca 1981 do 26 marca 1982 r.),
-– dekrety mają datę 12 grudnia 1981 r., numer Dziennika Ustaw – 14 grudnia, ale ogłoszono je i weszły w życie dopiero 18 grudnia; tymczasem stosowano je od 13 grudnia. Rzecznik Praw Obywatelskich wskazywał, że Dziennik Ustaw ukazał się nie wcześniej niż 17 grudnia – tej kwestii TK nie rozstrzygał.
+– dekrety mają datę 12 grudnia 1981 r., a numer Dziennika Ustaw – 14 grudnia; według Rzecznika Praw Obywatelskich wydrukowano go dopiero 17–18 grudnia, tymczasem kary stosowano od 13 grudnia. Tej kwestii druku TK nie rozstrzygał – orzekł o niekonstytucyjności dekretów, m.in. o karaniu wstecz i wydaniu ich w trakcie sesji Sejmu.
 
 Co dał wyrok: możliwość wznowienia postępowań, w których zastosowano dekrety (art. 190 ust. 4 Konstytucji) – na wniosek zainteresowanego. Nie unieważnił skazań automatycznie.
 
@@ -31,7 +31,7 @@ Wyślij to komuś, kto pamięta 13 grudnia – albo komuś, kto myśli, że „p
 ## Opis TikTok (do skopiowania)
 
 ```
-45 lat temu władza karała według dekretów, które weszły w życie dopiero 18.12.1981, a stosowano je od 13.12 – wstecz. TK (K 35/08, 2011): dekrety niezgodne z Konstytucją, wydane w trakcie sesji Sejmu. Dziś zakazu karania wstecz (art. 42) nie wolno ograniczyć nawet w stanie wojennym – art. 233 ust. 1 Konstytucji. Wystarczy taki bezpiecznik? Źródła: TK K 35/08, Wprost, Gazeta Prawna. To nie jest porada prawna.
+45 lat temu władza karała według dekretów, których Dziennik Ustaw wydrukowano dopiero 17–18.12.1981 (wg RPO), a kary stosowano od 13.12 – wstecz. TK (K 35/08, 2011): dekrety niezgodne z Konstytucją, wydane w trakcie sesji Sejmu. Dziś zakazu karania wstecz (art. 42) nie wolno ograniczyć nawet w stanie wojennym – art. 233 ust. 1 Konstytucji. Wystarczy taki bezpiecznik? Źródła: TK K 35/08, Wprost, Gazeta Prawna. To nie jest porada prawna.
 #stanwojenny #13grudnia #Konstytucja #twojeprawa #szkolakłamała
 ```
 
@@ -40,14 +40,14 @@ Koszyk TikTok: brak pasującego produktu (rocznica, prawo konstytucyjne – bez 
 ## Przypięty komentarz (autor)
 
 ```
-Dekrety z datą 12 grudnia, ogłoszone 18 grudnia, stosowane od 13. Czy dziś cokolwiek realnie powstrzymałoby władzę przed takim „wstecz”? Konstytucja, sądy, Ty?
+Dekrety z datą 12 grudnia, wydrukowane 17–18 grudnia, stosowane od 13. Czy dziś cokolwiek realnie powstrzymałoby władzę przed takim „wstecz”? Konstytucja, sądy, Ty?
 ```
 
 ## Dźwięk
 Trend „zegar / napięcie” albo spokojny, poważny podkład (ok. 30% głośności). Bez muzyki z tekstem, bez piosenek politycznych.
 
 ## Uwagi dla Michała (weryfikacja)
-- Plansza: daty 12/18 grudnia, sesja Sejmu, niezgodność z Konstytucją – z omówienia wyroku TK K 35/08 (trybunal.gov.pl) i sentencji (api.sejm.gov.pl, Dz.U. 2011 nr 64 poz. 342); potwierdzenie – Wprost (tytuł wyroku), Gazeta Prawna (sesja Sejmu, publikacja 17–18.12 wg RPO). Art. 42, 228, 233 – tekst Konstytucji w repo (`zrodla/prawo/policja/13_konstytucja.txt`).
+- Plansza: daty 12 i 17–18 grudnia (druk wg RPO), sesja Sejmu, niezgodność z Konstytucją – z omówienia wyroku TK K 35/08 (trybunal.gov.pl) i sentencji (api.sejm.gov.pl, Dz.U. 2011 nr 64 poz. 342); potwierdzenie – Wprost (tytuł wyroku), Gazeta Prawna (sesja Sejmu, publikacja 17–18.12 wg RPO). Art. 42, 228, 233 – tekst Konstytucji w repo (`zrodla/prawo/policja/13_konstytucja.txt`).
 - Wykreślone (niepotwierdzone w 2 źródłach w tej sesji): liczba internowanych, liczba ofiar, godzina milicyjna, szacunek IPN „ok. 170 tys. ukaranych za wykroczenia” (tylko Gazeta Prawna). Artykułu PAP nie odczytano (robots).
 - Bez nazwisk, bez partii i ocen osób – riposta wyłącznie do aktu prawnego i wyroku. Daty druku Dziennika Ustaw („nie wcześniej niż 17.12”) podane jako stanowisko RPO, nie TK.
 - Tło: ilustracja AI (sala sądowa, magazyn Higgsfield 18.11) – etykieta na pliku.
