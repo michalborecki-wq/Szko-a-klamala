@@ -144,3 +144,13 @@ Asystencja (19) i SM Kłodzko (3) bez przyrostu. NEWS dentysta Piła i PILNE Fun
 | KROPiK #6 (aktualizacja) | 15 | 10 | 4,9 s | 80,0% | 0/0 |
 
 Choczewo, nocna prohibicja i NEWS recepty DPS – BRAK na IG. Mediana 14 dni 50,5 (n = 22), REKORD: nie (próg 252,5; #20 = 2,95×). Szczegóły: `docs/zespol/petla/2026-12-13_wyniki.md`.
+
+## 14.12 – pomiar IG (Composio, publikacje 12–13.12) – ANOMALIA API
+| Rolka | Wyśw. | Zasięg | Śr. czas | Pominięcia | Udost./Zapisy |
+|---|---|---|---|---|---|
+| TWOJE PRAWA – nocna prohibicja (13.12 09:23) | 168 | 0 (sprzeczne) | BRAK | BRAK | 0/0 |
+| NEWS – recepty DPS (13.12 13:48) | 0 | 0 | BRAK | BRAK | 0/0 |
+| Stan wojenny – dekrety wstecz (13.12 18:22) | 0 | 0 | BRAK | BRAK | 0/0 |
+| POLICJA #20 (aktualizacja; 13.12 było 149) | 0 | 0 | BRAK | BRAK | 0/0 |
+
+API zwraca 0 dla 17 z 22 rolek z 14 dni (także tych, które wczoraj miały wyniki) – błąd/reset statystyk, nie pomiar. Mediana z dziś = 0; odniesienie: mediana z 13.12 = 50,5, próg 252,5. REKORD: nie (prohibicja 3,33×). Granatnik, emerytury – BRAK na IG. Szczegóły: `docs/zespol/petla/2026-12-14_wyniki.md`.

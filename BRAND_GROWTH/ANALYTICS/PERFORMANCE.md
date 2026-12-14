@@ -111,3 +111,6 @@ KROPiK (11.12 8:17) 14 wyśw., 5,3 s, pominięcia 77,8%; POLICJA #21 (11.12 14:3
 
 ## IG – pomiar 13.12 (Composio)
 POLICJA #20 (opublikowana na IG 12.12 10:33) 149 wyśw., zasięg 103, 5,8 s, pominięcia 63,1% (2,95× mediany); POLICJA #21 → 20 wyśw.; KROPiK → 15 wyśw. (80% pominięć). Choczewo, nocna prohibicja, NEWS recepty DPS – BRAK na IG. Mediana 14 dni 50,5, REKORD: nie. Szczegóły: `docs/zespol/petla/2026-12-13_wyniki.md`.
+
+## IG – pomiar 14.12 (Composio) – ANOMALIA API
+Nocna prohibicja (13.12 9:23) 168 wyśw., ale zasięg/czas/pominięcia 0 (sprzeczne); recepty DPS (13.12 13:48) i stan wojenny (13.12 18:22) – 0; POLICJA #20 spadła ze 149 do 0. API zwraca 0 dla 17 z 22 rolek z 14 dni – błąd/reset statystyk, nie pomiar. Odniesienie: mediana z 13.12 = 50,5 → prohibicja 3,33×, REKORD: nie. Granatnik, emerytury – BRAK na IG. Szczegóły: `docs/zespol/petla/2026-12-14_wyniki.md`.
