@@ -1,0 +1,42 @@
+{
+ "handle": "@szkola_klamala",
+ "posts": [
+  {
+   "id": "roadpol_alkohol",
+   "format": "vertical",
+   "subject": "PRAWO",
+   "ton": "OSTRZEZENIE",
+   "slides": [
+    {
+     "type": "cover",
+     "title": "Policja w całej Europie sprawdza trzeźwość.",
+     "accent": "Od dziś do niedzieli.",
+     "sub": "Akcja ROADPOL „Alcohol & Drugs”, 14–20.12."
+    },
+    {
+     "type": "text",
+     "tag": "FAKT",
+     "title": "Od 0,2 promila",
+     "accent": "zakaz jest obowiązkowy.",
+     "body": "Wykroczenie: areszt albo grzywna **min. 2500 zł** i obowiązkowy zakaz prowadzenia. Plus 15 pkt.",
+     "source": "Art. 87 § 1 i 3 k.w."
+    },
+    {
+     "type": "text",
+     "tag": "TWIST",
+     "title": "Powyżej 0,5 promila",
+     "accent": "to już przestępstwo.",
+     "body": "Do 3 lat więzienia, zakaz na **min. 3 lata** i świadczenie **min. 5000 zł**.",
+     "source": "Art. 178a § 1, 42 § 2, 43a § 2 k.k."
+    },
+    {
+     "type": "outro",
+     "question": "Obowiązkowy zakaz już od 0,2 promila. Za surowo czy w sam raz?",
+     "sub": "Wyślij komuś, kto rano po imprezie siada za kółko.",
+     "sources": "Źródła: k.w. art. 87; k.k. art. 42, 43a, 178a; Auto Świat; WP moto",
+     "partner_slot": false
+    }
+   ]
+  }
+ ]
+}
