@@ -5,7 +5,7 @@ Procedura: `docs/higgsfield-procedura.md`. Saldo 15.11.2026 po rolce „Czas pra
 ## Wideo (2026-11-10/wideo/, 720×1280, 5 s)
 | Plik | Model | Koszt | Status |
 |---|---|---|---|
-| tablica.mp4 | Kling 3.0 | 10 | użyty 11.11 – Mur z Księżyca (potem tylko jako tło drugoplanowe / intro marki) |
+| tablica.mp4 | Kling 3.0 | 10 | użyty 11.11 – Mur z Księżyca (potem tylko jako tło drugoplanowe / intro marki); UWAGA 14.12: w kadrze dłoń – nie używać jako tła głównego |
 | lupa.mp4 | Kling 3.0 | 7,5 | użyty 12.11 18:00 – Zimówki a AC; dalej motyw śledczy jako tło drugoplanowe |
 | antarktyda_seedance.mp4 | Seedance 2.5 | 35 | zarezerwowany – 14.11 9:00 Antarktyda |
 | waga.mp4 | Kling 3.0 | 7,5 | użyty 12.11 – Pożyczka z kursem (UOKiK); dalej tylko tło drugoplanowe |
@@ -32,7 +32,8 @@ Procedura: `docs/higgsfield-procedura.md`. Saldo 15.11.2026 po rolce „Czas pra
 | Plik | Status |
 |---|---|
 | metka_promocja | zarezerwowany – Black Friday 19.11 |
-| fotoradar, dystrybutor, licznik_prad, koperty_urzad, klasa_tablica, globus, serce, pingwiny, mlotek_prawo, kalendarz_termin | wolne |
+| klasa_tablica | użyty 14.12 9:00 – Konstytucja/Korsyka (mit z lekcji) |
+| fotoradar, dystrybutor, licznik_prad, koperty_urzad, globus, serce, pingwiny, mlotek_prawo, kalendarz_termin | wolne |
 | ksiezyc_ziemia | użyty 22.11 – Księżyc ucieka |
 | blyskawica | użyty 18.11 – Piorun (FAST), tło z ruchem (zoompan) |
 | saturn_ocean, mozg, monety_stosy, szlaban_noc, opona_zima, telefon_platnosc, skarbonka | temat opublikowany – tylko tło w innym temacie |

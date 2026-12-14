@@ -165,3 +165,6 @@ Przykład złamanej reguły 2: „Apteka bez celebryty. / Kara: do 1 mln zł.”
 - Haczyk-stwierdzenie: śr. 64,6% pominięć; haczyk-pytanie: 78,9% (#20 vs #21 w tej samej serii: 63,1% vs 77,8%). Reguła z 12.12 zostaje: pierwsza linia bez „?”.
 - 0 z 5 rolek NEWS/PILNE pojawiło się na IG (oraz Choczewo i prohibicja). Rolka, która nie wychodzi na IG, nie buduje zasięgu – do decyzji Michała, czy NEWS/PILNE robić tylko z gwarancją publikacji.
 - Mit z lekcji: 0 w tygodniu (wymóg 3). Od 14.12 pilnować filaru „szkoła kłamała” w slotach 9:00/18:00.
+
+## 14.12 – tło z magazynu: sprawdzić klatki pod kątem ludzi
+- `2026-11-10/wideo/tablica.mp4` pokazuje dłoń przy tablicy (w arkuszu klatek widoczna) – narusza „bez ludzi”. Do tematów szkolnych używać obrazu `2026-11-10/obrazy/klasa_tablica.jpg` (pusta klasa, zoom). Przed renderem zawsze obejrzeć 2 klatki tła.
