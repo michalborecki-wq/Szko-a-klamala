@@ -154,3 +154,6 @@ Choczewo, nocna prohibicja i NEWS recepty DPS – BRAK na IG. Mediana 14 dni 50,
 | POLICJA #20 (aktualizacja; 13.12 było 149) | 0 | 0 | BRAK | BRAK | 0/0 |
 
 API zwraca 0 dla 17 z 22 rolek z 14 dni (także tych, które wczoraj miały wyniki) – błąd/reset statystyk, nie pomiar. Mediana z dziś = 0; odniesienie: mediana z 13.12 = 50,5, próg 252,5. REKORD: nie (prohibicja 3,33×). Granatnik, emerytury – BRAK na IG. Szczegóły: `docs/zespol/petla/2026-12-14_wyniki.md`.
+
+## 16.12 – audyt IG skillami ig-* (Composio, 32 rolki 27.11–16.12)
+Pełny raport: `docs/zespol/ig-agent/2026-12-16_audyt_ig.md`. **Zera z 14.12 to błąd API** – dziś prohibicja 171, POLICJA #20 152, DPS 131, stan wojenny 153; pomiar z 14.12 nieważny. Mediana IG 70,5 (n = 30). Mediana wg filaru: policja 147,5, prawa/pieniądze 91, mit z lekcji 8 (n = 5). Profil 41/100 (ig-profile). POLICJA #22: na IG poszedł opis z TikToka; wersja IG z `opis.md` miała 2 675 znaków (limit 2 200).
