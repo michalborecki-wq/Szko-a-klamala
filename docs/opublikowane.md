@@ -124,3 +124,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 13.12 18:00 – rolka 7 s: SŁUŻBY POD LUPĄ – granatnik zgubiony na poligonie (pocz. 10), ŻW po nieudanych poszukiwaniach, publicznie 30.11 (MON/ŻW; bez jednostki). Kąt inny niż NEWS 30.11 (nieopublikowany na IG).
 - 14.12 9:00 – mit z lekcji: Konstytucja 3 maja „pierwsza w Europie” – Korsyka 1755 (Paoli), 36 lat wcześniej – pętla 7 s.
 - 14.12 13:00 – karuzela TikTok: ROADPOL Alcohol&Drugs – kary od 0,2 i 0,5 promila.
+- 16.12 18:00 – POLICJA #22: izba wytrzeźwień / cela za „zgorszenie”, do 24 h, opłata maks. 469,90 zł (art. 40, 42² ustawy o wychowaniu w trzeźwości) – pętla 7 s.

@@ -1,0 +1,19 @@
+{
+ "id": "POLICJA_22",
+ "seria": "CO MOŻE POLICJA #22",
+ "tag": "ART. 40 USTAWY O TRZEŹWOŚCI",
+ "haczyk": [
+  "Policja Cię wytrzeźwi.",
+  "*Rachunek przyjdzie pocztą.*"
+ ],
+ "riposta": "Wystarczy „zgorszenie”.",
+ "akapity": [
+  "Nietrzeźwego, który *„daje powód do zgorszenia”* w miejscu publicznym, można doprowadzić do izby wytrzeźwień, a gdy jej brak – !do jednostki Policji!. Najwyżej na *dobę*. Opłata: maks. *469,90 zł* (2026)."
+ ],
+ "bronisz": "**Co robisz:** żądaj protokołu doprowadzenia i złóż zażalenie do sądu rejonowego. Sąd zbada, czy był powód. A jeśli nie…",
+ "pasek": "IZBA LUB CELA: DO 24 H · MAKS. 469,90 ZŁ",
+ "stopka": "Ustawa o wychowaniu w trzeźwości, t.j. Dz.U. 2023 poz. 2151, art. 40, 42² · M.P. 2026 poz. 167 · To nie jest porada prawna.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-18/wideo/cela.mp4",
+ "rozmycie": 6,
+ "ai": true
+}
