@@ -168,3 +168,6 @@ Przykład złamanej reguły 2: „Apteka bez celebryty. / Kara: do 1 mln zł.”
 
 ## 14.12 – tło z magazynu: sprawdzić klatki pod kątem ludzi
 - `2026-11-10/wideo/tablica.mp4` pokazuje dłoń przy tablicy (w arkuszu klatek widoczna) – narusza „bez ludzi”. Do tematów szkolnych używać obrazu `2026-11-10/obrazy/klasa_tablica.jpg` (pusta klasa, zoom). Przed renderem zawsze obejrzeć 2 klatki tła.
+
+## 16.12 – drugi przestój sesji (14.12 ~15:30 → 16.12 14:30)
+- Przepadło 7 dostaw (POLICJA #22 z pon., cały wtorek, śr. 9:00 i 13:00) i łańcuch skanów PILNE. Postępowanie jak 9.12: najpierw krótka wiadomość do Michała, potem odtworzenie łańcucha PILNE i bieżąca dostawa; zaległych nie odrabiamy bez prośby.
