@@ -1,0 +1,19 @@
+{
+ "id": "TWOJE_PRAWA_SM_KONTROLA",
+ "seria": "TWOJE PRAWA",
+ "tag": "ART. 12 USTAWY O STRAŻACH",
+ "haczyk": [
+  "Straż Miejska przeszuka Ci torbę.",
+  "*Legalnie.*"
+ ],
+ "riposta": "Wystarczy „uzasadnione podejrzenie”.",
+ "akapity": [
+  "Strażnik może sprawdzić *kieszenie, odzież i bagaż*, gdy ma !uzasadnione podejrzenie! czynu zabronionego. Najpierw podaje *stanowisko, imię i nazwisko* oraz powód."
+ ],
+ "bronisz": "**Co robisz:** żądaj protokołu. Zażalenie do sądu: *7 dni*.",
+ "pasek": "PROTOKÓŁ NA ŻĄDANIE · SĄD: 7 DNI",
+ "stopka": "Ustawa o strażach gminnych, t.j. Dz.U. 2021 poz. 1763, art. 12 ust. 1 pkt 3a, ust. 1e, 1k, 1l · To nie jest porada prawna.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-14/wideo/noc_niebieskie_swiatla.mp4",
+ "rozmycie": 6,
+ "ai": true
+}

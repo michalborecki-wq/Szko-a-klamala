@@ -127,3 +127,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 16.12 18:00 – POLICJA #22: izba wytrzeźwień / cela za „zgorszenie”, do 24 h, opłata maks. 469,90 zł (art. 40, 42² ustawy o wychowaniu w trzeźwości) – pętla 7 s.
 - 17.12 9:00 – NEWS · PIENIĄDZE PUBLICZNE: kontrola w Departamencie Edukacji i Nauki UMWW (23 placówki) – w części spotkań szkolenie 22% kosztów, 78% oprawa; wyjazd > 100 tys. zł; prokuratura tylko zapowiedziana, była dyrektor zaprzecza – pętla 7 s.
 - 17.12 13:00 – karuzela TikTok: UOKiK – kary za greenwashing InPost/DPD/DHL, 62,8 mln zł („paczkomat jak 9 drzew”, „Zielona flota”), decyzje nieprawomocne.
+- 17.12 18:00 – rolka 7 s: TWOJE PRAWA – „Straż Miejska przeszuka Ci torbę. Legalnie.” (kontrola osobista przez SM, art. 12 ustawy o strażach gminnych, zażalenie 7 dni).
