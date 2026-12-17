@@ -4,7 +4,7 @@
 
 ## Dziś (uzupełnia `zm-przypominacz`)
 
-- brak terminów
+- 17.12.2026 (przegląd 14:30): brak terminów sprzedażowych (tabela leadów pusta; brak follow-upów, umów do podpisu i publikacji sponsorowanych na 17–24.12).
 
 ## Leady
 
