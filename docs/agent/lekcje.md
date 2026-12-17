@@ -178,3 +178,12 @@ Przykład złamanej reguły 2: „Apteka bez celebryty. / Kara: do 1 mln zł.”
 - Siatka 17.12: przypięte (art. 246, korek za torami, przeszukanie) 83–97 tys.; izba wytrzeźwień 9 573; stan wojenny 4 218; NFZ/DPS 2 644; Żabka/Dino 2 121; Konstytucja (mit z lekcji) 1 307.
 - Reguła: ocena rolek = liczba z siatki profilu (zrzut od Michała), nie API IG. Tematy, haczyki i ton piszemy pod widza FB (dorosły, pamięta szkołę i PRL, interesuje się państwem). Mit z lekcji najsłabszy także z FB – częstotliwość do decyzji Michała.
 - **Cofnięcie reguły „pierwsza linia bez ?” (17.12):** pominięcia 78,9% vs 64,6% (wpis 12.12) liczono z API IG, czyli z młodej widowni IG. Na FB rolka „Zatrzymał Cię policjant?…” (art. 246) ma 83–97 tys. Od 17.12: pytanie o konkretną sytuację widza w pierwszej linii (haczyk lub pierwsza linia opisu) JEST dozwolone („Zatrzymał Cię policjant?”, „Strażnik chce zajrzeć Ci do torby?”). Zakazane zostają puste pytania („…? Sprawdźmy.”, „Wiesz, że…?”). Format hitów: konkretna sytuacja z życia widza + przepis dosłownie + „Co robisz”.
+
+## 17.12 wieczór – DECYZJA MICHAŁA: hook w 3 krokach (obowiązuje od 18.12, każda rolka, karuzela, PILNE)
+Michał: „Pierwsza linijka hooka musi dać kontekst, następnie wciągnięcie… a krok trzeci to zwrot pod prąd. Ta potrójna kombinacja to przepis na hook, który działa za każdym razem.”
+1. **KONTEKST** (pierwsza linia, biała): widz od razu wie, o jakiej sytuacji mowa i że dotyczy jego (kto/co/gdzie). Może to być pytanie o jego sytuację („Zatrzymał cię policjant?”).
+2. **WCIĄGNIĘCIE** (druga linia, żółta): obietnica, że za tym jest coś, czego widz nie wie – ma chcieć doczytać („Sąd może cię wypuścić od ręki.”).
+3. **ZWROT POD PRĄD** (riposta, czerwona): szarpnięcie na inną ścieżkę – zaprzecza temu, czego widz się spodziewał („I powiadomić jego przełożonego.”).
+- Mapowanie w specu petla7: haczyk[0] = kontekst, haczyk[1] = wciągnięcie, riposta = zwrot. Karuzela: cover title = kontekst, accent = wciągnięcie, slajd 3 (twist) = zwrot (zapowiedziany już na coverze w „sub”).
+- Limit słów: kontekst + wciągnięcie ≤ 10 słów, zwrot ≤ 6 słów (zastępuje „haczyk ≤ 7 słów”; hity 83–97 tys. miały 10–14 słów w trzech częściach).
+- Kontrola przed renderem: każda z 3 części nazwana w karcie rolki; jeśli zwrot tylko powtarza wciągnięcie albo nie zmienia kierunku – przepisać. Zwrot zawsze prawdziwy i ze źródłem (granice bez zmian).

@@ -13,6 +13,10 @@ Stan na 4.11.2026. Właściciel: Michał Borecki. Język pracy: **polski**.
 - Stara sesja główna przestała się uruchamiać 28.11 – przekazanie: `docs/przekazanie-sesji-2026-11-28.md`. Przypomnienia dostaw trafiają do nowej sesji głównej.
 - **Każda dostawa idzie wg `docs/agent/PROCEDURA_DOSTAWY.md`** (decyzja Michała 28.11: „Zautomatyzuj wszystko, przejmij kontrolę przy użyciu agentów”): zwiad śledczy → niezależny fact-check osobnym agentem → format i scenariusz → grafika i ruch wszystkimi narzędziami → akceptacja → 5 plików → zapis → zespół.
 
+## HOOK W 3 KROKACH (decyzja Michała 17.12 – każda rolka, karuzela i PILNE)
+
+- **Kontekst → wciągnięcie → zwrot pod prąd.** Pierwsza linia daje kontekst (jaka sytuacja, że dotyczy widza), druga wciąga (widz chce doczytać), riposta/twist szarpie na inną ścieżkę. Szczegóły i limity słów: `docs/agent/lekcje.md` (wpis 17.12 wieczór). Widownia główna: Facebook, dorośli (wpis 17.12).
+
 ## TEMATY: POZNAŃ + SŁUŻBY MUNDUROWE (decyzja Michała 4.12)
 
 - Zwiad śledczy, skany PILNE, rolki 9:00/18:00 i karuzele 13:00 szukają tematów **najpierw w Poznaniu i Wielkopolsce, potem wśród służb mundurowych** (Policja – KWP/KMP Poznań, Straż Miejska Poznań, PSP, wojsko i Żandarmeria, SG, SW, SOP, ABW/CBA); newsy ogólnopolskie bez związku z Poznaniem lub służbami – dopiero gdy tu nic nie przejdzie. Źródła lokalne i zasady: `.claude/agents/sledczy-pilne.md` (sekcja 0). Weryfikacja bez zmian: komunikat pierwotny + 2 niezależne redakcje (mogą być lokalne), granice z sekcji poniżej.
