@@ -114,3 +114,6 @@ POLICJA #20 (opublikowana na IG 12.12 10:33) 149 wyśw., zasięg 103, 5,8 s, pom
 
 ## IG – pomiar 14.12 (Composio) – ANOMALIA API
 Nocna prohibicja (13.12 9:23) 168 wyśw., ale zasięg/czas/pominięcia 0 (sprzeczne); recepty DPS (13.12 13:48) i stan wojenny (13.12 18:22) – 0; POLICJA #20 spadła ze 149 do 0. API zwraca 0 dla 17 z 22 rolek z 14 dni – błąd/reset statystyk, nie pomiar. Odniesienie: mediana z 13.12 = 50,5 → prohibicja 3,33×, REKORD: nie. Granatnik, emerytury – BRAK na IG. Szczegóły: `docs/zespol/petla/2026-12-14_wyniki.md`.
+
+## IG – pomiar 17.12 (Composio)
+POLICJA #22 (16.12 17:25) 144 wyśw. po ok. 13 h, zasięg 106, 4,1 s, pominięcia 67,9% (2,04× mediany); PILNE Żabka i Dino (14.12 18:58) 27 wyśw., 9,0 s, pominięcia 57,9% (najlepsza retencja okna); Konstytucja 3 maja (14.12 08:19) nadal 1 wyśw. – brak dystrybucji. Mediana 14 dni 70,5, REKORD: nie (próg 352,5). Szczegóły: `docs/zespol/petla/2026-12-17_wyniki.md`.

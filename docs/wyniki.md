@@ -157,3 +157,12 @@ API zwraca 0 dla 17 z 22 rolek z 14 dni (także tych, które wczoraj miały wyni
 
 ## 16.12 – audyt IG skillami ig-* (Composio, 32 rolki 27.11–16.12)
 Pełny raport: `docs/zespol/ig-agent/2026-12-16_audyt_ig.md`. **Zera z 14.12 to błąd API** – dziś prohibicja 171, POLICJA #20 152, DPS 131, stan wojenny 153; pomiar z 14.12 nieważny. Mediana IG 70,5 (n = 30). Mediana wg filaru: policja 147,5, prawa/pieniądze 91, mit z lekcji 8 (n = 5). Profil 41/100 (ig-profile). POLICJA #22: na IG poszedł opis z TikToka; wersja IG z `opis.md` miała 2 675 znaków (limit 2 200).
+
+## 17.12 – pomiar IG (Composio, publikacje 14–16.12)
+| Rolka | Wyśw. | Zasięg | Śr. czas | Pominięcia | Udost./Zapisy |
+|---|---|---|---|---|---|
+| MIT Konstytucja 3 maja / Korsyka (14.12 08:19), ponowny pomiar | 1 | 1 | 7,8 s | 100% | 0/0 |
+| PILNE Żabka i Dino, UOKiK (14.12 18:58) | 27 | 20 | 9,0 s | 57,9% | 0/0 |
+| POLICJA #22 – izba wytrzeźwień (16.12 17:25), po ok. 13 h | 144 | 106 | 4,1 s | 67,9% | 0/0 |
+
+Dane API spójne (zera z 14.12 nie wróciły). 15.12 – brak publikacji (przestój sesji). Mediana 14 dni 70,5 (n = 22, 3.12–16.12), REKORD: nie (próg 352,5; #22 = 2,04×). Konstytucja zamrożona na 1 – brak dystrybucji, do sprawdzenia w aplikacji. Szczegóły: `docs/zespol/petla/2026-12-17_wyniki.md`.
