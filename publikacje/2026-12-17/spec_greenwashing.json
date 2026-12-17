@@ -1,0 +1,42 @@
+{
+ "handle": "@szkola_klamala",
+ "posts": [
+  {
+   "id": "greenwashing_kurierzy",
+   "format": "vertical",
+   "subject": "PIENIĄDZE",
+   "ton": "SKANDAL",
+   "slides": [
+    {
+     "type": "cover",
+     "title": "Wybierałeś paczkomat, bo „eko”?",
+     "accent": "UOKiK: 62,8 mln zł kar.",
+     "sub": "InPost, DPD, DHL – decyzje z 16.12.2026, nieprawomocne."
+    },
+    {
+     "type": "text",
+     "tag": "FAKT",
+     "title": "„Paczkomat redukuje CO2 jak 9 drzew”.",
+     "accent": "UOKiK: automat CO2 nie pochłania.",
+     "body": "InPost **29 347 000 zł**, DPD **19 461 000 zł**, DHL **14 007 000 zł**. InPost i DHL: odwołanie.",
+     "source": "UOKiK 16.12; TVN24, RMF24"
+    },
+    {
+     "type": "text",
+     "tag": "TWIST",
+     "title": "„Zielona flota”. „ZERO emissions”.",
+     "accent": "UOKiK: głównie auta spalinowe.",
+     "body": "Wg UOKiK większość paczek DPD i DHL jechała **samochodami spalinowymi**, a prąd dla elektryków w Polsce to wciąż głównie **węgiel**.",
+     "source": "UOKiK; Business Insider, Interia"
+    },
+    {
+     "type": "outro",
+     "question": "62,8 mln zł za „zielone” hasła. Słuszna kara czy przesada?",
+     "sub": "Wyślij komuś, kto wybiera paczkomat „dla planety”.",
+     "sources": "Źródła: komunikat UOKiK 16.12.2026; TVN24, RMF24, Business Insider, Interia, Prawo.pl",
+     "partner_slot": false
+    }
+   ]
+  }
+ ]
+}
