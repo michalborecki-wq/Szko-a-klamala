@@ -1,0 +1,19 @@
+{
+"id": "PILNE_MANDAT_ZARZUTY",
+"seria": "WŁADZA POD LUPĄ",
+"tag": "PILNE",
+"haczyk": [
+"Z zarzutami korupcyjnymi –",
+"*może wejść do Sejmu.*"
+],
+"riposta": "A proces? Sejm może go zawiesić.",
+"akapity": [
+"Senat: *64 głosy* – Leszczyna do RPP. Mandatu posła nie łączy się z RPP (art. 103 Konstytucji). Następny z listy KO: *3821 głosów* i !5 zarzutów!, w tym korzyści majątkowe. Nie przyznaje się. Sprawa w toku – obowiązuje domniemanie niewinności."
+],
+"bronisz": "**Pamiętaj:** proces sprzed wyboru zawiesza się *na żądanie Sejmu* (art. 105 ust. 3) – to głosowanie. Sprawdź, jak zagłosuje Twój poseł.",
+"pasek": "SENAT: LESZCZYNA W RPP · MANDAT?",
+"stopka": "Senat 17.12.2026 za Interią, Naszemiasto, Faktem/Radiem ZET, WP · Konstytucja art. 103, 105 · sprawa w toku.",
+"tlo": "zrodla/ai_higgsfield/2026-11-18/wideo/sala_sadowa.mp4",
+"rozmycie": 6,
+"ai": true
+}

@@ -128,3 +128,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 17.12 9:00 – NEWS · PIENIĄDZE PUBLICZNE: kontrola w Departamencie Edukacji i Nauki UMWW (23 placówki) – w części spotkań szkolenie 22% kosztów, 78% oprawa; wyjazd > 100 tys. zł; prokuratura tylko zapowiedziana, była dyrektor zaprzecza – pętla 7 s.
 - 17.12 13:00 – karuzela TikTok: UOKiK – kary za greenwashing InPost/DPD/DHL, 62,8 mln zł („paczkomat jak 9 drzew”, „Zielona flota”), decyzje nieprawomocne.
 - 17.12 18:00 – rolka 7 s: TWOJE PRAWA – „Straż Miejska przeszuka Ci torbę. Legalnie.” (kontrola osobista przez SM, art. 12 ustawy o strażach gminnych, zażalenie 7 dni).
+- 17.12 ok. 21:30 – PILNE · WŁADZA POD LUPĄ: „Z zarzutami korupcyjnymi – może wejść do Sejmu.” (Leszczyna do RPP, mandat dla następnego z listy z 5 zarzutami; art. 103, 105 ust. 3 Konstytucji) – pętla 7 s.
