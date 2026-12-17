@@ -171,3 +171,9 @@ Przykład złamanej reguły 2: „Apteka bez celebryty. / Kara: do 1 mln zł.”
 
 ## 16.12 – drugi przestój sesji (14.12 ~15:30 → 16.12 14:30)
 - Przepadło 7 dostaw (POLICJA #22 z pon., cały wtorek, śr. 9:00 i 13:00) i łańcuch skanów PILNE. Postępowanie jak 9.12: najpierw krótka wiadomość do Michała, potem odtworzenie łańcucha PILNE i bieżąca dostawa; zaległych nie odrabiamy bez prośby.
+
+## 17.12 – Facebook to główna widownia (Michał, zrzut siatki profilu 17.12 9:29)
+- Liczby na siatce profilu IG = IG + crosspost FB. Composio/API IG pokazuje tylko IG, więc zaniża wynik kilkadziesiąt razy (POLICJA #22: API 144, siatka 9 573). Konto: 336,7 tys. wyświetleń w 30 dni.
+- Michał: na FB jest starsza publiczność, zainteresowana państwem, policją i prawem; IG to młodzież bez zainteresowania tymi tematami. Wniosek audytu 16.12 „niski zasięg” dotyczył tylko IG – nieaktualny.
+- Siatka 17.12: przypięte (art. 246, korek za torami, przeszukanie) 83–97 tys.; izba wytrzeźwień 9 573; stan wojenny 4 218; NFZ/DPS 2 644; Żabka/Dino 2 121; Konstytucja (mit z lekcji) 1 307.
+- Reguła: ocena rolek = liczba z siatki profilu (zrzut od Michała), nie API IG. Tematy, haczyki i ton piszemy pod widza FB (dorosły, pamięta szkołę i PRL, interesuje się państwem). Mit z lekcji najsłabszy także z FB – częstotliwość do decyzji Michała.
