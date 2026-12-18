@@ -187,3 +187,7 @@ Michał: „Pierwsza linijka hooka musi dać kontekst, następnie wciągnięcie�
 - Mapowanie w specu petla7: haczyk[0] = kontekst, haczyk[1] = wciągnięcie, riposta = zwrot. Karuzela: cover title = kontekst, accent = wciągnięcie, slajd 3 (twist) = zwrot (zapowiedziany już na coverze w „sub”).
 - Limit słów: kontekst + wciągnięcie ≤ 10 słów, zwrot ≤ 6 słów (zastępuje „haczyk ≤ 7 słów”; hity 83–97 tys. miały 10–14 słów w trzech częściach).
 - Kontrola przed renderem: każda z 3 części nazwana w karcie rolki; jeśli zwrot tylko powtarza wciągnięcie albo nie zmienia kierunku – przepisać. Zwrot zawsze prawdziwy i ze źródłem (granice bez zmian).
+
+## 18.12 – błąd w POLICJI #19 (7.12): przeoczony wyrok SN
+- Rolka podała „prawomocnie uniewinnia” i „może trafić do SN” jako stan bieżący, a SN uchylił uniewinnienie najpóźniej 28.11 (Onet 28.11, Głos Wlkp. 18.12, TVP3). Skan 7.12 widział kasację tylko w 1 redakcji.
+- Reguła: przy sprawie sądowej sprzed > 1 miesiąca przed renderem zawsze wyszukaj „<sprawa> Sąd Najwyższy / kasacja / apelacja” z ostatnich 60 dni i podaj stan na dzień publikacji. Błąd po publikacji → sprostowanie w przypiętym komentarzu i w opisie, od razu.
