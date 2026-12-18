@@ -1,0 +1,42 @@
+{
+ "handle": "@szkola_klamala",
+ "posts": [
+  {
+   "id": "radny_firma_mandat",
+   "format": "vertical",
+   "subject": "TWOJE PRAWA",
+   "ton": "SKANDAL",
+   "slides": [
+    {
+     "type": "cover",
+     "title": "Jesteś radnym i masz firmę?",
+     "accent": "Jedno stoisko może zabrać mandat.",
+     "sub": "Art. 24f ustawy o samorządzie gminnym."
+    },
+    {
+     "type": "text",
+     "tag": "FAKT",
+     "title": "Ustawa mówi wprost.",
+     "accent": "Biznes na mieniu gminy = koniec mandatu.",
+     "body": "Radny nie może prowadzić **działalności gospodarczej** z wykorzystaniem **mienia gminy**, w której ma mandat. Rada stwierdza wtedy **wygaśnięcie mandatu**.",
+     "source": "Art. 24f ust. 1 u.s.g."
+    },
+    {
+     "type": "text",
+     "tag": "TWIST",
+     "title": "Mandat nie przepada od razu.",
+     "accent": "Masz 7 dni na sąd.",
+     "body": "Skarga do **WSA** w **7 dni** od doręczenia uchwały. NSA: mienie gminy **na zasadach dla wszystkich** nie łamie zakazu.",
+     "source": "Art. 384 Kodeksu wyborczego; NSA"
+    },
+    {
+     "type": "outro",
+     "question": "Radny traci mandat za stoisko na festynie. Słusznie czy przesada?",
+     "sub": "Wyślij komuś, kto jest radnym i prowadzi firmę.",
+     "sources": "Źródła: ustawa o samorządzie gminnym art. 24f; Kodeks wyborczy art. 383–384; orzecznictwo NSA",
+     "partner_slot": false
+    }
+   ]
+  }
+ ]
+}
