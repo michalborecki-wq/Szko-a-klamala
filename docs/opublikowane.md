@@ -129,6 +129,7 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 17.12 13:00 – karuzela TikTok: UOKiK – kary za greenwashing InPost/DPD/DHL, 62,8 mln zł („paczkomat jak 9 drzew”, „Zielona flota”), decyzje nieprawomocne.
 - 17.12 18:00 – rolka 7 s: TWOJE PRAWA – „Straż Miejska przeszuka Ci torbę. Legalnie.” (kontrola osobista przez SM, art. 12 ustawy o strażach gminnych, zażalenie 7 dni).
 - 17.12 ok. 21:30 – PILNE · WŁADZA POD LUPĄ: „Z zarzutami korupcyjnymi – może wejść do Sejmu.” (Leszczyna do RPP, mandat dla następnego z listy z 5 zarzutami; art. 103, 105 ust. 3 Konstytucji) – pętla 7 s.
+- 18.12 ok. 16:30 – NEWS · WŁADZA POD LUPĄ: „Odpady niebezpieczne w Rudzie Śląskiej – wiceprezydent w areszcie.” (CBA, PR Katowice – niedopełnienie obowiązków, areszt 3 mies., „mafia śmieciowa”) – pętla 7 s.
 - 18.12 9:00 – NEWS · TWOJE MIASTO: budżet Poznania 2027 – deficyt 1 072 770 096 zł ≈ 2000 zł na mieszkańca, dług ok. 2,5 mld zł (skarbnik), inwestycje 1,7 mld zł – pętla 7 s.
 
 - 18.12 13:00 karuzela TikTok: radny z firmą traci mandat (art. 24f u.s.g.), przykład Dolsk
