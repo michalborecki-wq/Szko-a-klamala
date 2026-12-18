@@ -166,3 +166,13 @@ Pełny raport: `docs/zespol/ig-agent/2026-12-16_audyt_ig.md`. **Zera z 14.12 to 
 | POLICJA #22 – izba wytrzeźwień (16.12 17:25), po ok. 13 h | 144 | 106 | 4,1 s | 67,9% | 0/0 |
 
 Dane API spójne (zera z 14.12 nie wróciły). 15.12 – brak publikacji (przestój sesji). Mediana 14 dni 70,5 (n = 22, 3.12–16.12), REKORD: nie (próg 352,5; #22 = 2,04×). Konstytucja zamrożona na 1 – brak dystrybucji, do sprawdzenia w aplikacji. Szczegóły: `docs/zespol/petla/2026-12-17_wyniki.md`.
+
+## 18.12 – pomiar IG (Composio, publikacje 17.12) – TYLKO IG, bez FB
+| Rolka | Wyśw. (IG) | Zasięg | Śr. czas | Pominięcia | Udost./Zapisy |
+|---|---|---|---|---|---|
+| NEWS – UMWW szkolenia (17.12 09:23) | 44 | 33 | 4,8 s | 75,0% | 0/0 |
+| Rolka bez opisu, poza siatką (17.12 09:24, DhCvahgiqdT) | 39 | 34 | 1,5 s | 88,6% | 0/0 |
+| TWOJE PRAWA – SM kontrola osobista (17.12 18:00) | BRAK na IG | – | – | – | – |
+| PILNE – mandat / zarzuty (17.12 ok. 21:30) | BRAK na IG | – | – | – | – |
+
+Mediana IG 14 dni 75 (n = 21, 4.12–17.12), próg 375. REKORD: nie da się ocenić bez zrzutu siatki profilu (IG + FB; API = ok. 1,5% wyniku #22). Szczegóły: `docs/zespol/petla/2026-12-18_wyniki.md`.

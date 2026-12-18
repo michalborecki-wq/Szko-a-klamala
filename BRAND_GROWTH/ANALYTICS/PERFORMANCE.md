@@ -117,3 +117,6 @@ Nocna prohibicja (13.12 9:23) 168 wyśw., ale zasięg/czas/pominięcia 0 (sprzec
 
 ## IG – pomiar 17.12 (Composio)
 POLICJA #22 (16.12 17:25) 144 wyśw. po ok. 13 h, zasięg 106, 4,1 s, pominięcia 67,9% (2,04× mediany); PILNE Żabka i Dino (14.12 18:58) 27 wyśw., 9,0 s, pominięcia 57,9% (najlepsza retencja okna); Konstytucja 3 maja (14.12 08:19) nadal 1 wyśw. – brak dystrybucji. Mediana 14 dni 70,5, REKORD: nie (próg 352,5). Szczegóły: `docs/zespol/petla/2026-12-17_wyniki.md`.
+
+## IG – pomiar 18.12 (Composio, tylko IG)
+UMWW (17.12 9:23) 44 wyśw., 4,8 s, pominięcia 75,0%; rolka bez opisu poza siatką (17.12 9:24) 39 wyśw., 88,6% pominięć – do wyjaśnienia u Michała; Straż Miejska (18:00) i PILNE mandat (21:30) – BRAK na IG. Mediana IG 14 dni 75, REKORD: nie oceniamy bez zrzutu siatki profilu (FB > 90% wyświetleń). Szczegóły: `docs/zespol/petla/2026-12-18_wyniki.md`.
