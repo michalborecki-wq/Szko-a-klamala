@@ -191,3 +191,7 @@ Michał: „Pierwsza linijka hooka musi dać kontekst, następnie wciągnięcie�
 ## 18.12 – błąd w POLICJI #19 (7.12): przeoczony wyrok SN
 - Rolka podała „prawomocnie uniewinnia” i „może trafić do SN” jako stan bieżący, a SN uchylił uniewinnienie najpóźniej 28.11 (Onet 28.11, Głos Wlkp. 18.12, TVP3). Skan 7.12 widział kasację tylko w 1 redakcji.
 - Reguła: przy sprawie sądowej sprzed > 1 miesiąca przed renderem zawsze wyszukaj „<sprawa> Sąd Najwyższy / kasacja / apelacja” z ostatnich 60 dni i podaj stan na dzień publikacji. Błąd po publikacji → sprostowanie w przypiętym komentarzu i w opisie, od razu.
+
+## 19.12 – agenci blokowani zgodą na WebFetch
+- 3 razy w 2 dni (karuzela 18.12, rolka 9:00 19.12, skan 8:30 19.12) agent czekał na zgodę Michała na otwarcie strony i dostawa się spóźniła.
+- Reguła: przy dostawie z terminem uruchamiam agenta z poleceniem „bez WebFetch na nowe domeny – tylko WebSearch”; jeśli o T−60 min nie ma plików, przerywam agenta i kończę sam (wzór: dostawy 18.12 13:00 i 19.12 9:00/13:00).

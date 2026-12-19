@@ -1,0 +1,42 @@
+{
+ "handle": "@szkola_klamala",
+ "posts": [
+  {
+   "id": "dino_strajk",
+   "format": "vertical",
+   "subject": "TWOJE PRAWA",
+   "ton": "SKANDAL",
+   "slides": [
+    {
+     "type": "cover",
+     "title": "Robisz zakupy w Dino przed świętami?",
+     "accent": "Związkowcy zapowiadają strajk 20–23 grudnia.",
+     "sub": "Sieć z Krotoszyna. Spór zbiorowy trwa od grudnia 2025."
+    },
+    {
+     "type": "text",
+     "tag": "FAKT",
+     "title": "Resort pracy: spór jest legalny.",
+     "accent": "Wolno zrobić referendum strajkowe.",
+     "body": "Związkowcy żądają **podwyżek**, **więcej etatów** i **funduszu socjalnego**. Ministerstwo potwierdziło legalność sporu.",
+     "source": "Komunikat MRPiPS; Radio Poznań, PAP"
+    },
+    {
+     "type": "text",
+     "tag": "TWIST",
+     "title": "Warunek: głosuje połowa całej załogi.",
+     "accent": "Nie jednego sklepu. Całej firmy.",
+     "body": "Strajk jest legalny, gdy w referendum zagłosuje **co najmniej 50% pracowników**. Ogłoszenie: **5 dni** przed.",
+     "source": "Art. 20 ustawy o rozwiązywaniu sporów zbiorowych"
+    },
+    {
+     "type": "outro",
+     "question": "Próg 50% w referendum: ochrona przed chaosem czy zakaz strajku?",
+     "sub": "Wyślij komuś, kto pracuje w handlu.",
+     "sources": "Źródła: komunikat MRPiPS; Radio Poznań, PAP, XYZ; ustawa o rozwiązywaniu sporów zbiorowych, art. 20",
+     "partner_slot": false
+    }
+   ]
+  }
+ ]
+}
