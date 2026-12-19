@@ -193,3 +193,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - sob. 19.12 9:00 – NEWS Tauron: możliwy wyciek danych klientów, zastrzeż PESEL (hook 3 kroki) – gotowe (wysłane ok. 8:40, spóźnienie: agent czekał na zgodę)
 
 - sob. 19.12 13:00 – karuzela TikTok „Robisz zakupy w Dino przed świętami? Strajk 20–23.12” (MRPiPS, art. 20 u.r.s.z.) – gotowe
+
+- sob. 19.12 18:00 – gotowe (subagent dostaw, render 7,0 s): TWOJE PRAWA – hook 3 kroki: „Paczka z prezentem nie doszła?” (kontekst) / „Nie dzwoń do kuriera.” (wciągnięcie) / „Odpowiada sklep – aż do odbioru.” (zwrot) – art. 548 § 3 k.c. (ryzyko utraty/uszkodzenia przesyłki przechodzi na konsumenta z chwilą wydania; wyjątek: przewoźnik wybrany przez kupującego). Temat z polecenia (zwrot prezentu, 14 dni online) odrzucony – powtórka z 30.10. Przepis sparafrazowany (sesja bez dostępu do treści stron) – Michał sprawdza brzmienie przed publikacją. Tło magazyn 2026-11-19/wideo/metka_kolysze.mp4 (AI). Pliki: publikacje/2026-12-19/paczka_sklep/, render VIRAL_REELS_FACTORY/DOSTAWA/2026-12-19_1800/.
