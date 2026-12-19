@@ -1,0 +1,19 @@
+{
+ "id": "NEWS_TAURON_DANE",
+ "seria": "TWOJE DANE",
+ "tag": "NEWS",
+ "haczyk": [
+  "Płacisz za prąd w Tauronie?",
+  "*Twoje dane mogły trafić do hakerów.*"
+ ],
+ "riposta": "Spółka radzi: zastrzeż PESEL.",
+ "akapity": [
+  "Tauron: możliwy dostęp do danych *znacznej bazy klientów* Tauron Sprzedaż i GZE. Sprawa zgłoszona do !UODO!."
+ ],
+ "bronisz": "**Co robisz:** zastrzeż PESEL w mObywatelu – *za darmo, od ręki*. Nie klikaj SMS-ów „od Tauronu”.",
+ "pasek": "TAURON · MOŻLIWY WYCIEK DANYCH KLIENTÓW",
+ "stopka": "Komunikat Tauronu 17.12.2026 za TVP Info, antyweb, money.pl, RMF24 · gov.pl (Zastrzeż PESEL).",
+ "tlo": "zrodla/ai_higgsfield/2026-11-28/wideo/telefon_sygnal.mp4",
+ "rozmycie": 6,
+ "ai": true
+}

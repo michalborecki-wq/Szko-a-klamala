@@ -120,3 +120,6 @@ POLICJA #22 (16.12 17:25) 144 wyśw. po ok. 13 h, zasięg 106, 4,1 s, pominięci
 
 ## IG – pomiar 18.12 (Composio, tylko IG)
 UMWW (17.12 9:23) 44 wyśw., 4,8 s, pominięcia 75,0%; rolka bez opisu poza siatką (17.12 9:24) 39 wyśw., 88,6% pominięć – do wyjaśnienia u Michała; Straż Miejska (18:00) i PILNE mandat (21:30) – BRAK na IG. Mediana IG 14 dni 75, REKORD: nie oceniamy bez zrzutu siatki profilu (FB > 90% wyświetleń). Szczegóły: `docs/zespol/petla/2026-12-18_wyniki.md`.
+
+## IG – pomiar 19.12 (Composio, tylko IG)
+Budżet Poznania (18.12 8:23) 17 wyśw. po 22 h, 3,6 s, pominięcia 64,7% (0,30× mediany); POLICJA #23 – adwokat (18.12 19:55) 56 wyśw. po 10,5 h, 3,2 s, pominięcia 75,6% (1,00×), 0 kom. na IG mimo dyskusji na FB; Straż Miejska i PILNE mandat – BRAK na IG drugi dzień. Mediana IG 14 dni 56, REKORD: nie oceniamy bez zrzutu siatki (FB > 90% wyświetleń, `facebook_views` w API – błąd 400). Szczegóły: `docs/zespol/petla/2026-12-19_wyniki.md`.

@@ -189,3 +189,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 
 - pt. 18.12 13:00 – karuzela TikTok „Jesteś radnym i masz firmę? Jedno stoisko może zabrać mandat.” (art. 24f u.s.g., art. 384 k.w.; Dolsk w opisie) – gotowe (wysłane ok. 12:45, po terminie: przestój serwera)
 - pt. 18.12 18:00 – gotowe (subagent dostaw, render 7,0 s): CO MOŻE POLICJA #23 – hook 3 kroki: „Zatrzymała Cię policja?” (kontekst) / „Możesz żądać rozmowy z adwokatem.” (wciągnięcie) / „Wyjątkowo policjant może przy niej być.” (zwrot) – art. 245 § 1 k.p.k. (adwokat niezwłocznie na żądanie; obecność zatrzymującego tylko w wyjątkowych wypadkach), art. 245 § 3 + 261 (zawiadomienie bliskich na żądanie), art. 244 § 2–3 (pouczenie, odpis protokołu); t.j. Dz.U. 2026 poz. 490; 2. źródło gov.pl „Prawa i obowiązki zatrzymanego”; tło TK K 37/11 (Rzeczpospolita 12.12.2012). Tło magazyn 2026-11-28/wideo/telefon_sygnal.mp4 (AI). Pliki: publikacje/2026-12-18/policja23/, render VIRAL_REELS_FACTORY/DOSTAWA/2026-12-18_1800/.
+
+- sob. 19.12 9:00 – NEWS Tauron: możliwy wyciek danych klientów, zastrzeż PESEL (hook 3 kroki) – gotowe (wysłane ok. 8:40, spóźnienie: agent czekał na zgodę)

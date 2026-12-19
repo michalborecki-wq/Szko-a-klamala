@@ -134,3 +134,5 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 
 - 18.12 13:00 karuzela TikTok: radny z firmą traci mandat (art. 24f u.s.g.), przykład Dolsk
 - 18.12 18:00 – POLICJA #23: kontakt z adwokatem po zatrzymaniu (art. 245 § 1 k.p.k. – zatrzymujący obecny tylko w wyjątkowych wypadkach), zawiadomienie bliskich na żądanie (art. 245 § 3, 261), odpis protokołu (art. 244 § 3) – pętla 7 s.
+
+- 19.12 9:00 NEWS: Tauron – możliwy wyciek danych, zastrzeż PESEL

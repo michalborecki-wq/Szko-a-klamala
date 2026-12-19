@@ -176,3 +176,13 @@ Dane API spójne (zera z 14.12 nie wróciły). 15.12 – brak publikacji (przest
 | PILNE – mandat / zarzuty (17.12 ok. 21:30) | BRAK na IG | – | – | – | – |
 
 Mediana IG 14 dni 75 (n = 21, 4.12–17.12), próg 375. REKORD: nie da się ocenić bez zrzutu siatki profilu (IG + FB; API = ok. 1,5% wyniku #22). Szczegóły: `docs/zespol/petla/2026-12-18_wyniki.md`.
+
+## 19.12 – pomiar IG (Composio, publikacje 17–18.12) – TYLKO IG, bez FB
+| Rolka | Wyśw. (IG) | Zasięg | Śr. czas | Pominięcia | Udost./Zapisy |
+|---|---|---|---|---|---|
+| TWOJE PRAWA – SM kontrola osobista (17.12 18:00) | BRAK na IG (2. odczyt) | – | – | – | – |
+| PILNE – mandat / zarzuty (17.12 ok. 21:30) | BRAK na IG (2. odczyt) | – | – | – | – |
+| NEWS · TWOJE MIASTO – budżet Poznania 2027 (18.12 08:23), po ok. 22 h | 17 | 17 | 3,6 s | 64,7% | 0/0 |
+| CO MOŻE POLICJA #23 – adwokat (18.12 19:55), po ok. 10,5 h | 56 | 46 | 3,2 s | 75,6% | 0/0 |
+
+Aktualizacje: UMWW 50, rolka bez opisu 44, POLICJA #22 144 (bez zmian). Mediana IG 14 dni 56 (n = 21, 5.12–18.12), próg 280. REKORD: nie oceniamy bez zrzutu siatki profilu (IG + FB); #23 ma na FB dyskusję, której API IG nie widzi (0 kom.). Szczegóły: `docs/zespol/petla/2026-12-19_wyniki.md`.
