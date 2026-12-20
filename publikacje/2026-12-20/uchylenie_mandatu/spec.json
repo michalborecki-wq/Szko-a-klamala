@@ -1,0 +1,19 @@
+{
+ "id": "TWOJE_PRAWA_UCHYLENIE_MANDATU",
+ "seria": "TWOJE PRAWA",
+ "tag": "ART. 101 K.P.S.W.",
+ "haczyk": [
+  "Przyjąłeś mandat od policji?",
+  "*Myślisz, że sprawa zamknięta.*"
+ ],
+ "riposta": "Sąd może go uchylić.",
+ "akapity": [
+  "Gdy czyn !nie był wykroczeniem! albo kwota przekracza limit – wniosek do *sądu rejonowego* w ciągu *7 dni*. Uchylenie = !zwrot pieniędzy!."
+ ],
+ "bronisz": "**Co robisz:** zachowaj mandat i licz 7 dni od jego przyjęcia.",
+ "pasek": "PODPIS TO NIE KONIEC · 7 DNI NA WNIOSEK",
+ "stopka": "K.p.s.w., t.j. Dz.U. 2026 poz. 1336, art. 101 · To nie jest porada prawna.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-19/wideo/kalendarz_kartki.mp4",
+ "rozmycie": 6,
+ "ai": true
+}

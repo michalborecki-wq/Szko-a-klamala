@@ -201,3 +201,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - nd. 20.12 9:00 – TWOJE PRAWA: odszkodowanie za niesłuszne zatrzymanie, rok od zwolnienia (art. 552 § 4, 554, 555 k.p.k.) – gotowe
 
 - nd. 20.12 13:00 – karuzela TikTok: MZ zapłaciło 36,2 tys. zł za drugie MBA wiceminister, rezygnacja 18.12 – gotowe
+
+- nd. 20.12 18:00 – TWOJE PRAWA: uchylenie przyjętego mandatu, 7 dni, art. 101 k.p.s.w. – gotowe
