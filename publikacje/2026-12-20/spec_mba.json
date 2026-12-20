@@ -1,0 +1,42 @@
+{
+ "handle": "@szkola_klamala",
+ "posts": [
+  {
+   "id": "mba_wiceminister",
+   "format": "vertical",
+   "subject": "PIENIĄDZE PUBLICZNE",
+   "ton": "SKANDAL",
+   "slides": [
+    {
+     "type": "cover",
+     "title": "Ministerstwo płaci za studia urzędnikom.",
+     "accent": "Wiceminister miała już dyplom MBA.",
+     "sub": "Resort zdrowia, grudzień 2026."
+    },
+    {
+     "type": "text",
+     "tag": "FAKT",
+     "title": "36,2 tys. zł z budżetu resortu.",
+     "accent": "Na podyplomowe MBA w ochronie zdrowia.",
+     "body": "Według **Zero.pl** resort sfinansował wiceminister studia na prywatnej uczelni. Wcześniej miała **dyplom MBA z Collegium Humanum**.",
+     "source": "Zero.pl; RMF24, Interia, Goniec"
+    },
+    {
+     "type": "text",
+     "tag": "TWIST",
+     "title": "Resort zapłacił za drugi.",
+     "accent": "Dzień po publikacji: rezygnacja.",
+     "body": "MZ: od **18 grudnia** przestała pełnić funkcję, rezygnację **przyjęto**. Powodu resort nie podał. Czy pieniądze wrócą – **nie wiadomo**.",
+     "source": "Komunikat MZ na X, 18.12.2026"
+    },
+    {
+     "type": "outro",
+     "question": "Urzędnik na studiach za pieniądze podatnika: inwestycja czy przywilej?",
+     "sub": "Wyślij komuś, kto płaci podatki.",
+     "sources": "Źródła: komunikat MZ (X, 18.12.2026); Zero.pl, RMF24, Interia, Goniec, Polityka Zdrowotna",
+     "partner_slot": false
+    }
+   ]
+  }
+ ]
+}

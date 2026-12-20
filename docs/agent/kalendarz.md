@@ -199,3 +199,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - 19.12 14:30: przypomnienia dostaw 20–26.12 ustawione (21 szt.; 24–25.12 warunkowo wg decyzji Michała; 26.12 14:30 ustawia tydzień 27.12–2.01)
 
 - nd. 20.12 9:00 – TWOJE PRAWA: odszkodowanie za niesłuszne zatrzymanie, rok od zwolnienia (art. 552 § 4, 554, 555 k.p.k.) – gotowe
+
+- nd. 20.12 13:00 – karuzela TikTok: MZ zapłaciło 36,2 tys. zł za drugie MBA wiceminister, rezygnacja 18.12 – gotowe
