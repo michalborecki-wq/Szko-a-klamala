@@ -13,6 +13,13 @@ Stan na 4.11.2026. Właściciel: Michał Borecki. Język pracy: **polski**.
 - Stara sesja główna przestała się uruchamiać 28.11 – przekazanie: `docs/przekazanie-sesji-2026-11-28.md`. Przypomnienia dostaw trafiają do nowej sesji głównej.
 - **Każda dostawa idzie wg `docs/agent/PROCEDURA_DOSTAWY.md`** (decyzja Michała 28.11: „Zautomatyzuj wszystko, przejmij kontrolę przy użyciu agentów”): zwiad śledczy → niezależny fact-check osobnym agentem → format i scenariusz → grafika i ruch wszystkimi narzędziami → akceptacja → 5 plików → zapis → zespół.
 
+## AGENCI DO WSZYSTKIEGO + NAUKA OD NAJLEPSZYCH (decyzja Michała 20.12)
+
+- „Wykorzystuj ich pracę do wszystkiego co się da. Mają się uczyć na podstawie najlepszych rolek oraz twórców z IG, FB, TT oraz YT. Wyciągać wnioski po dogłębnej analizie i wdrażać te rzeczy do moich publikacji.”
+- Każda dostawa (rolka, karuzela, PILNE) idzie przez agentów: zwiad/temat → scenariusz → niezależny fact-check → (render i kontrola – sesja główna albo agent) → strażnik marki. Komentarze z FB → szkice od `zm-odpowiedzi-komentarze`, gdy Michał wkleja zrzuty seriami.
+- Bezpiecznik terminu: agenci bez WebFetch (tylko WebSearch i pliki repo), start najpóźniej 2 h przed terminem; jeśli ok. 1 h przed terminem nie ma plików – sesja główna dokańcza sama (wpis w lekcjach).
+- Nauka: playbook `docs/agent/playbook_najlepsi.md` (analiza najlepszych rolek konta wg siatki IG+FB oraz twórców z IG/FB/TT/YT w niszach prawo, policja, newsy, wyjaśniacze) – każdy agent czyta go przed scenariuszem; aktualizacja co tydzień (niedziela, razem z raportem marki) i po każdym rekordzie. Wnioski wdrożone = wpis w `docs/agent/lekcje.md` z datą.
+
 ## HOOK W 3 KROKACH (decyzja Michała 17.12 – każda rolka, karuzela i PILNE)
 
 - **Kontekst → wciągnięcie → zwrot pod prąd.** Pierwsza linia daje kontekst (jaka sytuacja, że dotyczy widza), druga wciąga (widz chce doczytać), riposta/twist szarpie na inną ścieżkę. Szczegóły i limity słów: `docs/agent/lekcje.md` (wpis 17.12 wieczór). Widownia główna: Facebook, dorośli (wpis 17.12).
