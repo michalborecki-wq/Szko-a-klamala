@@ -140,3 +140,5 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 19.12 13:00 karuzela TikTok: Dino – zapowiedź strajku, próg 50% w referendum
 
 - 19.12 18:00 – Twoje prawa: paczka zgubiona/uszkodzona w transporcie – odpowiada sklep do chwili odbioru (art. 548 § 3 k.c.) – pętla 7 s.
+
+- 20.12 9:00 TWOJE PRAWA: odszkodowanie za niesłuszne zatrzymanie – rok od zwolnienia (art. 552 § 4, 555 k.p.k.)

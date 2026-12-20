@@ -1,0 +1,19 @@
+{
+ "id": "TWOJE_PRAWA_ODSZKODOWANIE",
+ "seria": "TWOJE PRAWA",
+ "tag": "ART. 552 K.P.K.",
+ "haczyk": [
+  "Zatrzymała Cię policja niesłusznie?",
+  "*Państwo musi Ci zapłacić.*"
+ ],
+ "riposta": "Masz na to tylko rok.",
+ "akapity": [
+  "Odszkodowanie i zadośćuczynienie za *niewątpliwie niesłuszne* zatrzymanie. Wniosek do *sądu okręgowego*, postępowanie !bez kosztów sądowych!."
+ ],
+ "bronisz": "**Co robisz:** zachowaj protokół i datę zwolnienia. Rok liczy się *od dnia zwolnienia*.",
+ "pasek": "ART. 552 § 4 K.P.K. · ROK OD ZWOLNIENIA",
+ "stopka": "K.p.k., t.j. Dz.U. 2026 poz. 490, art. 552 § 4, 554 § 1 i 4, 555 · To nie jest porada prawna.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-18/wideo/zegar_korytarz.mp4",
+ "rozmycie": 6,
+ "ai": true
+}

@@ -197,3 +197,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - sob. 19.12 18:00 – gotowe (subagent dostaw, render 7,0 s): TWOJE PRAWA – hook 3 kroki: „Paczka z prezentem nie doszła?” (kontekst) / „Nie dzwoń do kuriera.” (wciągnięcie) / „Odpowiada sklep – aż do odbioru.” (zwrot) – art. 548 § 3 k.c. (ryzyko utraty/uszkodzenia przesyłki przechodzi na konsumenta z chwilą wydania; wyjątek: przewoźnik wybrany przez kupującego). Temat z polecenia (zwrot prezentu, 14 dni online) odrzucony – powtórka z 30.10. Przepis sparafrazowany (sesja bez dostępu do treści stron) – Michał sprawdza brzmienie przed publikacją. Tło magazyn 2026-11-19/wideo/metka_kolysze.mp4 (AI). Pliki: publikacje/2026-12-19/paczka_sklep/, render VIRAL_REELS_FACTORY/DOSTAWA/2026-12-19_1800/.
 
 - 19.12 14:30: przypomnienia dostaw 20–26.12 ustawione (21 szt.; 24–25.12 warunkowo wg decyzji Michała; 26.12 14:30 ustawia tydzień 27.12–2.01)
+
+- nd. 20.12 9:00 – TWOJE PRAWA: odszkodowanie za niesłuszne zatrzymanie, rok od zwolnienia (art. 552 § 4, 554, 555 k.p.k.) – gotowe
