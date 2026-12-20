@@ -195,3 +195,17 @@ Michał: „Pierwsza linijka hooka musi dać kontekst, następnie wciągnięcie�
 ## 19.12 – agenci blokowani zgodą na WebFetch
 - 3 razy w 2 dni (karuzela 18.12, rolka 9:00 19.12, skan 8:30 19.12) agent czekał na zgodę Michała na otwarcie strony i dostawa się spóźniła.
 - Reguła: przy dostawie z terminem uruchamiam agenta z poleceniem „bez WebFetch na nowe domeny – tylko WebSearch”; jeśli o T−60 min nie ma plików, przerywam agenta i kończę sam (wzór: dostawy 18.12 13:00 i 19.12 9:00/13:00).
+
+## 20.12 – nauka od najlepszych (playbook `docs/agent/playbook_najlepsi.md`, obowiązuje od 21.12)
+Wzór TOP 4 z siatki (art. 246, korek za torami, przeszukanie bez sądu, izba wytrzeźwień): Ty wobec władzy + utrata lub odzyskanie ochrony, zwrot 1-5 słów, pętla 7 s, tło wideo, artykuł na klatce 0. Wzorce twórców: Ugo Lord i Audit the Audit (prawdziwa sytuacja + werdykt prawa, odpowiedzi filmem na komentarze), Stop Cham (numerowana seria), Shorts „3 prawa, które musisz znać”.
+1. Temat slotu: Ty wobec władzy + „bez sądu / legalnie / od ręki”; mit z lekcji tylko z kątem „co to znaczy dla Ciebie dziś”.
+2. Zwrot 1-3 słowa (cel); kontekst + wciągnięcie 4-10 słów.
+3. Raz w tygodniu „sprawa + werdykt przepisu”: plansza `wycinek` + „Czy mógł? Przepis mówi…” + „Co robisz” (bez cudzego wideo i nazwisk, domniemanie niewinności).
+4. Dwa razy w tygodniu pętla-odpowiedź na pytanie z komentarza (TT: „Odpowiedz filmem”; IG/FB: anonimowo).
+5. Raz w tygodniu format „3 rzeczy” z już zweryfikowanych faktów hitów.
+6. W paczce dostawy: przypięty komentarz z pytaniem o ocenę + 3 szkice odpowiedzi na 1. godzinę.
+7. 1. linia opisu = hook + fraza wyszukiwania (≤ 125 znaków), ta sama fraza na planszy lub w pasku, ≤ 5 hashtagów.
+8. Jedno CTA wysłania z konkretnym adresatem z życia widza FB.
+9. Pętla 7 s z otwartym końcem do klatki 0; na IG/FB tylko nasz plik bez znaku wodnego TikToka.
+10. Ocena tylko z siatki profilu: zrzut co niedzielę + 24 h po rolce policyjnej; API IG jako uzupełnienie.
+Do decyzji Michała: YouTube Shorts (E1), Collab z 1 partnerem (E6), test karuzeli IG/FB (E5).
