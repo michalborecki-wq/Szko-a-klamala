@@ -1,0 +1,19 @@
+{
+ "id": "NEWS_POLICJANCI_ZARY",
+ "seria": "SŁUŻBY",
+ "tag": "NEWS",
+ "haczyk": [
+  "Ukradli Ci auto? Dzwonisz na policję.",
+  "*CBA zatrzymało 5 policjantów.*"
+ ],
+ "riposta": "Gang aut w tle.",
+ "akapity": [
+  "Żary, 22.12: CBA zatrzymało *5 policjantów kryminalnych*. Są zarzuty korupcyjne, śledztwo prowadzi !Prokuratura Krajowa w Poznaniu!. Mieli współpracować z gangiem złodziei aut. Sprawa w toku – domniemanie niewinności."
+ ],
+ "bronisz": "**Co robisz:** policjant chce pieniędzy albo „przysługi”? Zgłoś do CBA: 800 808 808.",
+ "pasek": "CBA: 5 POLICJANTÓW Z ŻAR Z ZARZUTAMI",
+ "stopka": "Prokuratura Krajowa (Poznań) za RMF24, WP, Onet, Polsat News, Gazeta Lubuska, TVP3 Poznań (22–23.12.2026) · sprawa w toku.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-14/wideo/szyba_deszcz.mp4",
+ "rozmycie": 6,
+ "ai": true
+}
