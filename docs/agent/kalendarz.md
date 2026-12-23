@@ -203,3 +203,6 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - nd. 20.12 13:00 – karuzela TikTok: MZ zapłaciło 36,2 tys. zł za drugie MBA wiceminister, rezygnacja 18.12 – gotowe
 
 - nd. 20.12 18:00 – TWOJE PRAWA: uchylenie przyjętego mandatu, 7 dni, art. 101 k.p.s.w. – gotowe
+
+- pon. 21.12, wt. 22.12, śr. 23.12 9:00 i 13:00 – NIE DOSTARCZONE (tygodniowy limit użycia konta do 23.12 12:00)
+- śr. 23.12 18:00 – POLICJA #24: badanie krwi na żądanie po alkomacie (§ 8 rozp. MZ 2018) – gotowe

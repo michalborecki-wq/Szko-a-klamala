@@ -1,0 +1,19 @@
+{
+ "id": "POLICJA24_BADANIE_KRWI",
+ "seria": "POLICJA #24",
+ "tag": "§ 8 ROZP. MZ 2018",
+ "haczyk": [
+  "Rano po Wigilii za kierownicą?",
+  "*Alkomat coś pokazał.*"
+ ],
+ "riposta": "Żądaj krwi.",
+ "akapity": [
+  "Masz prawo do !badania krwi! – nawet po alkomacie. Wynik ponad 0? Obowiązkowy *drugi pomiar*. Twoje żądanie trafia do *protokołu*."
+ ],
+ "bronisz": "**Co robisz:** powiedz „żądam badania krwi i protokołu”. Piłeś wieczorem? Nie jedź.",
+ "pasek": "§ 8 ROZP. · MASZ PRAWO DO BADANIA KRWI",
+ "stopka": "Rozp. MZ z 28.12.2018, Dz.U. 2018 poz. 2472, § 4, 7, 8 · To nie jest porada prawna.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-14/wideo/noc_niebieskie_swiatla.mp4",
+ "rozmycie": 6,
+ "ai": true
+}

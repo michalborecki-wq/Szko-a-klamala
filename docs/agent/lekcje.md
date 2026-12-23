@@ -209,3 +209,6 @@ Wzór TOP 4 z siatki (art. 246, korek za torami, przeszukanie bez sądu, izba wy
 9. Pętla 7 s z otwartym końcem do klatki 0; na IG/FB tylko nasz plik bez znaku wodnego TikToka.
 10. Ocena tylko z siatki profilu: zrzut co niedzielę + 24 h po rolce policyjnej; API IG jako uzupełnienie.
 Do decyzji Michała: YouTube Shorts (E1), Collab z 1 partnerem (E6), test karuzeli IG/FB (E5).
+
+## 23.12 – przerwa w dostawach 21–23.12
+- Tygodniowy limit użycia konta wyczerpany 20.12 wieczorem (reset 23.12 12:00). Przez ten czas sesja i agenci nie działali, przypomnienia czekały w kolejce. Lekcja: oszczędzać zużycie – skany PILNE i analizy agentami tylko gdy potrzebne; przy zbliżaniu się do limitu ograniczyć agentów i priorytet dać dostawom 18:00.

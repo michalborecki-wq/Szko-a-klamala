@@ -146,3 +146,5 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 20.12 13:00 karuzela TikTok: drugie MBA wiceminister zdrowia za 36,2 tys. zł z budżetu MZ
 
 - 20.12 18:00 TWOJE PRAWA: uchylenie podpisanego mandatu przez sąd – 7 dni od uprawomocnienia, zwrot kwoty (art. 101 k.p.s.w.) – pętla 7 s
+
+- 23.12 18:00 POLICJA #24: kontrola trzeźwości po Wigilii – badanie krwi na żądanie, drugi pomiar, protokół (§ 3, 4, 7, 8 rozp. MZ, Dz.U. 2018 poz. 2472) – pętla 7 s
