@@ -209,3 +209,6 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - śr. 23.12 ok. 16:30 – NEWS (poza slotami): CBA zatrzymało 5 policjantów kryminalnych z Żar, śledztwo PK w Poznaniu, w tle gang złodziei aut – gotowe (publikacje/2026-12-23/news_policjanci_zary/)
 
 - czw. 24.12 9:00 – TWOJE PRAWA: Wigilia dniem wolnym w handlu od 2025, kara 1–100 tys. zł – gotowe (brak decyzji o świętach – zwykła rolka)
+
+- czw. 24.12 13:00 – karuzela pominięta (decyzja Michała 23.12: bez karuzel)
+- czw. 24.12 18:00 – TWOJE PRAWA: petardy poza 31.12–1.01, art. 51 k.w. – gotowe
