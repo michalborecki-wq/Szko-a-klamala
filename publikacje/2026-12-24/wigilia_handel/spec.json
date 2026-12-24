@@ -1,0 +1,19 @@
+{
+ "id": "TWOJE_PRAWA_WIGILIA_HANDEL",
+ "seria": "TWOJE PRAWA",
+ "tag": "WIGILIA · DZIEŃ WOLNY",
+ "haczyk": [
+  "Kazali Ci dziś pracować w sklepie?",
+  "*Wigilia jest wolna od 2025.*"
+ ],
+ "riposta": "Szef ryzykuje 100 tys.",
+ "akapity": [
+  "24.12 to dzień ustawowo wolny – także w handlu i *na zleceniu*. Wyjątki: m.in. stacje paliw, apteki, piekarnie. Kara: !od 1 tys. do 100 tys. zł! grzywny."
+ ],
+ "bronisz": "**Co robisz:** każą pracować bez wyjątku? Zgłoś to do PIP.",
+ "pasek": "WIGILIA WOLNA · KARA DO 100 TYS. ZŁ",
+ "stopka": "Ustawa o dniach wolnych od pracy (zm. 2024) i ustawa o ograniczeniu handlu, za PIP, RMF24, Interia · To nie jest porada prawna.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-22/wideo/tasma_kasa.mp4",
+ "rozmycie": 6,
+ "ai": true
+}

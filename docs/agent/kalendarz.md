@@ -207,3 +207,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - pon. 21.12, wt. 22.12, śr. 23.12 9:00 i 13:00 – NIE DOSTARCZONE (tygodniowy limit użycia konta do 23.12 12:00)
 - śr. 23.12 18:00 – POLICJA #24: badanie krwi na żądanie po alkomacie (§ 8 rozp. MZ 2018) – gotowe
 - śr. 23.12 ok. 16:30 – NEWS (poza slotami): CBA zatrzymało 5 policjantów kryminalnych z Żar, śledztwo PK w Poznaniu, w tle gang złodziei aut – gotowe (publikacje/2026-12-23/news_policjanci_zary/)
+
+- czw. 24.12 9:00 – TWOJE PRAWA: Wigilia dniem wolnym w handlu od 2025, kara 1–100 tys. zł – gotowe (brak decyzji o świętach – zwykła rolka)

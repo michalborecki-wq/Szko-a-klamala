@@ -212,3 +212,6 @@ Do decyzji Michała: YouTube Shorts (E1), Collab z 1 partnerem (E6), test karuze
 
 ## 23.12 – przerwa w dostawach 21–23.12
 - Tygodniowy limit użycia konta wyczerpany 20.12 wieczorem (reset 23.12 12:00). Przez ten czas sesja i agenci nie działali, przypomnienia czekały w kolejce. Lekcja: oszczędzać zużycie – skany PILNE i analizy agentami tylko gdy potrzebne; przy zbliżaniu się do limitu ograniczyć agentów i priorytet dać dostawom 18:00.
+
+## 24.12 – przypomnienia mogą mieć nieaktualne fakty
+- Przypomnienie Wigilii podało „sklepy 24.12 do 14:00” – stan sprzed 2025 (od 1.02.2025 Wigilia jest dniem wolnym, także w handlu). Fakty z treści przypomnień zawsze weryfikować jak każde inne.
