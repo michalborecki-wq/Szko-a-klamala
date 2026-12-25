@@ -216,3 +216,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - pt. 25.12 9:00 – PIENIĄDZE BEZ ŚCIEMY: darowizna w gotówce ponad 36 120 zł, SD-Z2, 20% – gotowe
 
 - pt. 25.12 13:00 – karuzela pominięta (decyzja Michała 23.12: bez karuzel)
+
+- pt. 25.12 18:00 – POLICJA #25: nakaz natychmiastowego opuszczenia mieszkania (art. 15aa u.o.P.) – gotowe

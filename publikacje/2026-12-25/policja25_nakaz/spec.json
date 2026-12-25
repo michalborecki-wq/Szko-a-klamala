@@ -1,0 +1,19 @@
+{
+ "id": "POLICJA25_NAKAZ_OPUSZCZENIA",
+ "seria": "POLICJA #25",
+ "tag": "ART. 15AA USTAWY O POLICJI",
+ "haczyk": [
+  "Awantura domowa w święta?",
+  "*Dzwonisz po policję.*"
+ ],
+ "riposta": "Sprawca wychodzi. Nie Ty.",
+ "akapity": [
+  "Policjant może wydać !nakaz natychmiastowego opuszczenia mieszkania! i zakaz zbliżania – na *14 dni*. Działa od razu. Sprawca ma *3 dni* na zażalenie do sądu."
+ ],
+ "bronisz": "**Co robisz:** zagrożenie życia lub zdrowia? Dzwoń 112. Wsparcie: Niebieska Linia 800 120 002.",
+ "pasek": "NAKAZ OPUSZCZENIA MIESZKANIA · 14 DNI",
+ "stopka": "Ustawa o Policji, t.j. Dz.U. 2025 poz. 636, art. 15aa, 15aab, 15aj, 15ak · To nie jest porada prawna.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-22/wideo/drzwi_noc.mp4",
+ "rozmycie": 6,
+ "ai": true
+}
