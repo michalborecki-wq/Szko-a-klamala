@@ -1,6 +1,6 @@
 # NEWS 23.12.2026 (ok. 16:30) – CBA zatrzymało 5 policjantów kryminalnych z Żar, śledztwo PK w Poznaniu
 
-**Etykieta:** NEWS (zatrzymania 22.12.2026, zarzuty 23.12.2026 – godzina ogłoszenia zarzutów niepotwierdzona, dlatego nie PILNE).
+**Etykieta:** NEWS (zatrzymania 21.12.2026 (RMF24, TVP3 Poznań, istotne.pl; Polsat News podał je 22.12), zarzuty 23.12.2026 – godzina ogłoszenia zarzutów niepotwierdzona, dlatego nie PILNE).
 **Format:** rolka-pętla 7 s, bez dźwięku.
 **Hook w 3 krokach:** kontekst „Ukradli Ci auto? Dzwonisz na policję.” → wciągnięcie „CBA zatrzymało 5 policjantów.” → zwrot „Gang aut w tle.”
 **Weryfikacja:** skan bez WebFetch (polecenie sesji) – fakty wyłącznie z tytułów i adresów publikacji kilku niezależnych redakcji; komunikat Prokuratury Krajowej / CBA nieodczytany bezpośrednio (redakcje powołują się na prokuraturę). Na planszy tylko to, co powtarza ≥ 2 redakcji.
@@ -32,7 +32,7 @@
 ```
 Policjanci z Żar zatrzymani przez CBA. W tle gang złodziei aut – śledztwo prowadzi prokuratura w Poznaniu.
 
-22 grudnia CBA zatrzymało pięcioro policjantów kryminalnych z Żar (lubuskie). Śledztwo prowadzi Prokuratura Krajowa w Poznaniu. Policjanci usłyszeli zarzuty korupcyjne; według śledczych mieli współpracować z gangiem kradnącym samochody. WP podaje, że prokuratura wnioskuje o areszt – decyzji sądu jeszcze nie ma.
+21 grudnia CBA, przy wsparciu Biura Spraw Wewnętrznych Policji, zatrzymało pięcioro policjantów kryminalnych z Żar (lubuskie). Śledztwo prowadzi Prokuratura Krajowa w Poznaniu. Policjanci usłyszeli zarzuty korupcyjne; według śledczych mieli współpracować z gangiem kradnącym samochody. WP podaje, że prokuratura wnioskuje o areszt – decyzji sądu jeszcze nie ma.
 
 To zarzuty, nie wyrok. Sprawa w toku – obowiązuje domniemanie niewinności. Nie podajemy nazwisk ani wizerunków.
 
