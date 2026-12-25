@@ -154,3 +154,5 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 24.12 9:00 TWOJE PRAWA: praca w Wigilię w sklepie – dzień ustawowo wolny od 1.02.2025, wyjątki, kara 1–100 tys. zł, PIP – pętla 7 s
 
 - 24.12 18:00 TWOJE PRAWA: petardy przed Sylwestrem – art. 51 k.w., grzywna 20–5000 zł, areszt do 30 dni, SM 986 – pętla 7 s
+
+- 25.12 9:00 PIENIĄDZE: darowizna od rodziny – kwota wolna 36 120 zł, przelew + SD-Z2 w 6 mies., gotówka = brak zwolnienia, 20% – pętla 7 s

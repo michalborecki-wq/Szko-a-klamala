@@ -1,0 +1,19 @@
+{
+ "id": "PIENIADZE_DAROWIZNA_GOTOWKA",
+ "seria": "PIENIĄDZE BEZ ŚCIEMY",
+ "tag": "DAROWIZNA · SD-Z2",
+ "haczyk": [
+  "Gotówka od rodziców pod choinką?",
+  "*Ponad 36 120 zł w kopercie.*"
+ ],
+ "riposta": "Fiskus może wziąć 20%.",
+ "akapity": [
+  "Od jednej osoby w 5 lat do *36 120 zł* – bez formalności. Więcej? Tylko !przelew na konto! i zgłoszenie *SD-Z2 w 6 miesięcy*. Gotówka do ręki ponad limit = !brak zwolnienia!."
+ ],
+ "bronisz": "**Co robisz:** duży prezent tylko przelewem, potem SD-Z2 przez e-Urząd Skarbowy.",
+ "pasek": "DAROWIZNA: PRZELEW + SD-Z2 W 6 MIESIĘCY",
+ "stopka": "Ustawa o podatku od spadków i darowizn, art. 4a, 9, 15 ust. 4; za Infor, Money.pl, Forsal (2026) · To nie jest porada podatkowa.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-10/wideo/monety.mp4",
+ "rozmycie": 6,
+ "ai": true
+}

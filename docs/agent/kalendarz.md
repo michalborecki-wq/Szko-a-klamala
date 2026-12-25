@@ -212,3 +212,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 
 - czw. 24.12 13:00 – karuzela pominięta (decyzja Michała 23.12: bez karuzel)
 - czw. 24.12 18:00 – TWOJE PRAWA: petardy poza 31.12–1.01, art. 51 k.w. – gotowe
+
+- pt. 25.12 9:00 – PIENIĄDZE BEZ ŚCIEMY: darowizna w gotówce ponad 36 120 zł, SD-Z2, 20% – gotowe
