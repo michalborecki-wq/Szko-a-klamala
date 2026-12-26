@@ -218,3 +218,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - pt. 25.12 13:00 – karuzela pominięta (decyzja Michała 23.12: bez karuzel)
 
 - pt. 25.12 18:00 – POLICJA #25: nakaz natychmiastowego opuszczenia mieszkania (art. 15aa u.o.P.) – gotowe
+
+- sob. 26.12 9:00 – NEWS · POLICJA: policjant z KPP Kępno aresztowany na 3 mies. (zatrzymane kobiety) – gotowe

@@ -1,0 +1,19 @@
+{
+ "id": "NEWS_KEPNO_POLICJANT_ARESZT",
+ "seria": "NEWS · POLICJA",
+ "tag": "NEWS",
+ "haczyk": [
+  "Trafiasz do policyjnej celi?",
+  "*Pilnuje Cię policjant.*"
+ ],
+ "riposta": "Ten trafił do aresztu.",
+ "akapity": [
+  "Kępno: policjant z miejscowej komendy !aresztowany na 3 miesiące!. Zarzuty dotyczą *zatrzymanych kobiet*. Treści zarzutów nie ujawniono."
+ ],
+ "bronisz": "**Co robisz:** krzywda w celi? Żądaj wpisu do protokołu. Skarga: prokuratura, RPO 800 676 676.",
+ "pasek": "KĘPNO: POLICJANT W ARESZCIE NA 3 MIES.",
+ "stopka": "epoznan.pl, faktykaliskie.info, o2.pl (25.12.2026) · Sprawa w toku – obowiązuje domniemanie niewinności.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-18/wideo/cela.mp4",
+ "rozmycie": 6,
+ "ai": true
+}
