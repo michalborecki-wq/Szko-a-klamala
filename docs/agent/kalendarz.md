@@ -222,3 +222,6 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - sob. 26.12 9:00 – NEWS · POLICJA: policjant z KPP Kępno aresztowany na 3 mies. (zatrzymane kobiety) – gotowe
 
 - sob. 26.12 13:00 – karuzela pominięta (decyzja Michała 23.12: bez karuzel)
+
+- sob. 26.12 18:00 – TWOJE PRAWA: reklamacja prezentu, 2 lata, 14 dni (art. 7a, 43c u.p.k.) – gotowe
+- Przypomnienia 27.12–2.01 ustawione 26.12: 6:30 i 14:30 codziennie, bez karuzel; 2.01 14:30 ustawia tydzień 3–9.01

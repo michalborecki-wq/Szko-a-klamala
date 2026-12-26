@@ -160,3 +160,5 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 25.12 18:00 POLICJA #25: przemoc domowa – nakaz opuszczenia mieszkania i zakaz zbliżania 14 dni, zażalenie 3 dni (art. 15aa–15ak u.o.P.) – pętla 7 s
 
 - 26.12 9:00 NEWS POLICJA: Kępno – 40-letni policjant w areszcie 3 mies., zarzuty ws. zatrzymanych kobiet (treść nieujawniona) – pętla 7 s
+
+- 26.12 18:00 TWOJE PRAWA: reklamacja prezentu – sprzedawca odpowiada 2 lata niezależnie od gwarancji, 14 dni na odpowiedź (art. 7a, 43c–43e u.p.k.) – pętla 7 s
