@@ -1,0 +1,19 @@
+{
+ "id": "POLICJA_SN_UNIEWINNIENIE",
+ "seria": "POLICJA · POZNAŃ",
+ "tag": "NEWS",
+ "haczyk": [
+  "Policjant skazany za łapówkę?",
+  "*Sąd potem go uniewinnił.*"
+ ],
+ "riposta": "SN: nie tak szybko.",
+ "akapity": [
+  "Poznań: najpierw *1,5 roku więzienia* i 6 lat zakazu zawodu. Potem uniewinnienie. Po kasacji prokuratury SN je !uchylił!. Nowa rozprawa: *20.01.2027*."
+ ],
+ "bronisz": "**Co robisz:** zły wyrok II instancji? Kasacja: 7 dni na wniosek o uzasadnienie, potem 30 dni, przez adwokata.",
+ "pasek": "SN UCHYLIŁ UNIEWINNIENIE POLICJANTA",
+ "stopka": "epoznan.pl (18.12.2026), Głos Wielkopolski, WP · Sprawa w toku – obowiązuje domniemanie niewinności.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-18/wideo/sala_sadowa.mp4",
+ "rozmycie": 6,
+ "ai": true
+}
