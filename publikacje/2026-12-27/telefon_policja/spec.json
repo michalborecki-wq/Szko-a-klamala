@@ -1,0 +1,18 @@
+{
+ "id": "TWOJE_PRAWA_TELEFON_POLICJA",
+ "seria": "TWOJE PRAWA · POLICJA",
+ "haczyk": [
+  "Policja chce Twój telefon?",
+  "*Oddajesz go „dobrowolnie”.*"
+ ],
+ "riposta": "Tracisz bezpiecznik.",
+ "akapity": [
+  "Zabrali rzecz bez sądu? Prokurator ma *7 dni* na zatwierdzenie, inaczej zwrot (art. 230 k.p.k.). Wydałeś !dobrowolnie!? Termin nie działa, chyba że złożysz wniosek."
+ ],
+ "bronisz": "**Co robisz:** do protokołu: „wnoszę o postanowienie o zatwierdzeniu” (art. 217 § 4). Potem zażalenie: 7 dni.",
+ "pasek": "TELEFON DLA POLICJI? ŻĄDAJ POSTANOWIENIA",
+ "stopka": "k.p.k. art. 217, 229, 230, 236, 460 (Dz.U. 2026 poz. 490) · To nie jest porada prawna.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-14/wideo/noc_niebieskie_swiatla.mp4",
+ "rozmycie": 6,
+ "ai": true
+}

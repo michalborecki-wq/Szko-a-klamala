@@ -164,3 +164,5 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 26.12 18:00 TWOJE PRAWA: reklamacja prezentu – sprzedawca odpowiada 2 lata niezależnie od gwarancji, 14 dni na odpowiedź (art. 7a, 43c–43e u.p.k.) – pętla 7 s
 
 - 27.12 9:00 NEWS POLICJA: Poznań – SN uchylił uniewinnienie policjanta (łapówka 3 tys. zł, konopie), rozprawa SO 20.01.2027 – pętla 7 s
+
+- 27.12 18:00 TWOJE PRAWA: telefon wydany policji dobrowolnie – brak 7-dniowego zwrotu bez wniosku z art. 217 § 4 k.p.k. – pętla 7 s
