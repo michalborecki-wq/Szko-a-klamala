@@ -215,3 +215,9 @@ Do decyzji Michała: YouTube Shorts (E1), Collab z 1 partnerem (E6), test karuze
 
 ## 24.12 – przypomnienia mogą mieć nieaktualne fakty
 - Przypomnienie Wigilii podało „sklepy 24.12 do 14:00” – stan sprzed 2025 (od 1.02.2025 Wigilia jest dniem wolnym, także w handlu). Fakty z treści przypomnień zawsze weryfikować jak każde inne.
+
+## 27.12 – raport tygodnia 21–27.12 (wdrożone od 28.12)
+- Hook 3-krokowy 10/10, ale limit K + W ≤ 10 słów złamany 2× (Wigilia, darowizna – po 11). Kontrola słów w karcie rolki przed renderem – obowiązkowo.
+- Wnioski z API IG przy n = 1 zapisujemy jako hipotezę, nie regułę (przegląd 27.12 „stwierdzenie bije pytanie” był sprzeczny z danymi – nasza reklamacja też zaczynała się pytaniem). Reguła 17.12 bez zmian.
+- Różnorodność 4/10: 5 formatów, 0× filar 1, 6/10 rolek o policji/służbach, 10/10 teł z magazynu listopadowego. Od 28.12: TOP i QUESTION w tygodniu, karta rolki wpisywana w `BRAND_GROWTH/CONTENT/CONTENT_CALENDAR.md` przy każdej dostawie; nowe tła tylko z darmowych narzędzi (decyzja 23.12).
+- Zwycięzcy do promowania brak (IG 137 = 1,17× mediany, próg 587,5; siatki brak od 17.12).

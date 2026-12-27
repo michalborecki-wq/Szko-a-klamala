@@ -24,3 +24,8 @@
 4. E8: gęsto vs zwięźle w pętli 7 s (za zgodą Michała).
 5. Czołówki serii (rozpoznawalność bez nazwy).
 (Zrobione/zdezaktualizowane: twist na 2. planszy i cel 20–24 s – zastąpione pętlą 7 s; V1 kinetyczna typografia – wdrożona w `petla7.py`.)
+
+## Aktualizacja 27.12
+- Pkt 1 kolejki (rotacja układów + karta) – nadal niewdrożony; od 28.12: TOP i QUESTION w tygodniu, karta przy każdej dostawie.
+- Pkt 3 rozszerzony: także YouTube Studio (Shorts od decyzji 23.12).
+- Nowe: tła tylko darmowe (decyzja 23.12) – 10/10 rolek tygodnia na tłach z magazynu 11.2026; dobrać nowe tła z darmowych narzędzi (Canva w planie, zdjęcia CC), bez powtórzeń w tygodniu.

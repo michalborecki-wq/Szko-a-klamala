@@ -88,3 +88,18 @@ Układ pętli bez zmian we wszystkich rolkach; formaty różnią się treścią,
 | 6.12 9:00 | Twój renifer z rogami to raczej samica. | 1 | MYTH | – |
 | 6.12 18:00 | Policja: syn zaginiony. Szpital: pacjent NN. (#18) | 3 | DOC | – |
 Bilans: 7 formatów (wymóg 6 – spełniony), żaden > 2 z rzędu, filar 1 4×; złamane: 3 rolki z rzędu o przepisach (4.12 18:00 – 5.12 18:00), brak kart. Ocena tygodnia 5/10.
+
+## Tydzień 21–27.12 – odtworzone wstecz (raport 27.12; kart przed rolką brak; 21–23.12 9:00 – limit użycia)
+| Data | Rolka | Filar | Format | Uwagi |
+|---|---|---|---|---|
+| 23.12 16:30 | NEWS: CBA zatrzymało 5 policjantów z Żar | 2 | NEWS | |
+| 23.12 18:00 | POLICJA #24: Żądaj krwi | 3 | POV | |
+| 24.12 9:00 | Wigilia wolna od 2025 | 3 | BA | hook 11 słów |
+| 24.12 18:00 | Petardy – art. 51 k.w. | 3 | MYTH | |
+| 25.12 9:00 | Darowizna w gotówce, 20% | 4 | EXPLAINER | IG 117, 2,3 s; hook 11 słów |
+| 25.12 18:00 | POLICJA #25: nakaz opuszczenia mieszkania | 3 | POV | |
+| 26.12 9:00 | NEWS: policjant z Kępna w areszcie | 2 | NEWS | |
+| 26.12 18:00 | Reklamacja prezentu – 2 lata | 3 | MYTH | IG 137 (najlepsza tyg.) |
+| 27.12 9:00 | NEWS: SN uchylił uniewinnienie policjanta (Poznań) | 2 | NEWS | sprostowanie #19 w opisie |
+| 27.12 18:00 | Telefon wydany „dobrowolnie” | 3 | POV | |
+Bilans: 5 formatów (wymóg 6), żaden > 2 z rzędu (TAK), filar 1 0×, jeden układ pętli. Ocena tygodnia 4/10.

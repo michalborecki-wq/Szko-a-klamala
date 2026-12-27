@@ -123,3 +123,6 @@ UMWW (17.12 9:23) 44 wyśw., 4,8 s, pominięcia 75,0%; rolka bez opisu poza siat
 
 ## IG – pomiar 19.12 (Composio, tylko IG)
 Budżet Poznania (18.12 8:23) 17 wyśw. po 22 h, 3,6 s, pominięcia 64,7% (0,30× mediany); POLICJA #23 – adwokat (18.12 19:55) 56 wyśw. po 10,5 h, 3,2 s, pominięcia 75,6% (1,00×), 0 kom. na IG mimo dyskusji na FB; Straż Miejska i PILNE mandat – BRAK na IG drugi dzień. Mediana IG 14 dni 56, REKORD: nie oceniamy bez zrzutu siatki (FB > 90% wyświetleń, `facebook_views` w API – błąd 400). Szczegóły: `docs/zespol/petla/2026-12-19_wyniki.md`.
+
+## IG – tydzień 21–27.12 (Composio, tylko IG; przegląd 27.12)
+Reklamacja prezentu (26.12 18:41) 137 wyśw., 4,6 s, 70,3% pominięć (1,17× mediany 117,5); darowizna (26.12 11:35) 117, 2,3 s, 79,2% (1,00×); „Nietrafiony prezent?…” (24.12 13:12, spoza dostaw) 15. 25.12 – brak rolek na IG. REKORD: nie (próg 587,5). Siatka IG + FB, TikTok, YouTube Shorts – BRAK. Raport: `BRAND_GROWTH/REPORTS/2026-12-27_raport_tygodniowy.md`.

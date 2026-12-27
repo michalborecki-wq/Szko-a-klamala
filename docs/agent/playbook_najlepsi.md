@@ -124,6 +124,14 @@ Polscy najpierw, potem zagraniczni. „Brak danych” = nie znaleziono liczby w 
 
 Zapis wyników: `BRAND_GROWTH/CREATIVE_LAB/EXPERIMENTS.md` i wpis w `docs/agent/lekcje.md` po 3.01.
 
+## Aktualizacja 27.12 (tydzień 21–27.12, raport `BRAND_GROWTH/REPORTS/2026-12-27_raport_tygodniowy.md`)
+Dane tygodnia: tylko API IG (2 rolki zmierzone, n małe), siatki IG + FB brak od 17.12. TOP 4 z sekcji 1 i 10 zasad z sekcji 5 – bez zmian.
+1. Sytuacja widza „na dziś” + błędne przekonanie + zwrot z liczbą (reklamacja prezentu: „Sklep odsyła do gwarancji.” → „Odpowiada sklep. 2 lata.”) – najlepsza w oknie 48 h na IG (137, 1,17× mediany, 4,6 s). Kalendarz widza (Wigilia, prezent, petardy) jako kontekst hooka – utrzymać.
+2. Kwota jako główny bohater pierwszej klatki (darowizna „36 120 zł”) nie zatrzymuje: 2,3 s przy medianie okna 4,0 s. Liczba w zwrocie, nie w kontekście.
+3. Pytanie o sytuację w 1. linii – reguła 17.12 bez zmian: reklamacja (137) też zaczyna się od pytania; wniosek „stwierdzenie bije pytanie” z przeglądu 27.12 odrzucony jako niepoparty.
+4. Limit K + W ≤ 10 słów przekroczony 2× (oba po 11) – obie rolki z tego tygodnia mają najsłabszą retencję lub brak pomiaru; za mało danych na związek, limit zostaje.
+5. 0 udostępnień i 0 zapisów na IG – kolejny tydzień; miary nr 1 nie da się ocenić bez „Statystyk rolki” z FB.
+
 ## 7. Źródła
 
 Nasze pliki: `docs/agent/lekcje.md` (17.12, 22.11, 3.12), `BRAND_GROWTH/REPORTS/2026-12-20_raport_tygodniowy.md`, `docs/wyniki.md`, `docs/zespol/petla/2026-12-17_wyniki.md`, `2026-12-19_wyniki.md`, `docs/opublikowane.md`, `docs/zespol/promocja/2026-12-18_wspolprace.md`, `docs/analiza-konkurencji-2026-10.md`, spece: `publikacje/2026-12-11/policja21/spec.json`, `publikacje/2026-11-23/przejazd/spec.json`, `publikacje/2026-11-22/loop7/wzor_petla.json`, `publikacje/2026-12-16/policja22/spec.json`.
