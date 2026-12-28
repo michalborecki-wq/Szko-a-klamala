@@ -168,3 +168,5 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 27.12 18:00 TWOJE PRAWA: telefon wydany policji dobrowolnie – brak 7-dniowego zwrotu bez wniosku z art. 217 § 4 k.p.k. – pętla 7 s
 
 - 28.12 9:00 WŁADZA A TY: starosta wrzesiński jednocześnie sekretarzem gminy Miłosław, >350 tys. zł (2024), legalnie (art. 26 ust. 3 u.s.p.) – pętla 7 s
+
+- 28.12 18:00 POLICJA #26: alkohol w miejscu publicznym w Sylwestra – mandat 100 zł, wyjątek z uchwały gminy (art. 14 ust. 2a–2b u.w.t.p.a.) – pętla 7 s

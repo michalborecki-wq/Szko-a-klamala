@@ -1,0 +1,18 @@
+{
+ "id": "POLICJA26_ALKOHOL_SYLWESTER",
+ "seria": "POLICJA #26 · CO MOŻE POLICJA",
+ "haczyk": [
+  "Sylwester na rynku z szampanem?",
+  "*Policjant: 100 zł mandatu.*"
+ ],
+ "riposta": "Chyba że gmina pozwoli.",
+ "akapity": [
+  "Picie w miejscu publicznym jest zakazane (art. 14 ust. 2a u.w.t.p.a.). Wyjątek: ogródek lokalu albo miejsce z !uchwały gminy! (ust. 2b). Taryfikator: *100 zł*."
+ ],
+ "bronisz": "**Co robisz:** sprawdź uchwałę gminy w BIP. Mandatu nie musisz przyjąć – wtedy decyduje sąd.",
+ "pasek": "SZAMPAN NA RYNKU? SPRAWDŹ UCHWAŁĘ GMINY",
+ "stopka": "u.w.t.p.a. art. 14 ust. 2a–2b, art. 43¹ · taryfikator poz. 77 · To nie jest porada prawna.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-14/wideo/szyba_deszcz.mp4",
+ "rozmycie": 6,
+ "ai": true
+}
