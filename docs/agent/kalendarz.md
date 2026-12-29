@@ -230,3 +230,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - pon. 28.12 9:00 – gotowe: WŁADZA A TY · WIELKOPOLSKA – „Starosta z Wielkopolski? Drugi etat w gminie obok. Legalnie.” (starosta wrzesiński = sekretarz gminy Miłosław ½ etatu; oświadczenie za 2024 >350 tys. zł; art. 26 ust. 3 u.s.p.). Pliki: publikacje/2026-12-28/starosta_dwa_etaty/.
 - pon. 28.12 18:00 – gotowe: POLICJA #26 – „Sylwester na rynku z szampanem? Policjant: 100 zł mandatu. Chyba że gmina pozwoli.” (art. 14 ust. 2a–2b, 43¹ u.w.t.p.a., taryfikator poz. 77). Pliki: publikacje/2026-12-28/policja26_alkohol/.
 - wt. 29.12 9:00 – KANDYDAT (skan PILNE 28.12 16:30, do weryfikacji): NEWS · SŁUŻBY / WŁADZA A TY – „CBA zatrzymało wiceministra w 2018. Sąd: niewinny. Kto zapłaci?” (J. Kapica uniewinniony – TVN24 st9408312, PAP/wnp, Bankier, BI, Interia, SE, rp.pl; przed renderem: sąd, data, prawomocność, lata procesu, art. 552 k.p.k. w ISAP).
+
+- wt. 29.12 9:00 – gotowe: NEWS SŁUŻBY – „CBA zatrzymało wiceministra w 2018. Proces: blisko 8 lat. Sąd: niewinny.” (SR Warszawa-Śródmieście 18.12.2026, nieprawomocny; art. 552 § 4, 555 k.p.k.). Pliki: publikacje/2026-12-29/kapica_uniewinniony/.
