@@ -172,3 +172,5 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 28.12 18:00 POLICJA #26: alkohol w miejscu publicznym w Sylwestra – mandat 100 zł, wyjątek z uchwały gminy (art. 14 ust. 2a–2b u.w.t.p.a.) – pętla 7 s
 
 - 29.12 9:00 NEWS SŁUŻBY: były wiceminister finansów uniewinniony po blisko 8 latach (zatrzymanie CBA 2018, SR W-wa Śródmieście 18.12.2026, nieprawomocny) + odszkodowanie rok od zwolnienia – pętla 7 s
+
+- 29.12 18:00 NEWS WIELKOPOLSKA: szpital w Kaliszu – 8 osób z zarzutami (dotacja 8 672 145 zł na fotowoltaikę, protokół odbioru), sprawa w toku – pętla 7 s

@@ -233,3 +233,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 
 - wt. 29.12 9:00 – gotowe: NEWS SŁUŻBY – „CBA zatrzymało wiceministra w 2018. Proces: blisko 8 lat. Sąd: niewinny.” (SR Warszawa-Śródmieście 18.12.2026, nieprawomocny; art. 552 § 4, 555 k.p.k.). Pliki: publikacje/2026-12-29/kapica_uniewinniony/.
 - wt. 29.12 18:00 – KANDYDAT (skan PILNE 29.12 8:30, do weryfikacji): WŁADZA A TY · WIELKOPOLSKA – „Szpital wojewódzki w Kaliszu? Osiem osób z zarzutami. Wśród nich były dyrektor.” (ikalisz 11070, kalisz24, naszemiasto 29637031, wpoznaniu, faktykaliskie 64324; przed renderem: komunikat prokuratury – jednostka, data, artykuły, kwota; domniemanie niewinności, bez nazwisk).
+
+- wt. 29.12 18:00 – gotowe (wysłane wcześniej, ok. 12:45): NEWS WŁADZA A TY · WIELKOPOLSKA – „Szpital wojewódzki w Kaliszu? 8,7 mln zł dotacji na fotowoltaikę. Prokuratura: protokół nieprawdziwy.” (PO Ostrów Wlkp., 8 osób, art. 297 k.k.). Pliki: publikacje/2026-12-29/kalisz_szpital/.
