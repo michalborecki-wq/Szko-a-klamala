@@ -1,0 +1,18 @@
+{
+ "id": "POLICJA27_LAWETA_SYLWESTER",
+ "seria": "POLICJA #27 · CO MOŻE POLICJA",
+ "haczyk": [
+  "Sylwester w centrum, auto na zakazie?",
+  "*Wracasz, a laweta już stoi.*"
+ ],
+ "riposta": "Zdążyłeś? I tak płacisz.",
+ "akapity": [
+  "Policjant może kazać usunąć auto, które utrudnia ruch (art. 130a p.r.d.). Od 1.01.2027 maks. *770\u00a0zł* + *67\u00a0zł* za dobę. Laweta odjedzie pusta? !Koszty, które już powstały, płacisz! (ust. 2a)."
+ ],
+ "bronisz": "**Co robisz:** czytaj znaki i komunikaty miasta. Auto odbierz od razu – każda doba kosztuje.",
+ "pasek": "AUTO NA ZAKAZIE? LAWETA NIE CZEKA",
+ "stopka": "p.r.d. art.\u00a0130a · M.P. 2026 poz.\u00a0727 · To nie jest porada prawna.",
+ "tlo": "zrodla/ai_higgsfield/2026-11-14/wideo/noc_niebieskie_swiatla.mp4",
+ "rozmycie": 6,
+ "ai": true
+}

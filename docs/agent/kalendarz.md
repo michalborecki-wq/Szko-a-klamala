@@ -239,3 +239,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 
 - śr. 30.12 9:00 – gotowe: OD 1 STYCZNIA – „Najniższa krajowa od stycznia? +144 zł brutto. Na rękę: ok. 98 zł.” (Dz.U. 2026 poz. 1213: 4950 zł, 32,30 zł/h). Pliki: publikacje/2026-12-30/placa_minimalna/.
 - śr. 30.12 18:00 – KANDYDAT (skan PILNE 30.12 8:30): POLICJA #27 · SYLWESTER – „Sylwester w centrum. Auto na zakazie. Płacisz – nawet gdy zdążysz.” (art. 130a ust. 1, 2, 2a, 4, 6, 6a p.r.d.; przed renderem: stawki 2027 z obwieszczenia MF i uchwały Poznania, komunikat KMP/ZDM o Sylwestrze).
+
+- śr. 30.12 18:00 – gotowe (wysłane ok. 12:50): POLICJA #27 – „Sylwester w centrum, auto na zakazie? Wracasz, a laweta już stoi. Zdążyłeś? I tak płacisz.” (art. 130a ust. 1, 2a, 4 p.r.d.; M.P. 2026 poz. 727: 770 zł + 67 zł/doba). Pliki: publikacje/2026-12-30/policja27_laweta/.
