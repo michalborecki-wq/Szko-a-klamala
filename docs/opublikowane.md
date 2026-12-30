@@ -174,3 +174,5 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 29.12 9:00 NEWS SŁUŻBY: były wiceminister finansów uniewinniony po blisko 8 latach (zatrzymanie CBA 2018, SR W-wa Śródmieście 18.12.2026, nieprawomocny) + odszkodowanie rok od zwolnienia – pętla 7 s
 
 - 29.12 18:00 NEWS WIELKOPOLSKA: szpital w Kaliszu – 8 osób z zarzutami (dotacja 8 672 145 zł na fotowoltaikę, protokół odbioru), sprawa w toku – pętla 7 s
+
+- 30.12 9:00 OD 1 STYCZNIA: płaca minimalna 2027 – 4950 zł (+144 brutto, ok. 98 netto), 32,30 zł/h – pętla 7 s

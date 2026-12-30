@@ -236,3 +236,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 
 - wt. 29.12 18:00 – gotowe (wysłane wcześniej, ok. 12:45): NEWS WŁADZA A TY · WIELKOPOLSKA – „Szpital wojewódzki w Kaliszu? 8,7 mln zł dotacji na fotowoltaikę. Prokuratura: protokół nieprawdziwy.” (PO Ostrów Wlkp., 8 osób, art. 297 k.k.). Pliki: publikacje/2026-12-29/kalisz_szpital/.
 - śr. 30.12 9:00 – KANDYDAT (skan PILNE 29.12 16:30, do weryfikacji): POLICJA · TWOJE PRAWA – „Policja puka do mieszkania. Nakazu sądu nie ma. Wolno.” (trop Wprost 12320286 – Poznań, wejście bez nakazu; przed renderem: data artykułu, 2. redakcja, art. 219–220, 224, 236 k.p.k. w ISAP; bez nazwisk). Rezerwa: os. Maltańskie – kontrola KMP. **Skan 19:00: kandydat „bez nakazu” koliduje z 22.11 (przeszukanie mieszkania) – tylko z nowym faktem lokalnym; domyślnie os. Maltańskie po odczycie oświadczenia KMP/wyniku kontroli, inaczej temat z kalendarza.**
+
+- śr. 30.12 9:00 – gotowe: OD 1 STYCZNIA – „Najniższa krajowa od stycznia? +144 zł brutto. Na rękę: ok. 98 zł.” (Dz.U. 2026 poz. 1213: 4950 zł, 32,30 zł/h). Pliki: publikacje/2026-12-30/placa_minimalna/.
