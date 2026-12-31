@@ -1,0 +1,18 @@
+{
+ "id": "OD1STYCZNIA_KARA_OC",
+ "seria": "OD 1 STYCZNIA · KIEROWCA",
+ "haczyk": [
+  "Auto stoi w garażu?",
+  "*OC już nie opłacasz?*"
+ ],
+ "riposta": "Od dziś: 9900 zł.",
+ "akapity": [
+  "Brak OC ponad 14 dni: *9900 zł* (2× płaca minimalna). Do 14 dni: 4950 zł, do 3 dni: *1980 zł*. Auto nie jeździ? !OC i tak musi być!."
+ ],
+ "bronisz": "**Co robisz:** sprawdź polisę na stronie UFG albo w mObywatelu. Auto stoi na stałe? Obowiązek kończy dopiero wyrejestrowanie.",
+ "pasek": "BRAK OC OD 2027: DO 9900 ZŁ KARY",
+ "stopka": "Ustawa o ubezpieczeniach obowiązkowych art. 88 · Dz.U. 2026 poz. 1213 · Auto Świat, Interia",
+ "tlo": "zrodla/ai_higgsfield/2026-11-19/wideo/kalendarz_kartki.mp4",
+ "rozmycie": 6,
+ "ai": true
+}

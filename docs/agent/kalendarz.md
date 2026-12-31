@@ -245,3 +245,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - czw. 31.12 9:00 – gotowe (wysłane 30.12 ok. 21:45): NEWS SŁUŻBY · POZNAŃ – „Kamienica w centrum Poznania. W piwnicach magazyn baterii. Bez stref pożarowych.” (Kraszewskiego 12, akt oskarżenia PR Poznań-Grunwald 30.12.2026, do 8 lat). Pliki: publikacje/2026-12-31/kraszewskiego/.
 
 - czw. 31.12 18:00 – gotowe (wysłane ok. 9:00): MIT Z LEKCJI · TWOJE PRAWA – „Sylwester, impreza za ścianą. Cisza nocna od 22? Nie ma jej.” (art. 51 § 1, 24 § 1 k.w., art. 144 k.c.). Pliki: publikacje/2026-12-31/cisza_nocna/.
+
+- pt. 1.01.2027 9:00 – gotowe (wysłane 31.12 ok. 13:00): OD 1 STYCZNIA · KIEROWCA – „Auto stoi w garażu? OC już nie opłacasz? Od dziś: 9900 zł.” (kara UFG 2027: 1980/4950/9900 zł). Pliki: publikacje/2027-01-01/kara_oc/.
