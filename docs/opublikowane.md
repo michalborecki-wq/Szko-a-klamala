@@ -180,3 +180,5 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 30.12 18:00 POLICJA #27: odholowanie auta w Sylwestra – koszty dyspozycji mimo odstąpienia (art. 130a ust. 2a p.r.d.), stawki 2027 – pętla 7 s
 
 - 31.12 9:00 NEWS POZNAŃ: pożar Kraszewskiego – akt oskarżenia (2 strażaków zginęło, brak zabezpieczeń ppoż.), sprawa w toku – pętla 7 s
+
+- 31.12 18:00 MIT: cisza nocna 22–6 nie istnieje w ustawie, art. 51 k.w. bez godzin – pętla 7 s
