@@ -248,3 +248,5 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 
 - pt. 1.01.2027 9:00 – gotowe (wysłane 31.12 ok. 13:00): OD 1 STYCZNIA · KIEROWCA – „Auto stoi w garażu? OC już nie opłacasz? Od dziś: 9900 zł.” (kara UFG 2027: 1980/4950/9900 zł). Pliki: publikacje/2027-01-01/kara_oc/.
 - pt. 1.01.2027 18:00 – KANDYDAT (skan PILNE 31.12 16:30, do weryfikacji): POLICJA – „Nowy Rok, rano za kierownicą. »Przespałem się«. Auto przepada.” (art. 44b k.k. – przepadek pojazdu; akcja noworoczna policji do 4.01 – Infor 7738029, Auto Świat, motoguru, elektromobilni; przed renderem: art. 44b dosłownie z ISAP, komunikat KGP/KWP, bilans KWP Poznań z 1.01 rano; progi 0,2/0,5‰ i krew/alkomat już były 14.12 i 23.12 – tylko tło).
+
+- pt. 1.01.2027 18:00 – gotowe (wysłane 31.12 ok. 19:30): POLICJA #28 – „Nowy Rok, rano za kierownicą. „Przecież się przespałem.” Auto przepada.” (art. 44b § 1a, 5, 6 k.k.). Pliki: publikacje/2027-01-01/policja28_przepadek/.
