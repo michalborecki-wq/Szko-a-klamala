@@ -1,0 +1,18 @@
+{
+ "id": "PRAWA_L4_DWIE_PRACE",
+ "seria": "OD 1 STYCZNIA · PRACA",
+ "haczyk": [
+  "Dwie prace, L4 w\u00a0jednej?",
+  "*Pracowałeś w\u00a0drugiej? Tracisz cały zasiłek.*"
+ ],
+ "riposta": "Od 1\u00a0stycznia: nie.",
+ "akapity": [
+  "Nowy art.\u00a017 ust.\u00a01d ustawy zasiłkowej: *na Twoje żądanie* lekarz może nie wystawić L4 dla pracy, którą da się wykonywać mimo choroby. !Musisz powiadomić drugiego płatnika (ust.\u00a01e)!."
+ ],
+ "bronisz": "**Co robisz:** powiedz lekarzowi, w\u00a0której pracy dasz radę. Bez tego praca na L4 = zasiłek przepada za całe zwolnienie.",
+ "pasek": "L4 W JEDNEJ PRACY, PRACA W DRUGIEJ",
+ "stopka": "Dz.U. 2026 poz. 854 i\u00a026 · art.\u00a017 ust.\u00a01d–1e ustawy zasiłkowej",
+ "tlo": "zrodla/ai_higgsfield/2026-11-19/wideo/kalendarz_kartki.mp4",
+ "rozmycie": 6,
+ "ai": true
+}

@@ -187,3 +187,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 
 - 1.01.2027 18:00 POLICJA #28: przepadek auta od 1,5 promila (art. 44b § 1a k.k.), nawiązka 5000–500 000 zł – pętla 7 s
 - 2.01.2027 9:00 – NEWS: Cinkciarz – 217 mln zł strat, 5900 pokrzywdzonych, prezes w areszcie w USA (PR Poznań). Nie powtarzać bez nowego etapu (ekstradycja, akt oskarżenia).
+- 2.01.2027 18:00 OD 1 STYCZNIA · PRACA: L4 przy dwóch tytułach – art. 17 ust. 1d–1e ustawy zasiłkowej (od 1.01.2027) – pętla 7 s
