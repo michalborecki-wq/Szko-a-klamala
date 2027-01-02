@@ -186,3 +186,13 @@ Mediana IG 14 dni 75 (n = 21, 4.12–17.12), próg 375. REKORD: nie da się ocen
 | CO MOŻE POLICJA #23 – adwokat (18.12 19:55), po ok. 10,5 h | 56 | 46 | 3,2 s | 75,6% | 0/0 |
 
 Aktualizacje: UMWW 50, rolka bez opisu 44, POLICJA #22 144 (bez zmian). Mediana IG 14 dni 56 (n = 21, 5.12–18.12), próg 280. REKORD: nie oceniamy bez zrzutu siatki profilu (IG + FB); #23 ma na FB dyskusję, której API IG nie widzi (0 kom.). Szczegóły: `docs/zespol/petla/2026-12-19_wyniki.md`.
+
+## 2.01.2027 – pomiar IG (Composio, publikacje 31.12–1.01) – TYLKO IG, bez FB
+| Rolka | Wyśw. (IG) | Zasięg | Śr. czas | Pominięcia | Udost./Zapisy |
+|---|---|---|---|---|---|
+| NEWS SŁUŻBY · POZNAŃ – Kraszewskiego 12 (31.12 08:06 UTC), po ok. 45 h | 36 | 23 | 4,8 s | 65,2% | 0/0 |
+| MIT Z LEKCJI – cisza nocna (plan 31.12 18:00) | BRAK na IG | – | – | – | – |
+| OD 1 STYCZNIA – kara OC (plan 1.01 9:00) | BRAK na IG | – | – | – | – |
+| POLICJA #28 – przepadek auta (plan 1.01 18:00) | BRAK na IG | – | – | – | – |
+
+Mediana IG 14 dni 114 (n = 19, 19.12–1.01), próg 570. REKORD: nie (Kraszewskiego 0,32×). Szczegóły: `docs/zespol/petla/2027-01-02_wyniki.md`.

@@ -126,3 +126,6 @@ Budżet Poznania (18.12 8:23) 17 wyśw. po 22 h, 3,6 s, pominięcia 64,7% (0,30�
 
 ## IG – tydzień 21–27.12 (Composio, tylko IG; przegląd 27.12)
 Reklamacja prezentu (26.12 18:41) 137 wyśw., 4,6 s, 70,3% pominięć (1,17× mediany 117,5); darowizna (26.12 11:35) 117, 2,3 s, 79,2% (1,00×); „Nietrafiony prezent?…” (24.12 13:12, spoza dostaw) 15. 25.12 – brak rolek na IG. REKORD: nie (próg 587,5). Siatka IG + FB, TikTok, YouTube Shorts – BRAK. Raport: `BRAND_GROWTH/REPORTS/2026-12-27_raport_tygodniowy.md`.
+
+## IG – pomiar 2.01.2027 (Composio, tylko IG)
+Kraszewskiego 12 (31.12 8:06 UTC) 36 wyśw. po ok. 45 h, 4,8 s, pominięcia 65,2% (0,32× mediany 114, n = 19). Cisza nocna, kara OC, POLICJA #28 – BRAK na IG (nieopublikowane albo niewidoczne w API). REKORD: nie (próg 570). Szczegóły: `docs/zespol/petla/2027-01-02_wyniki.md`.
