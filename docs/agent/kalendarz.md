@@ -253,3 +253,17 @@ Wcześniej (4.11, ręcznie): Co może policja #3 – 48 h – wysłane.
 - sob. 2.01.2027 9:00 – KANDYDAT (skan PILNE 1.01 12:30; 16:30: brak nowych liczb po 18.12, Onet = przedruk Codziennego Poznania – 2. niezależna redakcja nadal do znalezienia): POZNAŃ · PIENIĄDZE – Cinkciarz, śledztwo PR Poznań (ponad 217 mln zł strat, ponad 5900 pokrzywdzonych – liczby do potwierdzenia w komunikacie PR/PO Poznań + 2. redakcja); bez nazwisk, domniemanie niewinności; rezerwa: Małkinia (NEWS, po komunikacie PO Ostrołęka).
 - sob. 2.01.2027 9:00 – gotowe (wysłane 2.01 ok. 7:00): NEWS · POZNAŃ · TWOJE PIENIĄDZE – „Wymieniałeś walutę w aplikacji? 5900 osób straciło ponad 217 mln zł. Prezes? W USA.” (Cinkciarz, PR Poznań za Codziennym Poznaniem 18.12 i poscigi.pl 22.12; art. 49, 54 k.p.k.). Pliki: publikacje/2027-01-02/cinkciarz/.
 - sob. 2.01.2027 18:00 – gotowe (wysłane 2.01 ok. 13:00): OD 1 STYCZNIA · PRACA (Twoje prawa) – „Dwie prace, L4 w jednej? Pracowałeś w drugiej? Tracisz cały zasiłek. Od 1 stycznia: nie.” (art. 17 ust. 1d–1e, art. 9 ust. 4 ustawy zasiłkowej; Dz.U. 2026 poz. 854 i 26). Pliki: publikacje/2027-01-02/l4_dwie_prace/.
+- Kandydaci 3–16.01.2027 (zm-kampanie-i-akcje, przegląd sob. 2.01 14:30; szczegóły i źródła: docs/zespol/promocja/2027-01-02_okazje.md; bez karuzel; gorący temat z pilne.py/sledczy.py ma pierwszeństwo; wszystko do weryfikacji: akt w ISAP + 2 redakcje):
+- pon. 4.01 18:00 – KANDYDAT: POLICJA · WIELKOPOLSKA – bilans noworocznej akcji policji (komunikat KWP/KGP 4–5.01 – BRAK); zastępczo taryfikator (tylko z Dz.U.).
+- wt. 5.01 9:00 – KANDYDAT: OD 1 STYCZNIA – abonament RTV 34,50 zł / 10,80 zł, „Abonament miał zniknąć.” (Dz.U. 2026 poz. 664 do ISAP; kara 1035 zł do sprawdzenia).
+- wt. 5.01 18:00 albo czw. 7.01 9:00 – KANDYDAT: OD 1 STYCZNIA · ZUS – renta wdowia 25% bez wniosku, „Limit może to uciąć.” (Dz.U. 2024 poz. 1243; limit tylko z artykułem).
+- śr. 6.01 9:00 – KANDYDAT: MIT Z LEKCJI · PRACA – święto w sobotę = dzień wolny do odbioru; 2027: 1.05 i 25.12 w sobotę (kod), 26.12 w niedzielę – nic (art. 130 § 2 k.p. do ISAP; bez wątku religijnego).
+- śr. 6.01 18:00 – KANDYDAT: POLICJA · TWOJE PRAWA – dowód rejestracyjny nie trzeba wozić (art. 38 p.r.d. do ISAP + 2 redakcje).
+- pt. 8.01 18:00 – KANDYDAT: POLICJA · FERIE – kontrola autokaru przed wyjazdem (komunikat KWP/KMP Poznań i termin ferii w Wielkopolsce – BRAK; gdy ferie w lutym – przesunąć).
+- sob. 9.01 18:00 – KANDYDAT: TWOJE PRAWA – „przecenionych nie reklamujemy” nie wiąże (art. 43a i n. u.p.k.; wyjątek: wada znana przy zakupie).
+- pon. 11.01 9:00 – KANDYDAT (słaby, tylko z aktem): OD DZIŚ · PRACA – BHP w upale od 11.01 (Infor Kadry; numer Dz.U. BRAK).
+- pon. 11.01 18:00 albo śr. 13.01 18:00 – KANDYDAT: POLICJA · KIEROWCA – taryfikator 2027 (tylko z numerem Dz.U.; tabletowo = projekt).
+- wt. 12.01 9:00 – KANDYDAT: OD 1 STYCZNIA · POZNAŃ – podatek od nieruchomości (M.P. 2026 poz. 741, limit 1,29 zł/m²; uchwała RMP na 2027 – BRAK).
+- czw. 14.01 9:00 – KANDYDAT: MIT Z LEKCJI – „Nowy rok zawsze 1 stycznia?” (źródło historyczne – BRAK).
+- pt. 15.01 18:00 – KANDYDAT (rezerwa): POLICJA · POZNAŃ – zapowiedź ponownego procesu policjanta w SO 20.01 (tylko z nowym faktem; inaczej dublowanie 27.12).
+- sob. 16.01 18:00 – KANDYDAT: TWOJE PRAWA – urząd milczy, ponaglenie 0 zł (art. 35, 37 k.p.a.).

@@ -106,3 +106,7 @@ Zasady: policja pon./śr./pt. 18:00, „Twoje prawa” poza policją sob. 18:00,
 - Dz.U. 2026 poz. 1550 (strefa przy granicy z Białorusią) – styk z migracją.
 - Mikołajki w wątku religijnym; 1.12 Światowy Dzień AIDS – spór medyczny/zdrowie, pominięty.
 - Przejazdy kolejowe (poz. 1466), zimówki, 14 dni na zwrot online – już opublikowane.
+
+### Okno 3–16.01.2027 (przegląd 2.01)
+
+- Kalendarz okazji i 13 kandydatów do rolek 9:00/18:00 (bez karuzel): `docs/zespol/promocja/2027-01-02_okazje.md`. Kampania: „Od 1 stycznia płacisz inaczej” – fala 3, domknięcie 4–12.01.
