@@ -186,3 +186,4 @@ Odrzucone 1.11: ujęcie obywatelskie (art. 243 k.p.k.) – polityka/migracja; ko
 - 1.01.2027 9:00 OD 1 STYCZNIA: kara za brak OC 2027 – 1980/4950/9900 zł, auto w garażu też – pętla 7 s
 
 - 1.01.2027 18:00 POLICJA #28: przepadek auta od 1,5 promila (art. 44b § 1a k.k.), nawiązka 5000–500 000 zł – pętla 7 s
+- 2.01.2027 9:00 – NEWS: Cinkciarz – 217 mln zł strat, 5900 pokrzywdzonych, prezes w areszcie w USA (PR Poznań). Nie powtarzać bez nowego etapu (ekstradycja, akt oskarżenia).
